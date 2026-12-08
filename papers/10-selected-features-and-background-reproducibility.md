@@ -155,6 +155,11 @@ error [1]; predictable alarms and unique important sounds remain necessary
 counterexamples. A post-hoc oracle that rejects every bed-reproducible
 candidate would not be a deployable result.
 
+[Paper 11](11-context-inference-and-model-mismatch.md) starts a complementary
+context-inference and temporal-model-mismatch programme. Its first pilot uses
+observed symbols to isolate inference from perception; it is not evidence
+that waveform-only background admission has been solved.
+
 Active-support calibration remains ch-6w4.1.4: the no-op subset here explains
 why scheduled windows need a physical-support audit, but does not define
 that support. Continuous STFT framing, broader source groups and the MCRA

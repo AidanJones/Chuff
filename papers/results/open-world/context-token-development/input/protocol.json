@@ -1,0 +1,103 @@
+{
+  "schema": "chuff.context-token-protocol.v1",
+  "phase": "development-only",
+  "scope": "Token prediction; no waveform recognition, memory-admission, semantic-importance or causal-discovery claim",
+  "cases": [
+    "unchanged",
+    "known_context",
+    "new_symbol",
+    "unsupported_rule",
+    "stochastic",
+    "one_off"
+  ],
+  "noise_probabilities": [
+    0.0,
+    0.02
+  ],
+  "phase_length": 96,
+  "score_start": 2,
+  "training_seeds": [
+    3100,
+    3101
+  ],
+  "training_length": 6000,
+  "training_noise": 0.02,
+  "development_seeds": [
+    3300,
+    3301,
+    3302,
+    3303,
+    3304,
+    3305,
+    3306,
+    3307,
+    3308,
+    3309
+  ],
+  "reserved_seeds": [
+    3400,
+    3401,
+    3402,
+    3403,
+    3404,
+    3405,
+    3406,
+    3407,
+    3408,
+    3409,
+    3410,
+    3411,
+    3412,
+    3413,
+    3414,
+    3415,
+    3416,
+    3417,
+    3418,
+    3419,
+    3420,
+    3421,
+    3422,
+    3423,
+    3424,
+    3425,
+    3426,
+    3427,
+    3428,
+    3429
+  ],
+  "namespace": 811,
+  "alphabet": 4,
+  "settings": {
+    "context_window": 8,
+    "context_confidence": 0.9,
+    "update_rate": 0.15,
+    "probability_floor": 0.001,
+    "bank2_prior": [
+      0.5,
+      0.5
+    ],
+    "bank3_prior": [
+      0.49,
+      0.49,
+      0.02
+    ]
+  },
+  "context_confirmation_windows": 3,
+  "recovery": {
+    "window": 12,
+    "consecutive_windows": 2,
+    "excess_nll": 0.1
+  },
+  "bootstrap": {
+    "seed": 1803,
+    "draws": 10000
+  },
+  "limitations": [
+    "Reserved symbol slot is preallocated, not open-ended class creation",
+    "Unexplained is a model-relative rejection state, not a diagnosis of stochasticity or structural novelty",
+    "Order-two table uses 64 probability cells versus 16 for order one; not an equal-memory comparison",
+    "Noisy view corrupts token observations; it is not acoustic noise or an audio frontend",
+    "New seeds do not make an observed rule family held out"
+  ]
+}

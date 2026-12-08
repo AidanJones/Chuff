@@ -1,5 +1,12 @@
 # Research Backlog
 
+The complementary [open-world audio adaptation programme](open_world_audio_adaptation.md)
+documents the user's context-inference and model-mismatch notes, links them
+to existing novelty/importance work, and specifies a token-to-waveform
+research sequence. Its initial development results are in
+[paper 11](../papers/11-context-inference-and-model-mismatch.md); task status
+and dependencies live in Beads under `ch-6w4.3.1`.
+
 Nine open-ended investigative tracks behind Chuff's design choices,
 organised into three themes. Each item below carries: the original
 question, what's actually known about it (grounded with real sources,

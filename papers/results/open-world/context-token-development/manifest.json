@@ -1,0 +1,38 @@
+{
+  "schema": "chuff.context-token-archive.v1",
+  "phase": "development-only",
+  "source_sha256": {
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/sim/context_experiment.py": "a69ec0338c2ad46481fac34c94452426db34e200f3be0789ce6602bafd07b8da",
+    "python/src/chuff_mpu/sim/audit_context.py": "a27c577c40f4961454de93f3b2bb764309e3cf814d263905df31a61f8956c0be",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "73e620abc16cc85b0f3bd5a78779349fb1e73debfca500e130a0edde9d538f2b"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "1f4039f11144bc0878ea805c13c418d79dc5fdfcab7449e7d9f9fc7c230839bb",
+    "summary.json": "39b1efde3a54050d09c1789ea95baf2dd562c98ef1249a001627612fedd919d6",
+    "report.json": "9f19dff55e9101347d03dc56cb690fbac73deed940aa402c55650f8ab0241b9f",
+    "report.md": "3c2fd1c30b6c492fb8d7948a29cc1084ba0fc2d4b2f1266ff2d752f92395fa89"
+  },
+  "dependencies": {
+    "python": "3.11.15",
+    "numpy": "2.4.6"
+  },
+  "streams": 120,
+  "observations": 34560,
+  "predictions": 172800,
+  "storage_cells": {
+    "frozen": 16,
+    "online_order1": 16,
+    "online_order2": 64,
+    "bank2": 32,
+    "bank3": 48
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  }
+}
