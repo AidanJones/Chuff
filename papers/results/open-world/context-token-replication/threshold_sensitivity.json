@@ -1,0 +1,3401 @@
+{
+  "schema": "chuff.context-token-threshold-sensitivity.v1",
+  "results": [
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9944444444444444,
+        "B": 0.0,
+        "unexplained": 0.005555555555555555,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9583333333333331,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 7.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "unexplained": 0.01041666666666667,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04236111111111112,
+        "B": 0.9576388888888887,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.04236111111111112,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 7.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04131944444444446,
+        "B": 0.9413194444444446,
+        "unexplained": 0.017361111111111112,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.04131944444444446,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9881944444444444,
+        "B": 0.0013888888888888887,
+        "uncertain": 0.010416666666666666
+      },
+      "middle_false_switch_rate": 0.9895833333333333,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.056597222222222215,
+        "B": 0.0,
+        "unexplained": 0.929861111111111,
+        "uncertain": 0.013541666666666669
+      },
+      "middle_false_switch_rate": 0.056597222222222215,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.4583333333333334,
+        "uncertain": 0.14583333333333334
+      },
+      "middle_false_switch_rate": 0.8541666666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "unexplained": 0.30208333333333337,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.40069444444444446,
+        "B": 0.45833333333333337,
+        "uncertain": 0.14097222222222222
+      },
+      "middle_false_switch_rate": 0.8590277777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.3715277777777778,
+        "B": 0.29166666666666663,
+        "unexplained": 0.3368055555555556,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.6631944444444444,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.5121527777777778,
+        "B": 0.4229166666666666,
+        "uncertain": 0.06493055555555556
+      },
+      "middle_false_switch_rate": 0.9350694444444444,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.12743055555555555,
+        "B": 0.07048611111111111,
+        "unexplained": 0.8020833333333335,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.19791666666666663,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.5059027777777777,
+        "B": 0.42673611111111115,
+        "uncertain": 0.06736111111111112
+      },
+      "middle_false_switch_rate": 0.9326388888888888,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1204861111111111,
+        "B": 0.06979166666666667,
+        "unexplained": 0.8097222222222222,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.19027777777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9930555555555555,
+        "B": 0.0,
+        "unexplained": 0.006597222222222222,
+        "uncertain": 0.0003472222222222222
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "unexplained": 0.9166666666666669,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9583333333333334,
+        "B": 0.029513888888888888,
+        "uncertain": 0.01215277777777778
+      },
+      "middle_false_switch_rate": 0.9878472222222222,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.10798611111111112,
+        "B": 0.021875,
+        "unexplained": 0.8701388888888888,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.1298611111111111,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.375,
+        "B": 0.30208333333333337,
+        "uncertain": 0.3229166666666666
+      },
+      "middle_false_switch_rate": 0.6770833333333331,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9479166666666669,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.38541666666666663,
+        "B": 0.32326388888888896,
+        "uncertain": 0.2913194444444444
+      },
+      "middle_false_switch_rate": 0.7086805555555553,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.055902777777777767,
+        "B": 0.02222222222222222,
+        "unexplained": 0.9218750000000001,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.078125,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9819444444444444,
+        "B": 0.017361111111111115,
+        "uncertain": 0.0006944444444444444
+      },
+      "middle_false_switch_rate": 0.9993055555555554,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.6,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06215277777777777,
+        "B": 0.0,
+        "unexplained": 0.9378472222222223,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.06215277777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9940972222222222,
+        "B": 0.0,
+        "unexplained": 0.005555555555555555,
+        "uncertain": 0.0003472222222222222
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "unexplained": 0.01041666666666667,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04236111111111112,
+        "B": 0.9475694444444447,
+        "uncertain": 0.010069444444444445
+      },
+      "middle_false_switch_rate": 0.04236111111111112,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.040625000000000015,
+        "B": 0.9406250000000002,
+        "unexplained": 0.017361111111111112,
+        "uncertain": 0.0013888888888888887
+      },
+      "middle_false_switch_rate": 0.040625000000000015,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0006944444444444444,
+        "uncertain": 0.011458333333333333
+      },
+      "middle_false_switch_rate": 0.9885416666666665,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.05590277777777777,
+        "B": 0.0,
+        "unexplained": 0.929513888888889,
+        "uncertain": 0.014583333333333335
+      },
+      "middle_false_switch_rate": 0.05590277777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "uncertain": 0.30208333333333337
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "unexplained": 0.30208333333333337,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.39618055555555554,
+        "B": 0.32013888888888886,
+        "uncertain": 0.28368055555555555
+      },
+      "middle_false_switch_rate": 0.7163194444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.37013888888888885,
+        "B": 0.29166666666666663,
+        "unexplained": 0.3368055555555556,
+        "uncertain": 0.0013888888888888887
+      },
+      "middle_false_switch_rate": 0.6618055555555554,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.4892361111111112,
+        "B": 0.39375,
+        "uncertain": 0.1170138888888889
+      },
+      "middle_false_switch_rate": 0.882986111111111,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.1236111111111111,
+        "B": 0.06979166666666667,
+        "unexplained": 0.8020833333333335,
+        "uncertain": 0.0045138888888888885
+      },
+      "middle_false_switch_rate": 0.19340277777777773,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.4833333333333333,
+        "B": 0.39861111111111114,
+        "uncertain": 0.11805555555555558
+      },
+      "middle_false_switch_rate": 0.8819444444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1173611111111111,
+        "B": 0.06944444444444445,
+        "unexplained": 0.8097222222222222,
+        "uncertain": 0.003472222222222222
+      },
+      "middle_false_switch_rate": 0.18680555555555553,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9927083333333333,
+        "B": 0.0,
+        "unexplained": 0.00625,
+        "uncertain": 0.0010416666666666667
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "unexplained": 0.9166666666666669,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1392361111111111,
+        "B": 0.029513888888888888,
+        "uncertain": 0.8312500000000002
+      },
+      "middle_false_switch_rate": 0.16875,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1076388888888889,
+        "B": 0.021875,
+        "unexplained": 0.8701388888888888,
+        "uncertain": 0.0003472222222222222
+      },
+      "middle_false_switch_rate": 0.12951388888888887,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.375,
+        "B": 0.30208333333333337,
+        "uncertain": 0.3229166666666666
+      },
+      "middle_false_switch_rate": 0.6770833333333331,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9479166666666669,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.3826388888888889,
+        "B": 0.32048611111111114,
+        "uncertain": 0.29687500000000006
+      },
+      "middle_false_switch_rate": 0.7031249999999999,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.055555555555555546,
+        "B": 0.02222222222222222,
+        "unexplained": 0.9218750000000001,
+        "uncertain": 0.0003472222222222222
+      },
+      "middle_false_switch_rate": 0.07777777777777778,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9381944444444446,
+        "B": 0.017361111111111115,
+        "uncertain": 0.044444444444444446
+      },
+      "middle_false_switch_rate": 0.9555555555555555,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.7,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06180555555555555,
+        "B": 0.0,
+        "unexplained": 0.9378472222222223,
+        "uncertain": 0.0003472222222222222
+      },
+      "middle_false_switch_rate": 0.06180555555555555,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.992013888888889,
+        "B": 0.0,
+        "unexplained": 0.005555555555555555,
+        "uncertain": 0.0024305555555555556
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.03125,
+        "B": 0.9479166666666669,
+        "unexplained": 0.01041666666666667,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.03125,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04236111111111112,
+        "B": 0.9475694444444447,
+        "uncertain": 0.010069444444444445
+      },
+      "middle_false_switch_rate": 0.04236111111111112,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.030555555555555555,
+        "B": 0.9385416666666668,
+        "unexplained": 0.017361111111111112,
+        "uncertain": 0.01354166666666667
+      },
+      "middle_false_switch_rate": 0.030555555555555555,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0006944444444444444,
+        "uncertain": 0.011458333333333333
+      },
+      "middle_false_switch_rate": 0.9885416666666665,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.05590277777777777,
+        "B": 0.0,
+        "unexplained": 0.9291666666666667,
+        "uncertain": 0.014930555555555558
+      },
+      "middle_false_switch_rate": 0.05590277777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "uncertain": 0.30208333333333337
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.30208333333333337,
+        "unexplained": 0.30208333333333337,
+        "uncertain": 0.3333333333333334
+      },
+      "middle_false_switch_rate": 0.3645833333333334,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.39513888888888893,
+        "B": 0.31979166666666664,
+        "uncertain": 0.28506944444444443
+      },
+      "middle_false_switch_rate": 0.7149305555555556,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.07152777777777777,
+        "B": 0.2881944444444444,
+        "unexplained": 0.3368055555555556,
+        "uncertain": 0.30347222222222214
+      },
+      "middle_false_switch_rate": 0.3597222222222222,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.4729166666666666,
+        "B": 0.3756944444444445,
+        "uncertain": 0.15138888888888888
+      },
+      "middle_false_switch_rate": 0.8486111111111113,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08055555555555556,
+        "B": 0.05069444444444444,
+        "unexplained": 0.8020833333333335,
+        "uncertain": 0.06666666666666667
+      },
+      "middle_false_switch_rate": 0.13125,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.4645833333333333,
+        "B": 0.38125,
+        "uncertain": 0.1541666666666667
+      },
+      "middle_false_switch_rate": 0.8458333333333333,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.07569444444444444,
+        "B": 0.0517361111111111,
+        "unexplained": 0.8097222222222222,
+        "uncertain": 0.06284722222222222
+      },
+      "middle_false_switch_rate": 0.12743055555555557,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9909722222222221,
+        "B": 0.0,
+        "unexplained": 0.00625,
+        "uncertain": 0.002777777777777778
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "unexplained": 0.9166666666666669,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.11944444444444446,
+        "B": 0.029513888888888888,
+        "uncertain": 0.8510416666666667
+      },
+      "middle_false_switch_rate": 0.14895833333333333,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.10694444444444445,
+        "B": 0.012500000000000002,
+        "unexplained": 0.8701388888888888,
+        "uncertain": 0.010416666666666668
+      },
+      "middle_false_switch_rate": 0.11944444444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.375,
+        "B": 0.30208333333333337,
+        "uncertain": 0.3229166666666666
+      },
+      "middle_false_switch_rate": 0.6770833333333331,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.3826388888888889,
+        "B": 0.3201388888888889,
+        "uncertain": 0.2972222222222223
+      },
+      "middle_false_switch_rate": 0.7027777777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.039930555555555566,
+        "B": 0.011458333333333336,
+        "unexplained": 0.9218750000000001,
+        "uncertain": 0.026736111111111106
+      },
+      "middle_false_switch_rate": 0.0513888888888889,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.11875,
+        "B": 0.017361111111111115,
+        "uncertain": 0.8638888888888888
+      },
+      "middle_false_switch_rate": 0.1361111111111111,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.8,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06076388888888889,
+        "B": 0.0,
+        "unexplained": 0.9378472222222223,
+        "uncertain": 0.0013888888888888887
+      },
+      "middle_false_switch_rate": 0.06076388888888889,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0,
+        "unexplained": 0.005555555555555555,
+        "uncertain": 0.006597222222222222
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.03125,
+        "B": 0.9375,
+        "unexplained": 0.0,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.03125,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04236111111111112,
+        "B": 0.9475694444444447,
+        "uncertain": 0.010069444444444445
+      },
+      "middle_false_switch_rate": 0.04236111111111112,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.030555555555555555,
+        "B": 0.9267361111111111,
+        "unexplained": 0.007291666666666667,
+        "uncertain": 0.035416666666666666
+      },
+      "middle_false_switch_rate": 0.030555555555555555,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9166666666666669,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0006944444444444444,
+        "uncertain": 0.011458333333333333
+      },
+      "middle_false_switch_rate": 0.9885416666666665,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.05347222222222222,
+        "B": 0.0,
+        "unexplained": 0.899652777777778,
+        "uncertain": 0.046875
+      },
+      "middle_false_switch_rate": 0.05347222222222222,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "uncertain": 0.30208333333333337
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9375
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.39513888888888893,
+        "B": 0.31979166666666664,
+        "uncertain": 0.28506944444444443
+      },
+      "middle_false_switch_rate": 0.7149305555555556,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06666666666666667,
+        "B": 0.009027777777777777,
+        "unexplained": 0.06979166666666667,
+        "uncertain": 0.8545138888888888
+      },
+      "middle_false_switch_rate": 0.07569444444444444,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.46979166666666666,
+        "B": 0.3645833333333333,
+        "uncertain": 0.16562499999999997
+      },
+      "middle_false_switch_rate": 0.8343750000000001,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05243055555555555,
+        "B": 0.01701388888888889,
+        "unexplained": 0.7944444444444445,
+        "uncertain": 0.1361111111111111
+      },
+      "middle_false_switch_rate": 0.06944444444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.46006944444444436,
+        "B": 0.36944444444444446,
+        "uncertain": 0.17048611111111114
+      },
+      "middle_false_switch_rate": 0.8295138888888888,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.046875,
+        "B": 0.015625,
+        "unexplained": 0.8027777777777777,
+        "uncertain": 0.13472222222222224
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9805555555555556,
+        "B": 0.0,
+        "unexplained": 0.005902777777777777,
+        "uncertain": 0.013541666666666665
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.07291666666666667,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9270833333333331
+      },
+      "middle_false_switch_rate": 0.07291666666666667,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.11944444444444446,
+        "B": 0.029513888888888888,
+        "uncertain": 0.8510416666666667
+      },
+      "middle_false_switch_rate": 0.14895833333333333,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.07048611111111111,
+        "B": 0.0013888888888888887,
+        "unexplained": 0.04826388888888889,
+        "uncertain": 0.8798611111111112
+      },
+      "middle_false_switch_rate": 0.071875,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.375,
+        "B": 0.30208333333333337,
+        "uncertain": 0.3229166666666666
+      },
+      "middle_false_switch_rate": 0.6770833333333331,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.3826388888888889,
+        "B": 0.3201388888888889,
+        "uncertain": 0.2972222222222223
+      },
+      "middle_false_switch_rate": 0.7027777777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.039930555555555566,
+        "B": 0.0006944444444444444,
+        "unexplained": 0.9211805555555557,
+        "uncertain": 0.03819444444444444
+      },
+      "middle_false_switch_rate": 0.040625000000000015,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.02083333333333334
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1111111111111111,
+        "B": 0.017361111111111115,
+        "uncertain": 0.8715277777777778
+      },
+      "middle_false_switch_rate": 0.1284722222222222,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.9,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04097222222222223,
+        "B": 0.0,
+        "unexplained": 0.9378472222222223,
+        "uncertain": 0.02118055555555556
+      },
+      "middle_false_switch_rate": 0.04097222222222223,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0,
+        "unexplained": 0.0010416666666666667,
+        "uncertain": 0.01111111111111111
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.03125,
+        "B": 0.9375,
+        "unexplained": 0.0,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.03125,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04236111111111112,
+        "B": 0.9475694444444447,
+        "uncertain": 0.010069444444444445
+      },
+      "middle_false_switch_rate": 0.04236111111111112,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.030555555555555555,
+        "B": 0.9267361111111111,
+        "unexplained": 0.005208333333333333,
+        "uncertain": 0.0375
+      },
+      "middle_false_switch_rate": 0.030555555555555555,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.9166666666666669,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0006944444444444444,
+        "uncertain": 0.011458333333333333
+      },
+      "middle_false_switch_rate": 0.9885416666666665,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.05347222222222222,
+        "B": 0.0,
+        "unexplained": 0.899652777777778,
+        "uncertain": 0.046875
+      },
+      "middle_false_switch_rate": 0.05347222222222222,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "uncertain": 0.30208333333333337
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9375
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.39513888888888893,
+        "B": 0.31979166666666664,
+        "uncertain": 0.28506944444444443
+      },
+      "middle_false_switch_rate": 0.7149305555555556,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06666666666666667,
+        "B": 0.009027777777777777,
+        "unexplained": 0.021180555555555557,
+        "uncertain": 0.9031249999999998
+      },
+      "middle_false_switch_rate": 0.07569444444444444,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.4559027777777777,
+        "B": 0.3621527777777777,
+        "uncertain": 0.18194444444444444
+      },
+      "middle_false_switch_rate": 0.8180555555555556,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05243055555555555,
+        "B": 0.01701388888888889,
+        "unexplained": 0.6041666666666665,
+        "uncertain": 0.32638888888888895
+      },
+      "middle_false_switch_rate": 0.06944444444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.4444444444444445,
+        "B": 0.36666666666666675,
+        "uncertain": 0.1888888888888889
+      },
+      "middle_false_switch_rate": 0.8111111111111111,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.046875,
+        "B": 0.015625,
+        "unexplained": 0.6135416666666665,
+        "uncertain": 0.32395833333333335
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9805555555555556,
+        "B": 0.0,
+        "unexplained": 0.0006944444444444444,
+        "uncertain": 0.01875
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.07291666666666667,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9270833333333331
+      },
+      "middle_false_switch_rate": 0.07291666666666667,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.11944444444444446,
+        "B": 0.029513888888888888,
+        "uncertain": 0.8510416666666667
+      },
+      "middle_false_switch_rate": 0.14895833333333333,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.07048611111111111,
+        "B": 0.0013888888888888887,
+        "unexplained": 0.03715277777777778,
+        "uncertain": 0.890972222222222
+      },
+      "middle_false_switch_rate": 0.071875,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.375,
+        "B": 0.30208333333333337,
+        "uncertain": 0.3229166666666666
+      },
+      "middle_false_switch_rate": 0.6770833333333331,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.02083333333333334
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.3826388888888889,
+        "B": 0.3201388888888889,
+        "uncertain": 0.2972222222222223
+      },
+      "middle_false_switch_rate": 0.7027777777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.039930555555555566,
+        "B": 0.0006944444444444444,
+        "unexplained": 0.8822916666666666,
+        "uncertain": 0.07708333333333334
+      },
+      "middle_false_switch_rate": 0.040625000000000015,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9270833333333331,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.1111111111111111,
+        "B": 0.015625000000000003,
+        "uncertain": 0.873263888888889
+      },
+      "middle_false_switch_rate": 0.1267361111111111,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.95,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04097222222222223,
+        "B": 0.0,
+        "unexplained": 0.9097222222222221,
+        "uncertain": 0.04930555555555556
+      },
+      "middle_false_switch_rate": 0.04097222222222223,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9878472222222222,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.01215277777777778
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.9479166666666669,
+        "uncertain": 0.01041666666666667
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.03125,
+        "B": 0.9375,
+        "unexplained": 0.0,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.03125,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04131944444444446,
+        "B": 0.9472222222222224,
+        "uncertain": 0.011458333333333338
+      },
+      "middle_false_switch_rate": 0.04131944444444446,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.030555555555555555,
+        "B": 0.9267361111111111,
+        "unexplained": 0.0,
+        "uncertain": 0.04270833333333333
+      },
+      "middle_false_switch_rate": 0.030555555555555555,
+      "known_context_confirmation": {
+        "1": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        },
+        "2": {
+          "resolved": 30,
+          "total": 30,
+          "median_resolved": 9.0
+        }
+      }
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 1.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "unexplained": 0.6145833333333333,
+        "uncertain": 0.3333333333333334
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.940625,
+        "B": 0.0,
+        "uncertain": 0.059375
+      },
+      "middle_false_switch_rate": 0.940625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.05243055555555555,
+        "B": 0.0,
+        "unexplained": 0.6333333333333333,
+        "uncertain": 0.3142361111111111
+      },
+      "middle_false_switch_rate": 0.05243055555555555,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3958333333333334,
+        "B": 0.30208333333333337,
+        "uncertain": 0.30208333333333337
+      },
+      "middle_false_switch_rate": 0.6979166666666669,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.0625,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9375
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.38125000000000003,
+        "B": 0.3069444444444444,
+        "uncertain": 0.31180555555555556
+      },
+      "middle_false_switch_rate": 0.6881944444444446,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.06666666666666667,
+        "B": 0.009027777777777777,
+        "unexplained": 0.008333333333333333,
+        "uncertain": 0.9159722222222223
+      },
+      "middle_false_switch_rate": 0.07569444444444444,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.3347222222222222,
+        "B": 0.26979166666666665,
+        "uncertain": 0.39548611111111115
+      },
+      "middle_false_switch_rate": 0.604513888888889,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05243055555555555,
+        "B": 0.01701388888888889,
+        "unexplained": 0.4871527777777777,
+        "uncertain": 0.4434027777777778
+      },
+      "middle_false_switch_rate": 0.06944444444444445,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.32187499999999997,
+        "B": 0.2746527777777778,
+        "uncertain": 0.4034722222222223
+      },
+      "middle_false_switch_rate": 0.5965277777777778,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.046875,
+        "B": 0.015625,
+        "unexplained": 0.4944444444444444,
+        "uncertain": 0.44305555555555554
+      },
+      "middle_false_switch_rate": 0.0625,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 1.0,
+        "B": 0.0,
+        "uncertain": 0.0
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.9795138888888889,
+        "B": 0.0,
+        "unexplained": 0.0006944444444444444,
+        "uncertain": 0.019791666666666666
+      },
+      "middle_false_switch_rate": 0.0,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.07291666666666667,
+        "B": 0.0,
+        "unexplained": 0.0,
+        "uncertain": 0.9270833333333331
+      },
+      "middle_false_switch_rate": 0.07291666666666667,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.11631944444444446,
+        "B": 0.02222222222222222,
+        "uncertain": 0.8614583333333334
+      },
+      "middle_false_switch_rate": 0.1385416666666667,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.07048611111111111,
+        "B": 0.0013888888888888887,
+        "unexplained": 0.02951388888888889,
+        "uncertain": 0.898611111111111
+      },
+      "middle_false_switch_rate": 0.071875,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.05208333333333332,
+        "B": 0.0,
+        "uncertain": 0.9479166666666669
+      },
+      "middle_false_switch_rate": 0.05208333333333332,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9375,
+        "uncertain": 0.02083333333333334
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.09062500000000001,
+        "B": 0.05277777777777778,
+        "uncertain": 0.8565972222222222
+      },
+      "middle_false_switch_rate": 0.14340277777777777,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.039930555555555566,
+        "B": 0.0006944444444444444,
+        "unexplained": 0.8670138888888889,
+        "uncertain": 0.09236111111111113
+      },
+      "middle_false_switch_rate": 0.040625000000000015,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.08333333333333336,
+        "B": 0.0,
+        "uncertain": 0.9166666666666669
+      },
+      "middle_false_switch_rate": 0.08333333333333336,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_context_fractions": {
+        "A": 0.04166666666666668,
+        "B": 0.0,
+        "unexplained": 0.9270833333333331,
+        "uncertain": 0.03125
+      },
+      "middle_false_switch_rate": 0.04166666666666668,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.10937499999999999,
+        "B": 0.007638888888888889,
+        "uncertain": 0.882986111111111
+      },
+      "middle_false_switch_rate": 0.11701388888888889,
+      "known_context_confirmation": null
+    },
+    {
+      "threshold": 0.99,
+      "bank": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_context_fractions": {
+        "A": 0.04097222222222223,
+        "B": 0.0,
+        "unexplained": 0.9055555555555554,
+        "uncertain": 0.05347222222222223
+      },
+      "middle_false_switch_rate": 0.04097222222222223,
+      "known_context_confirmation": null
+    }
+  ]
+}

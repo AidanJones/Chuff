@@ -233,7 +233,7 @@ ownership/latency, smoothing and within-window floor semantics.
 
 ### Already-done, do not redo
 
-Token pilot, PCEN/MCRA adapters, matched-budget frontend comparison,
+Token pilot and frozen reserved-seed context replication (paper 12), PCEN/MCRA adapters, matched-budget frontend comparison,
 continuous-STFT framing primitives, recorded catalog + integration,
 feature-probe infrastructure, localization controls, the
 Babbling/grounding/two-unit findings recorded in
@@ -273,8 +273,12 @@ Babbling/grounding/two-unit findings recorded in
    **Done** — evaluator-side causal matching comparison in
    `python/src/chuff_mpu/sim/pitch_alignment_experiment.py`; follow-up
    `ch-6w4.10.10` tracks integrating matching into a learner.
-4. Then the open-world programme children (`ch-6w4.3.1.2` freeze and
-   replicate first), once the waveform-only loop is stable.
+4. `ch-6w4.3.1.2` — freeze and replicate the token pilot on reserved
+   seeds with unseen rule families, matched-history probes and sensitivity
+   grids. **Done** — paper 12 and
+   `papers/results/open-world/context-token-replication/`; next
+   open-world children are `ch-6w4.3.1.3` (matched audio) and
+   `ch-6w4.3.1.7` (selective model expansion).
 
 Validation command for the python track: `cd python && uv run
 --with pytest pytest -q`.

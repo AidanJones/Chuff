@@ -210,7 +210,8 @@ core memory and frozen acoustic studies remain unchanged.
 
 Beads `ch-6w4.3.1.2` owns frozen replication, unseen rule families,
 matched-history retention, confidence sensitivity, a standalone IID null
-predictor and budget-matched comparisons. `ch-6w4.3.1.7` investigates when
+predictor and budget-matched comparisons; its executed archive and results
+are reported in [paper 12](12-frozen-context-inference-replication.md). `ch-6w4.3.1.7` investigates when
 to propose a richer temporal model rather than persist with an inadequate
 bank or overfit random input. Those choices must be frozen before opening
 reserved seeds.

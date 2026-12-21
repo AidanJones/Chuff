@@ -1,0 +1,84 @@
+{
+  "schema": "chuff.context-token-replication-archive.v1",
+  "phase": "reserved-seed replication",
+  "source_sha256": {
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/context_replication.py": "ced6efce8f3037e65bc591b6552a46702045f535858ddc975e454258031e6c1c",
+    "python/src/chuff_mpu/sim/context_experiment.py": "a69ec0338c2ad46481fac34c94452426db34e200f3be0789ce6602bafd07b8da",
+    "python/src/chuff_mpu/sim/context_replication_experiment.py": "9a56b7e874ba6c92743a52901d380df037beb9041f6a2134e22c58e1cade54d3",
+    "python/src/chuff_mpu/sim/audit_context_replication.py": "f0c3e07cb2d697bed2c5c9905a2e40fff8a599919a3d027d4dc502f62e8ec73f",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "5b0c04f1a644612525a65678dbd22b74b25f7e18ba9041ffcd9369d101fc0ad2"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "d427550817284b003004abfbfb3ed492ef563f4b9ca3c91c8072d88228555d9a",
+    "summary.json": "2deea7c0106fd4f37fe3619b1be3abf9cc5896f5c0dd75c0ba010e0c5ca727ea",
+    "report.json": "db4451a4d8b1fbedacb9515c237a1549a263c7409fe39d6682eef40c2d258bce",
+    "report.md": "07a71acb93c573af146192cac7ace0d080f0397d3988d57974882075a67b475d",
+    "threshold_sensitivity.json": "6deb3db5be8f566f58e81369ae00ae532806c26aacb0d38753da6eca3997ed5b",
+    "sensitivity.json": "3e9be13a4b8d235d6b555e3ce95e1c556fa1310bf385e305470102e089c83c89"
+  },
+  "dependencies": {
+    "python": "3.11.16",
+    "numpy": "2.4.6"
+  },
+  "streams": 540,
+  "observations": 155520,
+  "predictions": 1399680,
+  "modes": [
+    "frozen",
+    "online_order1",
+    "online_order2",
+    "frozen_order2",
+    "mixed_order1",
+    "mixed_order2",
+    "bank2",
+    "bank3",
+    "iid_seen"
+  ],
+  "predictor_resources": {
+    "frozen": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order1": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "frozen_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "mixed_order1": {
+      "probability_cells": 16,
+      "training_observations": 12000
+    },
+    "mixed_order2": {
+      "probability_cells": 64,
+      "training_observations": 12000
+    },
+    "bank2": {
+      "probability_cells": 32,
+      "training_observations": 12000
+    },
+    "bank3": {
+      "probability_cells": 48,
+      "training_observations": 12000
+    },
+    "iid_seen": {
+      "probability_cells": 4,
+      "training_observations": 0
+    }
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  }
+}

@@ -1,0 +1,3317 @@
+{
+  "schema": "chuff.context-token-parameter-sensitivity.v1",
+  "entries": [
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.030464499953370337,
+        "bootstrap_95": [
+          0.030464499953370337,
+          0.030464499953370337
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.12707442663993615,
+        "bootstrap_95": [
+          0.12707442663993615,
+          0.12707442663993615
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.01041666666666667,
+        "bootstrap_95": [
+          0.01041666666666667,
+          0.01041666666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.6306394876308876,
+        "bootstrap_95": [
+          2.6306394876308876,
+          2.6306394876308876
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.9728074666161093,
+        "bootstrap_95": [
+          2.9728074666161093,
+          2.9728074666161093
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.3229166666666666,
+        "bootstrap_95": [
+          0.3229166666666666,
+          0.3229166666666666
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.5934853906977318,
+        "bootstrap_95": [
+          2.534508515144598,
+          2.651745634217048
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.2364583333333333,
+        "bootstrap_95": [
+          0.2194444444444445,
+          0.25312500000000004
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.11204923426201481,
+        "bootstrap_95": [
+          0.11204923426201481,
+          0.11204923426201481
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.769011611828184,
+        "bootstrap_95": [
+          0.769011611828184,
+          0.769011611828184
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.9583333333333331,
+        "bootstrap_95": [
+          0.9583333333333331,
+          0.9583333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.786201591568221,
+        "bootstrap_95": [
+          2.786201591568221,
+          2.786201591568221
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.10416666666666664,
+        "bootstrap_95": [
+          0.10416666666666664,
+          0.10416666666666664
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.497288246866999,
+        "bootstrap_95": [
+          2.497288246866999,
+          2.497288246866999
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.9583333333333331,
+        "bootstrap_95": [
+          0.9583333333333331,
+          0.9583333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.16297854504562684,
+        "bootstrap_95": [
+          0.12518921306244152,
+          0.20351636840793585
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0010416666666666667,
+        "bootstrap_95": [
+          0.0,
+          0.0027777777777777775
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2456209984255488,
+        "bootstrap_95": [
+          0.205487151230058,
+          0.2922652716132259
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.011805555555555559,
+        "bootstrap_95": [
+          0.01041666666666667,
+          0.013541666666666669
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.672664443660282,
+        "bootstrap_95": [
+          2.6505101749253943,
+          2.695357317727002
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.03680555555555555,
+        "bootstrap_95": [
+          0.02569444444444445,
+          0.04895833333333333
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.877492858474087,
+        "bootstrap_95": [
+          2.836058136829126,
+          2.914125097449958
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.309375,
+        "bootstrap_95": [
+          0.3003472222222222,
+          0.3187499999999999
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.6066163656809183,
+        "bootstrap_95": [
+          2.5467998915220122,
+          2.6666208577907033
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.24305555555555552,
+        "bootstrap_95": [
+          0.22534722222222223,
+          0.2614583333333333
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.24096035277225383,
+        "bootstrap_95": [
+          0.20524650211668052,
+          0.27892328603735145
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.001736111111111111,
+        "bootstrap_95": [
+          0.0,
+          0.0038194444444444443
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.8891721907034237,
+        "bootstrap_95": [
+          0.8583137062234079,
+          0.9214502978579185
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.9121527777777777,
+        "bootstrap_95": [
+          0.8972222222222221,
+          0.925
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.748668071138679,
+        "bootstrap_95": [
+          2.728780295279648,
+          2.7650148309694265
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.10972222222222222,
+        "bootstrap_95": [
+          0.10520833333333332,
+          0.11493055555555555
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.5089827006309764,
+        "bootstrap_95": [
+          2.487433779635171,
+          2.531574037116544
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.9225694444444444,
+        "bootstrap_95": [
+          0.9104166666666667,
+          0.9336805555555556
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.03059816818855095,
+        "bootstrap_95": [
+          0.03059816818855095,
+          0.03059816818855095
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.1269830710793607,
+        "bootstrap_95": [
+          0.1269830710793607,
+          0.1269830710793607
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.01041666666666667,
+        "bootstrap_95": [
+          0.01041666666666667,
+          0.01041666666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.5502804240471895,
+        "bootstrap_95": [
+          1.5502804240471895,
+          1.5502804240471895
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.3229166666666666,
+        "bootstrap_95": [
+          0.3229166666666666,
+          0.3229166666666666
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.65625,
+        "bootstrap_95": [
+          0.65625,
+          0.65625
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.9078374866078787,
+        "bootstrap_95": [
+          2.9078374866078787,
+          2.9078374866078787
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.3229166666666666,
+        "bootstrap_95": [
+          0.3229166666666666,
+          0.3229166666666666
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.7775060460040963,
+        "bootstrap_95": [
+          1.748592022761274,
+          1.8067980044387921
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.2625,
+        "bootstrap_95": [
+          0.2385416666666667,
+          0.28715277777777776
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.5243055555555556,
+        "bootstrap_95": [
+          0.5013888888888889,
+          0.5479166666666665
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.12010553474085699,
+        "bootstrap_95": [
+          0.12010553474085699,
+          0.12010553474085699
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.04166666666666668,
+        "bootstrap_95": [
+          0.04166666666666668,
+          0.04166666666666668
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.9083192128205574,
+        "bootstrap_95": [
+          0.9083192128205574,
+          0.9083192128205574
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.9583333333333331,
+        "bootstrap_95": [
+          0.9583333333333331,
+          0.9583333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.0703314322591835,
+        "bootstrap_95": [
+          2.0703314322591835,
+          2.0703314322591835
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.10416666666666664,
+        "bootstrap_95": [
+          0.10416666666666664,
+          0.10416666666666664
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.6458333333333331,
+        "bootstrap_95": [
+          0.6458333333333331,
+          0.6458333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.4226779532765452,
+        "bootstrap_95": [
+          1.4226779532765452,
+          1.4226779532765452
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.9583333333333331,
+        "bootstrap_95": [
+          0.9583333333333331,
+          0.9583333333333331
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.01041666666666667,
+        "bootstrap_95": [
+          0.01041666666666667,
+          0.01041666666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.17449929841578865,
+        "bootstrap_95": [
+          0.13472536195636692,
+          0.21640235265666755
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.001736111111111111,
+        "bootstrap_95": [
+          0.0,
+          0.0038194444444444443
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.04618055555555556,
+        "bootstrap_95": [
+          0.03263888888888889,
+          0.061111111111111116
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2538401664072059,
+        "bootstrap_95": [
+          0.21239439949878636,
+          0.3008621246101744
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0010416666666666667,
+        "bootstrap_95": [
+          0.0,
+          0.0027777777777777775
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.052777777777777785,
+        "bootstrap_95": [
+          0.038888888888888896,
+          0.06875000000000002
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5538003481975007,
+        "bootstrap_95": [
+          1.5501690789712708,
+          1.5581052087137508
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.3475694444444445,
+        "bootstrap_95": [
+          0.3378472222222222,
+          0.35763888888888895
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.626736111111111,
+        "bootstrap_95": [
+          0.6166666666666667,
+          0.6357638888888889
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.800892885926072,
+        "bootstrap_95": [
+          2.7637670555477007,
+          2.8343176990240013
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.003125,
+        "bootstrap_95": [
+          0.0010416666666666667,
+          0.005555555555555555
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.34236111111111106,
+        "bootstrap_95": [
+          0.33437500000000003,
+          0.3513888888888888
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.7838471458207645,
+        "bootstrap_95": [
+          1.7565827513237453,
+          1.8123979569891717
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.2673611111111111,
+        "bootstrap_95": [
+          0.2409722222222222,
+          0.2944444444444444
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.5263888888888889,
+        "bootstrap_95": [
+          0.5041666666666667,
+          0.5482638888888889
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2593789967422943,
+        "bootstrap_95": [
+          0.2218307213819839,
+          0.29817162611324827
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0038194444444444443,
+        "bootstrap_95": [
+          0.0006944444444444444,
+          0.007291666666666667
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.08263888888888887,
+        "bootstrap_95": [
+          0.07152777777777779,
+          0.09444444444444443
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.9909703386105541,
+        "bootstrap_95": [
+          0.9695760398340023,
+          1.0136317686790728
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.013194444444444444,
+        "bootstrap_95": [
+          0.006944444444444444,
+          0.02013888888888889
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.915625,
+        "bootstrap_95": [
+          0.9024305555555555,
+          0.9274305555555554
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.0358305993522463,
+        "bootstrap_95": [
+          2.022461091361211,
+          2.048449429279984
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.1111111111111111,
+        "bootstrap_95": [
+          0.10555555555555556,
+          0.11736111111111108
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.6395833333333335,
+        "bootstrap_95": [
+          0.6347222222222222,
+          0.6440972222222222
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 4,
+      "mode": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.4461605610413244,
+        "bootstrap_95": [
+          1.4369103401167123,
+          1.456262935957544
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.9149305555555555,
+        "bootstrap_95": [
+          0.8972222222222223,
+          0.9309027777777779
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.04409722222222222,
+        "bootstrap_95": [
+          0.03090277777777778,
+          0.05868055555555556
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.030464451594852907,
+        "bootstrap_95": [
+          0.030464451594852907,
+          0.030464451594852907
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.39088112509610595,
+        "bootstrap_95": [
+          0.39088112509610595,
+          0.39088112509610595
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.01041666666666667,
+        "bootstrap_95": [
+          0.01041666666666667,
+          0.01041666666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.6258132335066917,
+        "bootstrap_95": [
+          2.6258132335066917,
+          2.6258132335066917
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.8561686439483953,
+        "bootstrap_95": [
+          2.8561686439483953,
+          2.8561686439483953
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.28125,
+        "bootstrap_95": [
+          0.28125,
+          0.28125
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.6981443963146208,
+        "bootstrap_95": [
+          2.635439362804283,
+          2.75941354856635
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.10798611111111113,
+        "bootstrap_95": [
+          0.09201388888888887,
+          0.12395833333333335
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.11204366229527668,
+        "bootstrap_95": [
+          0.11204366229527668,
+          0.11204366229527668
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.0784830961436367,
+        "bootstrap_95": [
+          1.0784830961436367,
+          1.0784830961436367
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.8333333333333331,
+        "bootstrap_95": [
+          0.8333333333333331,
+          0.8333333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 3.5043358460461747,
+        "bootstrap_95": [
+          3.5043358460461747,
+          3.5043358460461747
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.10416666666666664,
+        "bootstrap_95": [
+          0.10416666666666664,
+          0.10416666666666664
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 2.696082212090773,
+        "bootstrap_95": [
+          2.696082212090773,
+          2.696082212090773
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.8333333333333331,
+        "bootstrap_95": [
+          0.8333333333333331,
+          0.8333333333333331
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.16371736502185874,
+        "bootstrap_95": [
+          0.12527383621066876,
+          0.2053501079295029
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.4983728022083148,
+        "bootstrap_95": [
+          0.45915950034729996,
+          0.5445232582178675
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.009027777777777777,
+        "bootstrap_95": [
+          0.007638888888888888,
+          0.010069444444444447
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.650873363518936,
+        "bootstrap_95": [
+          2.632259761282538,
+          2.6694467371571244
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0010416666666666667,
+        "bootstrap_95": [
+          0.0,
+          0.0027777777777777775
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.733584601371656,
+        "bootstrap_95": [
+          2.6671735424158327,
+          2.792675454099806
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.2451388888888889,
+        "bootstrap_95": [
+          0.22708333333333333,
+          0.26145833333333335
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.7153849330094406,
+        "bootstrap_95": [
+          2.655351021338445,
+          2.775027277171102
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.11944444444444445,
+        "bootstrap_95": [
+          0.10138888888888889,
+          0.13854166666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.24086427737063124,
+        "bootstrap_95": [
+          0.20468948758521854,
+          0.2795998264406685
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.2403466675051176,
+        "bootstrap_95": [
+          1.1958871583894797,
+          1.2894298665026858
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.7392361111111111,
+        "bootstrap_95": [
+          0.6989583333333333,
+          0.7739583333333332
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 3.333419811249556,
+        "bootstrap_95": [
+          3.2708855648401403,
+          3.389998410197183
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.09270833333333335,
+        "bootstrap_95": [
+          0.08541666666666668,
+          0.09965277777777778
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 2.704263356373553,
+        "bootstrap_95": [
+          2.687594612425978,
+          2.721179858374959
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.7420138888888889,
+        "bootstrap_95": [
+          0.7097222222222221,
+          0.7739583333333332
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.030464451606337706,
+        "bootstrap_95": [
+          0.030464451606337706,
+          0.030464451606337706
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.3593240101877632,
+        "bootstrap_95": [
+          0.3593240101877632,
+          0.3593240101877632
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.03125,
+        "bootstrap_95": [
+          0.03125,
+          0.03125
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02083333333333334,
+        "bootstrap_95": [
+          0.02083333333333334,
+          0.02083333333333334
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.49369610292756,
+        "bootstrap_95": [
+          1.49369610292756,
+          1.49369610292756
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8854166666666669,
+        "bootstrap_95": [
+          0.8854166666666669,
+          0.8854166666666669
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02083333333333334,
+        "bootstrap_95": [
+          0.02083333333333334,
+          0.02083333333333334
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.450328901797602,
+        "bootstrap_95": [
+          1.450328901797602,
+          1.450328901797602
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8333333333333331,
+        "bootstrap_95": [
+          0.8333333333333331,
+          0.8333333333333331
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.04166666666666668,
+        "bootstrap_95": [
+          0.04166666666666668,
+          0.04166666666666668
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.5334261370796933,
+        "bootstrap_95": [
+          1.5210282640174142,
+          1.5459092779542403
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8826388888888886,
+        "bootstrap_95": [
+          0.8649218749999997,
+          0.8979166666666666
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.034027777777777775,
+        "bootstrap_95": [
+          0.023958333333333328,
+          0.044791666666666674
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.11204366679855776,
+        "bootstrap_95": [
+          0.11204366679855776,
+          0.11204366679855776
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.44628645696969,
+        "bootstrap_95": [
+          1.44628645696969,
+          1.44628645696969
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.84375,
+        "bootstrap_95": [
+          0.84375,
+          0.84375
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.03125,
+        "bootstrap_95": [
+          0.03125,
+          0.03125
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.5168855790692788,
+        "bootstrap_95": [
+          1.5168855790692788,
+          1.5168855790692788
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8958333333333331,
+        "bootstrap_95": [
+          0.8958333333333331,
+          0.8958333333333331
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02083333333333334,
+        "bootstrap_95": [
+          0.02083333333333334,
+          0.02083333333333334
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.512279367059178,
+        "bootstrap_95": [
+          1.512279367059178,
+          1.512279367059178
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8958333333333331,
+        "bootstrap_95": [
+          0.8958333333333331,
+          0.8958333333333331
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02083333333333334,
+        "bootstrap_95": [
+          0.02083333333333334,
+          0.02083333333333334
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.16476408511074958,
+        "bootstrap_95": [
+          0.12570863313376007,
+          0.20718476900943955
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0013888888888888887,
+        "bootstrap_95": [
+          0.0,
+          0.004166666666666667
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.003125,
+        "bootstrap_95": [
+          0.0,
+          0.008333333333333333
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.4615117847031831,
+        "bootstrap_95": [
+          0.4215207231095962,
+          0.5081362610813023
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.03506944444444445,
+        "bootstrap_95": [
+          0.03263888888888889,
+          0.03784722222222223
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02256944444444445,
+        "bootstrap_95": [
+          0.02083333333333334,
+          0.02500000000000001
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.493745775378554,
+        "bootstrap_95": [
+          1.4862439738594415,
+          1.4998466309093865
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8909722222222224,
+        "bootstrap_95": [
+          0.8868055555555557,
+          0.8965277777777778
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.020833333333333336,
+        "bootstrap_95": [
+          0.019097222222222224,
+          0.02256944444444445
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.4701969633229255,
+        "bootstrap_95": [
+          1.4610351133920412,
+          1.4800918281579507
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8159722222222222,
+        "bootstrap_95": [
+          0.8006944444444445,
+          0.8302083333333333
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.06354166666666666,
+        "bootstrap_95": [
+          0.051736111111111115,
+          0.07638888888888888
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5267442689360042,
+        "bootstrap_95": [
+          1.5131329871240908,
+          1.5402326628101404
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8885416666666667,
+        "bootstrap_95": [
+          0.8732638888888888,
+          0.9020833333333333
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.032986111111111105,
+        "bootstrap_95": [
+          0.024305555555555556,
+          0.042708333333333334
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2415026774972313,
+        "bootstrap_95": [
+          0.20493196868393465,
+          0.2809370455645796
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.0024305555555555556,
+        "bootstrap_95": [
+          0.0,
+          0.007291666666666667
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.002430555555555555,
+        "bootstrap_95": [
+          0.0,
+          0.00625
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.4501255940984898,
+        "bootstrap_95": [
+          1.440718140000683,
+          1.4597281729261402
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8409722222222221,
+        "bootstrap_95": [
+          0.8288194444444446,
+          0.851388888888889
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.03993055555555556,
+        "bootstrap_95": [
+          0.029166666666666664,
+          0.05416666666666667
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5121197307967416,
+        "bootstrap_95": [
+          1.5036626817065035,
+          1.5181520380073326
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8993055555555555,
+        "bootstrap_95": [
+          0.8947916666666664,
+          0.9048611111111111
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.02118055555555556,
+        "bootstrap_95": [
+          0.01875,
+          0.023958333333333342
+        ]
+      }
+    },
+    {
+      "parameter": "context_window",
+      "value": 16,
+      "mode": "bank3",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5064078379868993,
+        "bootstrap_95": [
+          1.498115751999596,
+          1.5126639300490896
+        ]
+      },
+      "unexplained_fraction": {
+        "mean": 0.8996527777777776,
+        "bootstrap_95": [
+          0.8951388888888888,
+          0.9052083333333332
+        ]
+      },
+      "uncertain_fraction": {
+        "mean": 0.019444444444444448,
+        "bootstrap_95": [
+          0.017361111111111112,
+          0.02153645833333321
+        ]
+      }
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.055096969774109036,
+        "bootstrap_95": [
+          0.055096969774109036,
+          0.055096969774109036
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.8981973859101238,
+        "bootstrap_95": [
+          0.8981973859101238,
+          0.8981973859101238
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.4998013096499234,
+        "bootstrap_95": [
+          0.4998013096499234,
+          0.4998013096499234
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.9742088612172743,
+        "bootstrap_95": [
+          0.9742088612172743,
+          0.9742088612172743
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.4739908469213634,
+        "bootstrap_95": [
+          1.45530707033716,
+          1.4914881473756518
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.11648721105094403,
+        "bootstrap_95": [
+          0.11648721105094403,
+          0.11648721105094403
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.7348181676908392,
+        "bootstrap_95": [
+          0.7348181676908392,
+          0.7348181676908392
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.5209298518714944,
+        "bootstrap_95": [
+          1.5209298518714944,
+          1.5209298518714944
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.8397327004617803,
+        "bootstrap_95": [
+          0.8397327004617803,
+          0.8397327004617803
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.19175277777171384,
+        "bootstrap_95": [
+          0.15628655992350926,
+          0.22928574119084275
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.9316874312235063,
+        "bootstrap_95": [
+          0.9114729149848169,
+          0.95510975421075
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.6152833149513054,
+        "bootstrap_95": [
+          0.5841720188436317,
+          0.6488208448384006
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.0055686316933226,
+        "bootstrap_95": [
+          0.9937464680293185,
+          1.017509417095878
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.4415670743193256,
+        "bootstrap_95": [
+          1.4209574220406385,
+          1.4618628436413215
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2493022700343324,
+        "bootstrap_95": [
+          0.21559695457357178,
+          0.2845703738215366
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.7868707992155106,
+        "bootstrap_95": [
+          0.7675326667291509,
+          0.8075106341266843
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.4786016421624912,
+        "bootstrap_95": [
+          1.466861310820586,
+          1.4897624262664675
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order1",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.8581501833501503,
+        "bootstrap_95": [
+          0.8436614754974252,
+          0.872846181613698
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.053939501498503364,
+        "bootstrap_95": [
+          0.053939501498503364,
+          0.053939501498503364
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.8886416829201157,
+        "bootstrap_95": [
+          0.8886416829201157,
+          0.8886416829201157
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.6602310957697602,
+        "bootstrap_95": [
+          0.6602310957697602,
+          0.6602310957697602
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.7804868694357018,
+        "bootstrap_95": [
+          0.7804868694357018,
+          0.7804868694357018
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.559223309838237,
+        "bootstrap_95": [
+          1.5368377511698283,
+          1.5825385784637018
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.129194747338822,
+        "bootstrap_95": [
+          0.129194747338822,
+          0.129194747338822
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.6651738875282655,
+        "bootstrap_95": [
+          0.6651738875282655,
+          0.6651738875282655
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.157951943737259,
+        "bootstrap_95": [
+          1.157951943737259,
+          1.157951943737259
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.9255639196624943,
+        "bootstrap_95": [
+          0.9255639196624943,
+          0.9255639196624943
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.15013798043081214,
+        "bootstrap_95": [
+          0.12441198051905526,
+          0.17741514795529245
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.9616608922635197,
+        "bootstrap_95": [
+          0.9390267163325534,
+          0.9872312938418645
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.754293067831535,
+        "bootstrap_95": [
+          0.7282484503392692,
+          0.7828126410100051
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.8555173000578491,
+        "bootstrap_95": [
+          0.8330903078451196,
+          0.8803626916660261
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5437040342436672,
+        "bootstrap_95": [
+          1.5166451569812425,
+          1.570692605631883
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.22038719622401082,
+        "bootstrap_95": [
+          0.19700476322912688,
+          0.24467432290050353
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.7402499928012527,
+        "bootstrap_95": [
+          0.7194572251057376,
+          0.7623228156616184
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.2136230760985152,
+        "bootstrap_95": [
+          1.1947094629655897,
+          1.2342657390196896
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.05,
+      "mode": "online_order2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.9605775243102285,
+        "bootstrap_95": [
+          0.9408531944519771,
+          0.9817211545217661
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.009956959107578817,
+        "bootstrap_95": [
+          0.009956959107578817,
+          0.009956959107578817
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.28508984810289395,
+        "bootstrap_95": [
+          0.28508984810289395,
+          0.28508984810289395
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.1378468008394323,
+        "bootstrap_95": [
+          0.1378468008394323,
+          0.1378468008394323
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.0097492052143684,
+        "bootstrap_95": [
+          1.0097492052143684,
+          1.0097492052143684
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.5699070852023382,
+        "bootstrap_95": [
+          1.5502509718558177,
+          1.5877814171654252
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.09514066078522238,
+        "bootstrap_95": [
+          0.09514066078522238,
+          0.09514066078522238
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.5762629258054408,
+        "bootstrap_95": [
+          0.5762629258054408,
+          0.5762629258054408
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.736959310779495,
+        "bootstrap_95": [
+          1.736959310779495,
+          1.736959310779495
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.7360437136662813,
+        "bootstrap_95": [
+          0.7360437136662813,
+          0.7360437136662813
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.1940950673268002,
+        "bootstrap_95": [
+          0.1444388694884529,
+          0.24709383519947964
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.4136788543990434,
+        "bootstrap_95": [
+          0.36962810561943077,
+          0.4634249849860385
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.3256051639588105,
+        "bootstrap_95": [
+          0.27612896838400874,
+          0.3781120504987931
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.063682663481783,
+        "bootstrap_95": [
+          1.044616614618648,
+          1.0836104738167651
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.5509966557497044,
+        "bootstrap_95": [
+          1.5305870982195466,
+          1.5705029012493634
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.2746080153804523,
+        "bootstrap_95": [
+          0.2271035831452211,
+          0.324635941581251
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.665756936199662,
+        "bootstrap_95": [
+          0.63704111620238,
+          0.6957831749632982
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.6968561739766652,
+        "bootstrap_95": [
+          1.6829833846664868,
+          1.709765571264215
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order1",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.792881948727434,
+        "bootstrap_95": [
+          0.7686831197599027,
+          0.817755927181266
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.009956945724206806,
+        "bootstrap_95": [
+          0.009956945724206806,
+          0.009956945724206806
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.26621067958054406,
+        "bootstrap_95": [
+          0.26621067958054406,
+          0.26621067958054406
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.17402523479312335,
+        "bootstrap_95": [
+          0.17402523479312335,
+          0.17402523479312335
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.2574844320997912,
+        "bootstrap_95": [
+          0.2574844320997912,
+          0.2574844320997912
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 1.6089372276373883,
+        "bootstrap_95": [
+          1.590481023711562,
+          1.6271084150939554
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.10947749558204699,
+        "bootstrap_95": [
+          0.10947749558204699,
+          0.10947749558204699
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.19468553842522968,
+        "bootstrap_95": [
+          0.19468553842522968,
+          0.19468553842522968
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.48405879406806435,
+        "bootstrap_95": [
+          0.48405879406806435,
+          0.48405879406806435
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.0,
+      "middle_nll": {
+        "mean": 0.6066214978080955,
+        "bootstrap_95": [
+          0.6066214978080955,
+          0.6066214978080955
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unchanged",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.13496081552476774,
+        "bootstrap_95": [
+          0.10026161494574744,
+          0.1732372688229031
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "known_context",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.4078822186828746,
+        "bootstrap_95": [
+          0.3659964038347468,
+          0.4543524671666743
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "new_symbol",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.3252774424674784,
+        "bootstrap_95": [
+          0.28565040630586686,
+          0.3693049462737596
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unsupported_rule",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.40752944870264335,
+        "bootstrap_95": [
+          0.36337103774632645,
+          0.45714746406118667
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "stochastic",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 1.6053389026157574,
+        "bootstrap_95": [
+          1.5816129707874744,
+          1.6282114078502063
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "one_off",
+      "family": "observed",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.22670113025147684,
+        "bootstrap_95": [
+          0.19577617806690042,
+          0.25894748215613356
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_period4",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.32150154607167014,
+        "bootstrap_95": [
+          0.2875746146374517,
+          0.35819262911998956
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.6433774035513,
+        "bootstrap_95": [
+          0.6008244859646383,
+          0.6894807506358532
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    },
+    {
+      "parameter": "update_rate",
+      "value": 0.3,
+      "mode": "online_order2",
+      "case": "unseen_order3",
+      "family": "unseen",
+      "noise": 0.02,
+      "middle_nll": {
+        "mean": 0.6861090596666607,
+        "bootstrap_95": [
+          0.6572928335699054,
+          0.7169774398002464
+        ]
+      },
+      "unexplained_fraction": null,
+      "uncertain_fraction": null
+    }
+  ]
+}

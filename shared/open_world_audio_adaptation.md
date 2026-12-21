@@ -10,7 +10,9 @@ This is a research programme, not a claim that Chuff has causal reasoning,
 semantic understanding or general structural model revision. Beads
 `ch-6w4.3.1` owns the programme; the issue database owns task status and
 dependencies. [Paper 11](../papers/11-context-inference-and-model-mismatch.md)
-records the initial experiment and findings.
+records the initial experiment and findings;
+[paper 12](../papers/12-frozen-context-inference-replication.md) reports the
+frozen replication on reserved seeds and pre-specified unseen rule families.
 
 ## Distinctions the experiments should preserve
 
@@ -86,12 +88,28 @@ the designed rules; new seeds alone do not test unseen mechanisms.
 | Beads issue | Scope |
 |---|---|
 | `ch-6w4.3.1.1` | Document this design, run and audit the development token pilot, start paper 11 |
-| `ch-6w4.3.1.2` | Freeze choices, use reserved seeds, and separately test unseen rule families and matched budgets |
+| `ch-6w4.3.1.2` | Freeze choices, use reserved seeds, and separately test unseen rule families and matched budgets — completed in paper 12 |
 | `ch-6w4.3.1.3` | Bridge to matched full-waveform scenes and compare inference with perception failures |
 | `ch-6w4.3.1.4` | Define bounded unresolved-state behaviour; separate attention and permanent admission |
 | `ch-6w4.3.1.5` | Compare temporal/action-conditioned prediction with dream interpolation |
 | `ch-6w4.3.1.6` | Compare passive, random and information-directed probe calls under a call budget |
 | `ch-6w4.3.1.7` | Select richer temporal hypotheses when fixed contexts remain inadequate, with noise and complexity controls |
+
+The frozen replication in paper 12 adds three narrow results. On reserved
+seeds, Bank 3 still recovers the pretrained B rule in 8–9 observations and
+beats online order-1/order-2 on middle-phase NLL, but a matched-budget fixed
+`mixed_order2` table trained on the same A/B data beats both banks on that
+case (clean NLL 0.075 versus 0.206/0.215). Online order-2 helps on the
+balanced unsupported rule and two designed unseen rule families while
+hurting on stochastic input; the standalone `iid_seen` null is near optimal
+`log(3)` and beats every adaptive predictor there. Bank 3 mostly uses
+uncertainty for the balanced unsupported rule (93.75%) and the period-4
+unseen family (92.71%) but explicit unexplained state for new-symbol,
+stochastic, balanced-order-2 and order-3 cases; it rejects without adapting.
+Matched-history probes show that return-minus-initial gaps mix stale belief
+or overwritten parameters with boundary history (immutable `frozen` has a
+0.043 gap despite zero probe delta). These remain oracle-token diagnostics;
+none of them changes waveform perception, admission policy or relevance.
 
 These scopes extend the existing learning-progress/one-off task `ch-6w4.3`.
 Mixture-only candidate/background evidence remains `ch-6w4.10.9`; no clean
