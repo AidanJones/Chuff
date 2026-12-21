@@ -266,8 +266,13 @@ Babbling/grounding/two-unit findings recorded in
    semantics documented in `python/src/chuff_mpu/STREAMING_STFT.md`.
 2. `ch-6w4.1.3` — extend the recorded catalog (speech, footsteps,
    sustained alarms); this is the testbed for the frontend baselines.
+   **Done** — `python/src/chuff_mpu/sim/extended_catalog.py` and
+   `papers/data/extended-recorded/` (20 clips, pinned/disjoint).
 3. `ch-6w4.10.6` — pitch-tolerant identity matching with calibrated
    masking and source-deletion controls (ready leaf under `ch-6w4.10`).
+   **Done** — evaluator-side causal matching comparison in
+   `python/src/chuff_mpu/sim/pitch_alignment_experiment.py`; follow-up
+   `ch-6w4.10.10` tracks integrating matching into a learner.
 4. Then the open-world programme children (`ch-6w4.3.1.2` freeze and
    replicate first), once the waveform-only loop is stable.
 

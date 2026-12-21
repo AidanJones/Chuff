@@ -1,0 +1,635 @@
+{
+  "schema": "chuff.recorded.extended-catalog.v1",
+  "scope": "Pinned full-duration recorded inputs for speech, footsteps and sustained alarms; no learner evaluation, onset annotations or clean-source claim. Audio is cached separately under the ignored data/cache path; data licenses do not replace the project code license.",
+  "selection": "FSDD speech (speaker-disjoint splits), Freesound CC0 HQ Ogg preview footstep recordings (creator-disjoint splits), Wikimedia Commons full-duration sustained alarms (creator-disjoint splits)",
+  "categories": [
+    "speech",
+    "footsteps",
+    "sustained_alarm"
+  ],
+  "source_datasets": {
+    "FSDD": {
+      "repository": "https://github.com/Jakobovski/free-spoken-digit-dataset",
+      "revision": "26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      }
+    },
+    "Freesound": {
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution_required": false,
+        "note": "Verified on the Freesound sound page; file is the Freesound HQ Ogg preview, not the original upload."
+      },
+      "note": "CC0 verified per sound page; files are public HQ Ogg previews."
+    },
+    "Wikimedia Commons": {
+      "note": "Original Ogg files; per-clip license/attribution recorded."
+    }
+  },
+  "upstream_sha256": {
+    "upstream/fsdd-README.md": "523de3cafa0f54707a0ab2760a2d32b640ccfe834a081d7d35c894f1fb6d79f5",
+    "upstream/fsdd-metadata.py": "b7fcb538c27ec10ef94031de437b6b9da4724e8fdd2a1c6f25e7b3d76a067c76",
+    "upstream/freesound-metadata.json": "da25c888e784734040ee0f274bac64c5d9195b76f7c0d13c843957941dc48911",
+    "upstream/commons-metadata.json": "6f0c63306922345316955a529c1d2b2014cb94af790eff0b8bf0d3eeac689f63"
+  },
+  "builder_sha256": "6228e7f6e8095dfe0cce9f0db28a8b20e2e3d16757fb1c70b9b8aa76c145b37f",
+  "clips": [
+    {
+      "filename": "0_jackson_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:jackson",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_jackson_0.wav",
+      "creator": "jackson (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_jackson_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_jackson_0.wav",
+      "sha256": "eea86018ce1730baaf7f5dd6ec88c1f727dd90203521a9115b489310a248ea05",
+      "bytes": 10340,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 5148,
+        "duration_s": 0.6435,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_jackson_0.wav by speaker jackson; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_jackson_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:jackson",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_jackson_5.wav",
+      "creator": "jackson (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_jackson_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_jackson_5.wav",
+      "sha256": "1f67b679bcd596bb1c0aec3a00ea1f5466534fed27da8fd56b7a09b39a04ae40",
+      "bytes": 7176,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 3566,
+        "duration_s": 0.44575,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_jackson_5.wav by speaker jackson; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "0_george_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:george",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_george_0.wav",
+      "creator": "george (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_george_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_george_0.wav",
+      "sha256": "228ab63fccdf262d2e05817b6ec918b15e7d9e4bfb6bb20183c46ae088405240",
+      "bytes": 4812,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 2384,
+        "duration_s": 0.298,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_george_0.wav by speaker george; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_george_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:george",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_george_5.wav",
+      "creator": "george (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_george_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_george_5.wav",
+      "sha256": "72db22c1e246c6f5dc85cca33956ccdd13203827df547439d8435731d6c65f2d",
+      "bytes": 9964,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 4960,
+        "duration_s": 0.62,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_george_5.wav by speaker george; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "0_theo_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:theo",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_theo_0.wav",
+      "creator": "theo (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_theo_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_theo_0.wav",
+      "sha256": "d5833196a91e5da8703a8afe1f944cbf0d0bae55e5af6a4eb7e92e62070bf280",
+      "bytes": 6328,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 3142,
+        "duration_s": 0.39275,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_theo_0.wav by speaker theo; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_theo_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:theo",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_theo_5.wav",
+      "creator": "theo (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_theo_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_theo_5.wav",
+      "sha256": "ccba509c1dbfc27df45ed6435de96c5ea8511472f0fbabc2b7cef76c0e3c07af",
+      "bytes": 5888,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 2922,
+        "duration_s": 0.36525,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_theo_5.wav by speaker theo; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "0_nicolas_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:nicolas",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_nicolas_0.wav",
+      "creator": "nicolas (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_nicolas_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_nicolas_0.wav",
+      "sha256": "527b1d27c2b931204b24995f035580dd248b908978a27756b4698ce0aa7e1aa8",
+      "bytes": 7044,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 3500,
+        "duration_s": 0.4375,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_nicolas_0.wav by speaker nicolas; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_nicolas_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:nicolas",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_nicolas_5.wav",
+      "creator": "nicolas (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_nicolas_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_nicolas_5.wav",
+      "sha256": "5aeb58629aa736d5f065df5a4b2ec1fe615e8f6ebb15002d8373318a4b45a6f5",
+      "bytes": 4932,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 2444,
+        "duration_s": 0.3055,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_nicolas_5.wav by speaker nicolas; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "0_yweweler_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:yweweler",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_yweweler_0.wav",
+      "creator": "yweweler (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_yweweler_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_yweweler_0.wav",
+      "sha256": "c2d53137898d6d32ae86e9703676bcaf595080a1f4e2e3efa5ede5a49f54b6a5",
+      "bytes": 6250,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 3103,
+        "duration_s": 0.387875,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_yweweler_0.wav by speaker yweweler; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_yweweler_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:yweweler",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_yweweler_5.wav",
+      "creator": "yweweler (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_yweweler_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_yweweler_5.wav",
+      "sha256": "983225e728ea5647a32b41bc702c934bf2db70850c1d6148c127e66ebc00d1e7",
+      "bytes": 7600,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 3778,
+        "duration_s": 0.47225,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_yweweler_5.wav by speaker yweweler; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "0_lucas_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:lucas",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "0_lucas_0.wav",
+      "creator": "lucas (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_lucas_0.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/0_lucas_0.wav",
+      "sha256": "1d942e79c200ae1f84618314f2669d9c154718276b38ccf341630635073f7c06",
+      "bytes": 10210,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 5083,
+        "duration_s": 0.635375,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 0_lucas_0.wav by speaker lucas; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "7_lucas_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:lucas",
+      "source_dataset": "Free Spoken Digit Dataset (FSDD)",
+      "title": "7_lucas_5.wav",
+      "creator": "lucas (FSDD speaker)",
+      "page_url": "https://github.com/Jakobovski/free-spoken-digit-dataset/blob/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_lucas_5.wav",
+      "url": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/7_lucas_5.wav",
+      "sha256": "8b38116a18776e8d40471829c5a914c0e61b337a9947529e3d8e7c46000a2e1b",
+      "bytes": 8672,
+      "audio": {
+        "format": "WAV",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 4314,
+        "duration_s": 0.53925,
+        "sample_width_bytes": 2
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution_required": true,
+        "note": "Declared in FSDD README at the pinned commit; no separate LICENSE file exists at that revision."
+      },
+      "attribution": "Free Spoken Digit Dataset (FSDD), https://github.com/Jakobovski/free-spoken-digit-dataset, commit 26eb9aaf76e81b692f806f9140c2d2777410d7a1; recording 7_lucas_5.wav by speaker lucas; CC BY-SA 4.0",
+      "scope": "Complete trimmed digit utterance as distributed in FSDD (near-minimal silence, 8 kHz mono WAV); whole clip, no onset annotation; digit label is the filename digit only and is not an onset/clean-source claim.",
+      "full_duration": true
+    },
+    {
+      "filename": "freesound_813622.ogg",
+      "category": "footsteps",
+      "split": "development",
+      "source_group": "freesound:SecureSubset",
+      "source_dataset": "Freesound (CC0)",
+      "title": "Footsteps - Stone, Rock, Concrete, Cement",
+      "creator": "SecureSubset",
+      "page_url": "https://freesound.org/people/SecureSubset/sounds/813622/",
+      "url": "https://cdn.freesound.org/previews/813/813622_16752880-hq.ogg",
+      "sha256": "d362a9f031471250a95c918605b46bc0735c4f06422de276fdadcf77414e0383",
+      "bytes": 43452,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 48000,
+        "channels": 1,
+        "frames": 322134,
+        "duration_s": 6.711125
+      },
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution_required": false,
+        "note": "Verified on the Freesound sound page; file is the Freesound HQ Ogg preview, not the original upload."
+      },
+      "attribution": "Freesound sound 813622 'Footsteps - Stone, Rock, Concrete, Cement' by SecureSubset (https://freesound.org/people/SecureSubset/sounds/813622/), CC0 1.0",
+      "scope": "Complete Freesound HQ Ogg preview derived by Freesound from the original upload (not the original master); full file duration; footsteps in recorded ambience, not isolated clean steps; no onset annotation.",
+      "full_duration": true
+    },
+    {
+      "filename": "freesound_480610.ogg",
+      "category": "footsteps",
+      "split": "development",
+      "source_group": "freesound:craigsmith",
+      "source_dataset": "Freesound (CC0)",
+      "title": "R10-26-Slow Footsteps on Tile and Wooden Floor.wav",
+      "creator": "craigsmith",
+      "page_url": "https://freesound.org/people/craigsmith/sounds/480610/",
+      "url": "https://cdn.freesound.org/previews/480/480610_2524442-hq.ogg",
+      "sha256": "5156038e49a851a71488eef6896e9d6daccf1f6f76795f37a7e7d8d0894ce367",
+      "bytes": 142647,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 48000,
+        "channels": 1,
+        "frames": 703900,
+        "duration_s": 14.664583
+      },
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution_required": false,
+        "note": "Verified on the Freesound sound page; file is the Freesound HQ Ogg preview, not the original upload."
+      },
+      "attribution": "Freesound sound 480610 'R10-26-Slow Footsteps on Tile and Wooden Floor.wav' by craigsmith (https://freesound.org/people/craigsmith/sounds/480610/), CC0 1.0",
+      "scope": "Complete Freesound HQ Ogg preview derived by Freesound from the original upload (not the original master); full file duration; footsteps in recorded ambience, not isolated clean steps; no onset annotation.",
+      "full_duration": true
+    },
+    {
+      "filename": "freesound_628810.ogg",
+      "category": "footsteps",
+      "split": "evaluation",
+      "source_group": "freesound:The_Underdog",
+      "source_dataset": "Freesound (CC0)",
+      "title": "Binaural Suburban Footsteps 2",
+      "creator": "The_Underdog",
+      "page_url": "https://freesound.org/people/The_Underdog/sounds/628810/",
+      "url": "https://cdn.freesound.org/previews/628/628810_12493979-hq.ogg",
+      "sha256": "14a1f012a0c36acc55b96d6d67b2eaee05f29f3777ffec43ad28dd5a45549d19",
+      "bytes": 160943,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 288760,
+        "duration_s": 6.547846
+      },
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution_required": false,
+        "note": "Verified on the Freesound sound page; file is the Freesound HQ Ogg preview, not the original upload."
+      },
+      "attribution": "Freesound sound 628810 'Binaural Suburban Footsteps 2' by The_Underdog (https://freesound.org/people/The_Underdog/sounds/628810/), CC0 1.0",
+      "scope": "Complete Freesound HQ Ogg preview derived by Freesound from the original upload (not the original master); full file duration; footsteps in recorded ambience, not isolated clean steps; no onset annotation.",
+      "full_duration": true
+    },
+    {
+      "filename": "freesound_521590.ogg",
+      "category": "footsteps",
+      "split": "evaluation",
+      "source_group": "freesound:Fission9",
+      "source_dataset": "Freesound (CC0)",
+      "title": "Hiking Boot Footsteps on Stone",
+      "creator": "Fission9",
+      "page_url": "https://freesound.org/people/Fission9/sounds/521590/",
+      "url": "https://cdn.freesound.org/previews/521/521590_9395330-hq.ogg",
+      "sha256": "b0185b24490d7d59f7241bcc4e1cc581257c4f0781366d53585c71ab4d8751ec",
+      "bytes": 26312,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 48000,
+        "channels": 1,
+        "frames": 170356,
+        "duration_s": 3.549083
+      },
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution_required": false,
+        "note": "Verified on the Freesound sound page; file is the Freesound HQ Ogg preview, not the original upload."
+      },
+      "attribution": "Freesound sound 521590 'Hiking Boot Footsteps on Stone' by Fission9 (https://freesound.org/people/Fission9/sounds/521590/), CC0 1.0",
+      "scope": "Complete Freesound HQ Ogg preview derived by Freesound from the original upload (not the original master); full file duration; footsteps in recorded ambience, not isolated clean steps; no onset annotation.",
+      "full_duration": true
+    },
+    {
+      "filename": "BABS_-_Allgemeiner_Alarm.ogg",
+      "category": "sustained_alarm",
+      "split": "development",
+      "source_group": "commons:Swiss Federal Office for Civil Protection (FOCP)",
+      "source_dataset": "Wikimedia Commons",
+      "title": "BABS - Allgemeiner Alarm.ogg",
+      "creator": "Swiss Federal Office for Civil Protection (FOCP)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:BABS_-_Allgemeiner_Alarm.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BABS_-_Allgemeiner_Alarm.ogg",
+      "sha256": "94ec8d352d75659063ae70428b450de73c4d4e098df8624129972f8a63e460a0",
+      "bytes": 364222,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 2732015,
+        "duration_s": 61.950454
+      },
+      "license": {
+        "name": "Public domain",
+        "url": "",
+        "attribution_required": false,
+        "note": "License/creator copied from the pinned Wikimedia Commons file metadata."
+      },
+      "attribution": "Wikimedia Commons BABS - Allgemeiner Alarm.ogg by Swiss Federal Office for Civil Protection (FOCP) (https://commons.wikimedia.org/wiki/File:BABS_-_Allgemeiner_Alarm.ogg), Public domain. Sirenensignal \"Allgemeiner Alarm\" in der Schweiz; original source http://www.bevoelkerungsschutz.admin.ch/internet/bs/en/home/themen/alarmierung/alarmierungszeichen.html.",
+      "scope": "Complete original Wikimedia Commons Ogg recording; sustained alarm/siren over the full file duration; not a cropped excerpt and not onset-annotated.",
+      "full_duration": true
+    },
+    {
+      "filename": "Whelen.ogg",
+      "category": "sustained_alarm",
+      "split": "development",
+      "source_group": "commons:Heggyhomolit",
+      "source_dataset": "Wikimedia Commons",
+      "title": "Whelen.ogg",
+      "creator": "Heggyhomolit",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Whelen.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Whelen.ogg",
+      "sha256": "3262ec3727d7847313238c12ea1a6db550f09219d1c0540bbb49af3e091fa433",
+      "bytes": 96542,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 635264,
+        "duration_s": 14.405079
+      },
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "attribution_required": false,
+        "note": "License/creator copied from the pinned Wikimedia Commons file metadata."
+      },
+      "attribution": "Wikimedia Commons Whelen.ogg by Heggyhomolit (https://commons.wikimedia.org/wiki/File:Whelen.ogg), CC0. Whelen emergency siren tones Wail/Yelp/Piercer used on a fire engine; own work.",
+      "scope": "Complete original Wikimedia Commons Ogg recording; sustained alarm/siren over the full file duration; not a cropped excerpt and not onset-annotated.",
+      "full_duration": true
+    },
+    {
+      "filename": "WWS_Siren.ogg",
+      "category": "sustained_alarm",
+      "split": "evaluation",
+      "source_group": "commons:Work With Sounds / Konrad Gutkowski",
+      "source_dataset": "Wikimedia Commons",
+      "title": "WWS Siren.ogg",
+      "creator": "Work With Sounds / Konrad Gutkowski",
+      "page_url": "https://commons.wikimedia.org/wiki/File:WWS_Siren.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/WWS_Siren.ogg",
+      "sha256": "808a98799d9e51bdafa15bff4c1913b8809d300dc01ed6f674229dcf5e98f579",
+      "bytes": 441025,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 1333184,
+        "duration_s": 30.23093
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution_required": true,
+        "note": "License/creator copied from the pinned Wikimedia Commons file metadata."
+      },
+      "attribution": "Wikimedia Commons WWS Siren.ogg by Work With Sounds / Konrad Gutkowski (https://commons.wikimedia.org/wiki/File:WWS_Siren.ogg), CC BY 4.0. Electric siren Elektror S0 KB (1960s) used as factory/civil-defense siren; provided by Work With Sounds to Wikimedia Commons.",
+      "scope": "Complete original Wikimedia Commons Ogg recording; sustained alarm/siren over the full file duration; not a cropped excerpt and not onset-annotated.",
+      "full_duration": true
+    },
+    {
+      "filename": "Civil-defense-siren-constant.ogg",
+      "category": "sustained_alarm",
+      "split": "evaluation",
+      "source_group": "commons:Techtonic",
+      "source_dataset": "Wikimedia Commons",
+      "title": "Civil-defense-siren-constant.ogg",
+      "creator": "Techtonic",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Civil-defense-siren-constant.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Civil-defense-siren-constant.ogg",
+      "sha256": "cbd455eddcea034bb0b7474842757c38691bb08eb0259f4b7aedfffd94085eaa",
+      "bytes": 713950,
+      "audio": {
+        "format": "OGG",
+        "sample_rate": 44100,
+        "channels": 1,
+        "frames": 3335083,
+        "duration_s": 75.625465
+      },
+      "license": {
+        "name": "Public domain",
+        "url": "",
+        "attribution_required": false,
+        "note": "License/creator copied from the pinned Wikimedia Commons file metadata."
+      },
+      "attribution": "Wikimedia Commons Civil-defense-siren-constant.ogg by Techtonic (https://commons.wikimedia.org/wiki/File:Civil-defense-siren-constant.ogg), Public domain. Recording of a civil defense siren in St. Paul, Minnesota (constant-volume rotating siren); own work.",
+      "scope": "Complete original Wikimedia Commons Ogg recording; sustained alarm/siren over the full file duration; not a cropped excerpt and not onset-annotated.",
+      "full_duration": true
+    }
+  ]
+}
