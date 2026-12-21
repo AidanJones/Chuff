@@ -50,3 +50,44 @@ not guarantee chunk-invariant learner decisions: the current detector's
 within-window statistics and candidate tick timing depend on clip boundaries.
 That integration and a separately frozen behavior comparison remain under
 ch-6w4.7.3.2 and its parent.
+
+## Continuous frame window adapter (ch-6w4.7.3.2)
+
+`continuous_frame_windows.ContinuousFrameWindowAdapter` is the opt-in
+schema that consumes these frames exactly once and reassembles
+fixed, sample-aligned windows, then hands each completed window to a
+clip-based learner's `observe()` unchanged.
+
+```python
+from chuff_mpu.continuous_frame_windows import (
+    FrameWindowSettings, ContinuousFrameWindowAdapter,
+)
+
+settings = FrameWindowSettings(sample_rate=16000, n_fft=512, hop=160,
+                               window_samples=16000)
+adapter = ContinuousFrameWindowAdapter(my_clip_learner, settings)
+adapter.push(samples)  # each completed window's clip is given to observe()
+```
+
+Semantics (schema `chuff.continuous-frame-windows.v1`):
+
+- Frame ownership: frame `i` (exclusive stop `i*hop + n_fft`) belongs to
+  window `w = (stop - 1) // window_samples`.
+- Window clip: samples `[w*window_samples, (w+1)*window_samples)`.
+- Decision latency: window `w`'s clip is complete once the input sample
+  count reaches `(w+1)*window_samples`; its Observation is emitted then.
+- Tail: samples beyond the last complete window are not turned into a
+  clip (no padding, no invented tail observation).
+- Within-window floor, smoothing, duration and flatness semantics are
+  the clip learner's own: each window is exactly one clip for the
+  underlying learner.
+
+`window_bounds(w, window_samples)` gives a window's absolute sample span;
+`frame_window_index(stop_sample, window_samples)` gives a frame's
+owning window.
+
+Tests (`python/tests/test_continuous_frame_windows.py`) cover the
+ownership rule, window slicing, tail handling, an event crossing a
+window boundary being split at the boundary, no-op chunk
+repartitioning (identical windows/observations), frame-consumption
+accounting, and one end-to-end run with `attention.ForegroundLearner`.
