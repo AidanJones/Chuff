@@ -12,7 +12,9 @@ semantic understanding or general structural model revision. Beads
 dependencies. [Paper 11](../papers/11-context-inference-and-model-mismatch.md)
 records the initial experiment and findings;
 [paper 12](../papers/12-frozen-context-inference-replication.md) reports the
-frozen replication on reserved seeds and pre-specified unseen rule families.
+frozen replication on reserved seeds and pre-specified unseen rule families;
+[paper 13](../papers/13-matched-context-change-audio.md) bridges to matched
+complete audio scenes comparing waveform-only tokens with idealized tokens.
 
 ## Distinctions the experiments should preserve
 
@@ -89,7 +91,7 @@ the designed rules; new seeds alone do not test unseen mechanisms.
 |---|---|
 | `ch-6w4.3.1.1` | Document this design, run and audit the development token pilot, start paper 11 |
 | `ch-6w4.3.1.2` | Freeze choices, use reserved seeds, and separately test unseen rule families and matched budgets — completed in paper 12 |
-| `ch-6w4.3.1.3` | Bridge to matched full-waveform scenes and compare inference with perception failures |
+| `ch-6w4.3.1.3` | Bridge to matched full-waveform scenes and compare inference with perception failures — completed in paper 13 |
 | `ch-6w4.3.1.4` | Define bounded unresolved-state behaviour; separate attention and permanent admission |
 | `ch-6w4.3.1.5` | Compare temporal/action-conditioned prediction with dream interpolation |
 | `ch-6w4.3.1.6` | Compare passive, random and information-directed probe calls under a call budget |
@@ -110,6 +112,21 @@ Matched-history probes show that return-minus-initial gaps mix stale belief
 or overwritten parameters with boundary history (immutable `frozen` has a
 0.043 gap despite zero probe delta). These remain oracle-token diagnostics;
 none of them changes waveform perception, admission policy or relevance.
+
+The matched audio bridge in paper 13 adds three development observations on
+160 procedural streams (positive/no-target controls, disjoint training and
+evaluation identity profiles, independent RNGs, source-deletion probes).
+When perception is clean, the oracle-token and waveform-token arms nearly
+agree on known-context, unsupported-rule and stochastic cases (Bank 3
+known-context middle NLL 0.555 versus 0.569; `iid_seen` 1.100 in both);
+background change instead causes abstention-driven NLL loss (Bank 3 waveform
+0.590, 11.6% abstention) without wrong tokens; and out-of-range source
+identity change causes wrong tokens and abstention that make Bank 3 jump to
+51.6% unexplained occupancy and 1.667 NLL despite the unchanged temporal
+rule. Matched no-target and all 7,680 source-deletion probes emitted no token.
+Thus a high NLL or unexplained label can come from upstream perception loss,
+not only temporal model mismatch; these remain procedural-stimulus
+development diagnostics, not real-recording or admission results.
 
 These scopes extend the existing learning-progress/one-off task `ch-6w4.3`.
 Mixture-only candidate/background evidence remains `ch-6w4.10.9`; no clean

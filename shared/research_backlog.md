@@ -6,8 +6,10 @@ to existing novelty/importance work, and specifies a token-to-waveform
 research sequence. Its initial development results are in
 [paper 11](../papers/11-context-inference-and-model-mismatch.md); the frozen
 reserved-seed replication and unseen rule families are in
-[paper 12](../papers/12-frozen-context-inference-replication.md); task status
-and dependencies live in Beads under `ch-6w4.3.1`.
+[paper 12](../papers/12-frozen-context-inference-replication.md); the matched
+context-change audio bridge is in
+[paper 13](../papers/13-matched-context-change-audio.md); task status and
+dependencies live in Beads under `ch-6w4.3.1`.
 
 Nine open-ended investigative tracks behind Chuff's design choices,
 organised into three themes. Each item below carries: the original

@@ -1,0 +1,112 @@
+{
+  "schema": "chuff.context-audio-archive.v1",
+  "phase": "development-only matched context-change audio",
+  "source_sha256": {
+    "python/src/chuff_mpu/context_audio.py": "4133efef1757044500aecfe1eac9dec0e5682e6f83fefac765a02ee589363ed3",
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/context_replication.py": "ced6efce8f3037e65bc591b6552a46702045f535858ddc975e454258031e6c1c",
+    "python/src/chuff_mpu/sim/context_audio_scene.py": "c16b7eeb3ee019e0d8ea292f26fc6aa8fa88be91fb7f47fac39462ac57c2a6e2",
+    "python/src/chuff_mpu/sim/context_audio_experiment.py": "b2bb3c66343ce5435c747d3bd9175053ff122b54157a47620d893e4f08a820c6",
+    "python/src/chuff_mpu/sim/context_replication_experiment.py": "9a56b7e874ba6c92743a52901d380df037beb9041f6a2134e22c58e1cade54d3",
+    "python/src/chuff_mpu/sim/scene.py": "5f70ef86263506cd1ba73c8c6216ddf73702936dd2f11cc1d6fd3b4ae6d340dc",
+    "python/src/chuff_mpu/sim/challenge_scene.py": "7ddefb65fff6cb1bdc99fdd70e7600dfa1fd873f37fe0af765ca867664ec7f7a",
+    "python/src/chuff_mpu/sim/varied_scene.py": "7b071a9c6b41910455e737b8f50baede88d79e9ed9505cd2f3a6b26fe33cbcf5",
+    "python/src/chuff_mpu/sim/audit_context_audio.py": "0742fb3e9c9eb1397da25fbd47a161eaefb27c7dba3d6c1b29d8c222b1222479",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "0199b081431870037cb38c4b64157f4be1b4ab999320da4b004edf449f8d4282"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "74714068e73ca152c307cd1e08359e876882bbaa0533e0db812f1a15ddc1e498",
+    "templates.json": "f3cbb101b21664cc948cb5727f88360b84b81335698d7db3d61cfadfaf7bbc44",
+    "summary.json": "f417447b741d1a506ee7b264d9b57ec65b95bb77953b0ae4b54d924916f4ad4a",
+    "report.json": "42338b4134d106c6d2e51e809186f5461776751d1140b28101dc03778667b470",
+    "report.md": "2feab7e74e3c209baa30ea866ac513cb15be50cf79084cdcee4814960776afae"
+  },
+  "examples": {
+    "examples/unchanged-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/unchanged-control.npz": "1e8f1d5d9a6a8e0a536571ca238615bd89c23703a7c117de8cf21eb272a598ff",
+    "examples/known_context-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/known_context-control.npz": "1e8f1d5d9a6a8e0a536571ca238615bd89c23703a7c117de8cf21eb272a598ff",
+    "examples/unsupported_rule-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/unsupported_rule-control.npz": "1e8f1d5d9a6a8e0a536571ca238615bd89c23703a7c117de8cf21eb272a598ff",
+    "examples/stochastic-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/stochastic-control.npz": "1e8f1d5d9a6a8e0a536571ca238615bd89c23703a7c117de8cf21eb272a598ff",
+    "examples/background_change-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/background_change-control.npz": "b8839d83f68de2f99aab6a821ee106171ab87edabac2ca7b40dc940c0e915d94",
+    "examples/channel_change-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/channel_change-control.npz": "9e2da5309b39f35a9ce9e771b8b913365595e9f77f39d584aab790d6d1191cc1",
+    "examples/source_change-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/source_change-control.npz": "1e8f1d5d9a6a8e0a536571ca238615bd89c23703a7c117de8cf21eb272a598ff",
+    "examples/joint_change-positive.npz": "172cf9cd000ddf4dcfa68fe9c0f7c0e9f50cc0ab82a76a4ce678e3fd2d9cccd5",
+    "examples/joint_change-control.npz": "a1e2bd71b77965aafefffa65ec3b749db47ea9493ff5d4a57d0099437535d82c"
+  },
+  "dependencies": {
+    "python": "3.11.16",
+    "numpy": "2.4.6"
+  },
+  "streams": 160,
+  "observations": 16000,
+  "event_observations": 7680,
+  "predictions": 92160,
+  "modes": [
+    "frozen",
+    "online_order1",
+    "online_order2",
+    "bank2",
+    "bank3",
+    "iid_seen"
+  ],
+  "arms": [
+    "oracle",
+    "waveform"
+  ],
+  "predictor_resources": {
+    "frozen": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order1": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "bank2": {
+      "probability_cells": 32,
+      "training_observations": 12000
+    },
+    "bank3": {
+      "probability_cells": 48,
+      "training_observations": 12000
+    },
+    "iid_seen": {
+      "probability_cells": 4,
+      "training_observations": 0
+    }
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  },
+  "frontend": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "hop": 160,
+    "bands": 32,
+    "warmup_clips": 4,
+    "background_rate": 0.15,
+    "subtraction": 2.0,
+    "min_excess_ratio": 0.8,
+    "min_duration_s": 0.06,
+    "max_duration_s": 0.75,
+    "max_flatness": 0.35,
+    "min_similarity": 0.55,
+    "temperature": 0.1
+  },
+  "templates_sha256": "488b8515f09030e9f039cc6a92d04aaabc3b0dd45743e2d525aaf671daea2af7"
+}

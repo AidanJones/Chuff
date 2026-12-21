@@ -220,7 +220,7 @@ ownership/latency, smoothing and within-window floor semantics.
 - `ch-6w4.3.1` children: `ch-6w4.3.1.2` (freeze and replicate the
   token pilot on reserved seeds and unseen rule families),
   `ch-6w4.3.1.3` (render matched context-change audio and isolate
-  perception from inference failures),
+  perception from inference failures — completed in paper 13),
   `ch-6w4.3.1.4` (bounded unexplained-state behaviour), `ch-6w4.3.1.5`
   (temporal/action-conditioned prediction vs the dream baseline),
   `ch-6w4.3.1.6` (information-seeking probes under an action budget),
@@ -233,7 +233,7 @@ ownership/latency, smoothing and within-window floor semantics.
 
 ### Already-done, do not redo
 
-Token pilot and frozen reserved-seed context replication (paper 12), PCEN/MCRA adapters, matched-budget frontend comparison,
+Token pilot, frozen reserved-seed context replication (paper 12) and matched context-change audio bridge (paper 13), PCEN/MCRA adapters, matched-budget frontend comparison,
 continuous-STFT framing primitives, recorded catalog + integration,
 feature-probe infrastructure, localization controls, the
 Babbling/grounding/two-unit findings recorded in
@@ -276,9 +276,12 @@ Babbling/grounding/two-unit findings recorded in
 4. `ch-6w4.3.1.2` — freeze and replicate the token pilot on reserved
    seeds with unseen rule families, matched-history probes and sensitivity
    grids. **Done** — paper 12 and
-   `papers/results/open-world/context-token-replication/`; next
-   open-world children are `ch-6w4.3.1.3` (matched audio) and
-   `ch-6w4.3.1.7` (selective model expansion).
+   `papers/results/open-world/context-token-replication/`.
+5. `ch-6w4.3.1.3` — render matched context-change audio and isolate
+   perception from inference failures. **Done** — paper 13 and
+   `papers/results/open-world/context-audio-development/`; next
+   open-world children are `ch-6w4.3.1.7` (selective model expansion)
+   and `ch-6w4.3.1.4` (still partly blocked by `ch-6w4.10.9`).
 
 Validation command for the python track: `cd python && uv run
 --with pytest pytest -q`.

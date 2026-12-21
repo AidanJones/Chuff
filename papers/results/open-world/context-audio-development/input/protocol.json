@@ -1,0 +1,190 @@
+{
+  "schema": "chuff.context-audio-protocol.v1",
+  "phase": "development-only matched context-change audio",
+  "scope": "Paired complete audio scenes and oracle-token diagnostics; waveform learners receive mixture audio only; no semantic relevance, memory admission or causal claim",
+  "cases": [
+    "unchanged",
+    "known_context",
+    "unsupported_rule",
+    "stochastic",
+    "background_change",
+    "channel_change",
+    "source_change",
+    "joint_change"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "source_labels": [
+    "chime",
+    "rise",
+    "fall"
+  ],
+  "patterns": {
+    "A": [
+      0,
+      1,
+      2
+    ],
+    "B": [
+      0,
+      2,
+      1
+    ],
+    "unsupported_rule": [
+      0,
+      1,
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  "warmup": 4,
+  "phase_length": 32,
+  "change_step": 36,
+  "score_start": 2,
+  "training_seeds": [
+    3100,
+    3101
+  ],
+  "training_length": 6000,
+  "training_noise": 0.02,
+  "namespace": 811,
+  "alphabet": 4,
+  "settings": {
+    "context_window": 8,
+    "context_confidence": 0.9,
+    "update_rate": 0.15,
+    "probability_floor": 0.001,
+    "bank2_prior": [
+      0.5,
+      0.5
+    ],
+    "bank3_prior": [
+      0.49,
+      0.49,
+      0.02
+    ]
+  },
+  "modes": [
+    "frozen",
+    "online_order1",
+    "online_order2",
+    "bank2",
+    "bank3",
+    "iid_seen"
+  ],
+  "predictor_resources": {
+    "frozen": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order1": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "bank2": {
+      "probability_cells": 32,
+      "training_observations": 12000
+    },
+    "bank3": {
+      "probability_cells": 48,
+      "training_observations": 12000
+    },
+    "iid_seen": {
+      "probability_cells": 4,
+      "training_observations": 0
+    }
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "duration_s": 1.0,
+    "snr_db": 0.0,
+    "snr_reference": "input active interval before room/microphone channel",
+    "source_variation": "per-stream held-out identity profile plus occurrence jitter",
+    "background": "reference coloured hum/drift before change; varied colour/fan/level after",
+    "channel": "reference room/microphone before change; independent room/microphone after",
+    "source_change": "source pitch shifted outside training identity range plus harmonic change",
+    "source_shift_range": [
+      1.22,
+      1.34
+    ],
+    "control": "matched no-target background-only stream for every case and seed"
+  },
+  "training": {
+    "source_seeds": [
+      3200,
+      3201,
+      3202,
+      3203,
+      3204,
+      3205,
+      3206,
+      3207
+    ],
+    "environment_base": 150000,
+    "identity_set": "train",
+    "identity_count": 8
+  },
+  "evaluation": {
+    "seeds": [
+      3500,
+      3501,
+      3502,
+      3503,
+      3504,
+      3505,
+      3506,
+      3507,
+      3508,
+      3509
+    ],
+    "environment_base": 200000,
+    "identity_set": "evaluation",
+    "identity_count": 6
+  },
+  "frontend": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "hop": 160,
+    "bands": 32,
+    "warmup_clips": 4,
+    "background_rate": 0.15,
+    "subtraction": 2.0,
+    "min_excess_ratio": 0.8,
+    "min_duration_s": 0.06,
+    "max_duration_s": 0.75,
+    "max_flatness": 0.35,
+    "min_similarity": 0.55,
+    "temperature": 0.1
+  },
+  "bootstrap": {
+    "seed": 1803,
+    "draws": 10000
+  },
+  "recovery": {
+    "window": 12,
+    "consecutive_windows": 2,
+    "excess_nll": 0.1
+  },
+  "context_confirmation_windows": 3,
+  "uncertainty": "Seed bootstrap conditional on fixed procedural source synthesis; audio noise and channel vary by environment seed; paired differences use identical seeds",
+  "limitations": [
+    "Procedural sources are designed audio stimuli, not recorded natural calls or calibrated room acoustics",
+    "Training/evaluation source identities are disjoint profiles, but categories remain the same designed three classes",
+    "Waveform tokens use a fixed template frontend; abstentions leave the context predictor unchanged",
+    "Unexplained/uncertain are model-relative labels; no semantic importance or open-ended discovery is tested",
+    "Development seeds are observed design evidence, not a frozen reserved evaluation",
+    "Energy/token accuracy does not establish causal source attribution; source-deletion probes are evaluator-only"
+  ]
+}
