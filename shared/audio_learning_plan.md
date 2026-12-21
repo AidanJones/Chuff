@@ -156,8 +156,9 @@ Closed work that must not be redone: token pilot
 frontend comparison (`ch-6w4.7.2`), continuous-STFT framing
 primitives (`ch-6w4.7.3.1`), recorded catalog + integration
 (`ch-6w4.1.1`, `ch-6w4.1.2`), feature-probe infrastructure
-(`ch-6w4.10.8.1`, `ch-6w4.10.8.2`), localization controls, babbling
-(`ch-53`) and the call DSL itself (`ch-60`).
+(`ch-6w4.10.8.1`, `ch-6w4.10.8.2`), localization controls, the
+frame-to-window adapter (`ch-6w4.7.3.2`), babbling (`ch-53`) and
+the call DSL itself (`ch-60`).
 
 ### 2.4 Validation status
 
@@ -259,7 +260,10 @@ Babbling/grounding/two-unit findings recorded in
 ## 5. Immediate next actions
 
 1. `ch-6w4.7.3.2` — connect the `ContinuousSTFT` frames to an opt-in
-   learner schema (primitives and tests already exist).
+   learner schema (primitives and tests already exist). **Done** —
+   adapter in `python/src/chuff_mpu/continuous_frame_windows.py`,
+   tests in `python/tests/test_continuous_frame_windows.py`,
+   semantics documented in `python/src/chuff_mpu/STREAMING_STFT.md`.
 2. `ch-6w4.1.3` — extend the recorded catalog (speech, footsteps,
    sustained alarms); this is the testbed for the frontend baselines.
 3. `ch-6w4.10.6` — pitch-tolerant identity matching with calibrated

@@ -192,3 +192,76 @@ robustness are not established by this procedural study.
 Codex assisted with implementation, documentation checks, execution, auditing
 and drafting. Aidan Jones retains responsibility for interpretation. This is
 an exploratory project report, not a peer-reviewed paper.
+
+## Follow-up: pitch/duration-tolerant identity matching (ch-6w4.10.6)
+
+This follow-up evaluates bounded identity-matching strategies on the same
+matched post-residual channel evidence without changing learner frontends,
+selection, confirmation or admission. It is an evaluator-side matching layer
+over prototype embeddings stored at admission, compared causally (only
+prototypes admitted at strictly earlier steps are visible) on identical
+evidence. No transform parameters or evaluator labels enter matching; labels
+are used only after the decision to score identity.
+
+Three strategies are compared (`papers/results/masked-events/
+pitch-alignment-protocol.json`):
+
+- **cosine**: fixed cosine matching to the single stored prototype embedding
+  (threshold 0.82, the learner's own `1 - match_distance`).
+- **aligned**: bounded mel-band frequency alignment of the stored exemplar to
+  the query, log-spaced scale in [0.9, 1.1] (21 steps), then best cosine.
+- **multi**: a bounded causal exemplar bank per prototype (up to 4 vectors);
+  a query that matches a prototype by cosine is appended (if not a
+  near-duplicate), and later queries match if any bank vector reaches the
+  threshold.
+
+Mean per-seed **localized repeat identity** (repeat queries with region/event
+IoU >= 0.25 whose matched prototype class equals truth; 10 fresh seeds
+3600–3609, 120 rounds, calibrated-gain frontend, post-residual target):
+
+| Source factor | cosine | aligned | multi |
+|---|---:|---:|---:|
+| Reference | 64.1% [56.9–71.1] | 68.6% [62.9–73.8] | 67.7% [61.9–73.4] |
+| Pitch only | 34.7% [24.3–45.6] | 49.4% [35.6–61.4] | 36.9% [27.2–46.6] |
+| Duration only | 64.2% [58.4–69.3] | 71.0% [66.5–75.2] | 69.9% [65.9–73.5] |
+| Pitch and duration | 30.4% [20.3–40.4] | 44.5% [32.3–56.5] | 35.7% [25.5–46.2] |
+
+Brackets are 95% bootstrap intervals over seeds. These evaluator-side rates
+are not directly comparable in absolute value to the learner's earlier
+`localized_repeat_recognition_rate` (which requires the learner's own
+`recognised` status and prototype assignment): on the same fresh seeds that
+baseline is 31.7% / 17.1% / 32.2% / 15.3% for calibrated gain. The strategy
+comparison is within-strategy on identical queries and prototypes.
+
+Paired seed differences against cosine for localized repeat identity:
+aligned +4.5 points (95% −0.7 to +8.8) on reference, +14.7 (+8.0 to +21.6)
+on pitch, +6.9 (+3.6 to +10.2) on duration, +14.1 (+8.5 to +19.3) on pitch
+and duration. The multi-exemplar bank gains +3.6 (+0.7 to +7.0), +2.2
+(0.0 to +4.4), +5.7 (+2.7 to +8.9), +5.3 (+2.4 to +8.0). Development seeds
+1600–1601 showed the same ordering (e.g. calibrated-gain pitch/post-residual:
+cosine 19.1%, aligned 42.7%, multi 28.2%), confirming implementation without
+tuning strategy parameters.
+
+Detection and confirmation rates, false-admission exemplars, source-deletion
+probes and localization are unchanged because matching is applied after the
+learner's observation and does not alter admission or regions: calibrated
+gain has zero false admissions in all suites, while quiet-band admits 9/9/7/12
+background prototypes across the four post-residual suites and the pure
+background control. Cross-class confusion is mostly unmatched (`none`) or
+correct. Aligned matching introduces a small number of ambiguous multi-class
+matches per seed (mean about 1.1–1.4 on transformed suites, 0.3 on
+reference) and occasional double-chime/long-alarm confusions (e.g. at
+pitch-only, long alarm 12% correct with 3 double-chime responses; double
+chime 16% correct with 3 long-alarm responses). Rustle classes
+and long alarms remain the weakest, and duration/class effects persist:
+long alarms (mean ~0.80 s) and short rustles have among the lowest identity
+rates.
+
+Limits: this is an evaluator-side identity-matching diagnostic, not a learner
+with a modified matcher; a deployed bounded-alignment or multi-exemplar matcher
+still needs a fresh frozen evaluation of admission, false memories and record
+consequences. Procedural classes and phase-vocoder transforms remain
+evaluator proxies, and recorded source variants are not yet available
+(ch-6w4.1.3). Archives: `results/masked-events/pitch-alignment-development`
+and `pitch-alignment-evaluation` (raw rows, matching records, source snapshots,
+hashes, bootstrap aggregates).

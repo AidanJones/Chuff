@@ -1,0 +1,46 @@
+{
+  "phase": "evaluation",
+  "seed_start": 3600,
+  "seeds": 10,
+  "rounds": 120,
+  "snr_db": -6.0,
+  "suites": [
+    "reference/input",
+    "reference/post_residual",
+    "pitch/input",
+    "pitch/post_residual",
+    "duration/input",
+    "duration/post_residual",
+    "pitch_duration/input",
+    "pitch_duration/post_residual",
+    "background/input"
+  ],
+  "strategies": [
+    "cosine",
+    "aligned",
+    "multi"
+  ],
+  "strategy_definitions": {
+    "cosine": "fixed cosine matching to the single stored prototype embedding",
+    "aligned": "bounded mel-band frequency alignment (scale 0.9-1.1, 21 log steps) then cosine",
+    "multi": "cosine matching against a bounded causal exemplar bank per prototype (up to 4 exemplars, added when a query matches)"
+  },
+  "localization_threshold": 0.25,
+  "source_sha256": {
+    "python/src/chuff_mpu/attention.py": "4f94aa2dc4f51056e543be1ff2694eec0afcc0b4110e91688768aec7a94daf38",
+    "python/src/chuff_mpu/band_attention.py": "cf999d4f5c6b595a81d72b330cd49792c2f74c563e4dd221024c7a94a00a6a0d",
+    "python/src/chuff_mpu/gain_attention.py": "8c8635c96f7a8cc1eb823290deef376e2e5e87008f39d1e7ea546d2e8d919113",
+    "python/src/chuff_mpu/sim/scene.py": "5f70ef86263506cd1ba73c8c6216ddf73702936dd2f11cc1d6fd3b4ae6d340dc",
+    "python/src/chuff_mpu/sim/challenge_scene.py": "7ddefb65fff6cb1bdc99fdd70e7600dfa1fd873f37fe0af765ca867664ec7f7a",
+    "python/src/chuff_mpu/sim/varied_scene.py": "7b071a9c6b41910455e737b8f50baede88d79e9ed9505cd2f3a6b26fe33cbcf5",
+    "python/src/chuff_mpu/sim/independent_scene.py": "3eb6b8ef497e753063f0b81ebff0d232b17dc3f0eb9de8cd917d27e95894c63b",
+    "python/src/chuff_mpu/sim/channel_metrics.py": "ff3e966483dd6e24dd7159e588cfc046361aa326f9f73c252c2862769b2c8e02",
+    "python/src/chuff_mpu/sim/localization.py": "a336543d42212174a8ba52f3f54b8faf09c1b31dea00227e1898feed24a6da2e",
+    "python/src/chuff_mpu/sim/masked_experiment.py": "90e6810cb05315e2f8ae6e24e6f003fdff7361c12a546e754927cc979b8b7045",
+    "python/src/chuff_mpu/sim/pitch_alignment_experiment.py": "c1c893215cba42fd6209f6172a0b18321fc18626dfc2ee58f49408615d5e7487",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "source_snapshot": "source/",
+  "scope": "Evaluator-side identity matching over causally admitted prototype embeddings; learner frontends, calibrated masking, false-admission and source-deletion controls unchanged; no oracle pitch/transform parameters or labels enter matching"
+}

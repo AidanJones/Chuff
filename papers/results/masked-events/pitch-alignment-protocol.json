@@ -1,0 +1,21 @@
+{
+  "issue": "ch-6w4.10.6",
+  "date": "2026-12-21",
+  "status": "Prospective fixed-method plan, not external preregistration",
+  "development_seeds": [1600, 1601],
+  "evaluation_seeds": [3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607, 3608, 3609],
+  "rounds": 120,
+  "snr_db": -6,
+  "conditions": "Same nine suites as ch-6w4.9 channel study: reference, pitch-only, duration-only, independent pitch+duration, each with input or post-residual SNR target; one pure-background input control",
+  "physical_channel": "Same as ch-6w4.9: fixed varied room/microphone per run, continuously filtered source/background components, slowly modulated background and halfway fan/level change",
+  "source_transform": "Same as ch-6w4.9: librosa 0.11 pitch_shift (n_steps=12log2 ratio) and time_stretch (rate=1/duration factor), n_fft1024 hop256; independent RNGs; ratio log-uniform0.85-1.15 and duration uniform0.8-1.2 capped at0.94 seconds",
+  "strategies": {
+    "cosine": "Fixed cosine matching to the single stored prototype embedding (threshold 1 - AttentionConfig().match_distance = 0.82)",
+    "aligned": "Bounded mel-band frequency alignment of the stored exemplar to the query: interp on band-center frequency grid, log-spaced scale in [0.9, 1.1] (21 steps), best cosine; no oracle transform parameters",
+    "multi": "Bounded causal exemplar bank per prototype (up to 4 vectors): a query matching a prototype by cosine above threshold is appended (if not near-duplicate, cosine < 0.999), later queries match if any bank vector reaches threshold"
+  },
+  "causality": "Matching only sees prototypes admitted at strictly earlier steps (stored embedding captured at admission, not final memory); labels and transform parameters are used only after matching to score identity",
+  "metrics": "Detection rate, confirmation rate, query identity rate, repeat identity rate, localized repeat identity rate (IoU >= 0.25), confusion matrix, class-duration effects, false-admission exemplars, source-deletion/calibrated controls, paired seed bootstrap differences vs cosine",
+  "limits": "Procedural classes remain evaluator proxies; phase-vocoder artifacts differ from natural source variation; matching is evaluator-side over the existing learner's observations and does not change learner admission/selection; zero observed false admissions/identity in controls is not proof of zero field risk",
+  "method_note": "Development seeds 1600-1609 are already observed ch-6w4.9 evidence and are used here only to verify implementation, not to tune strategy parameters; evaluation uses previously unused seeds 3600-3609. No strategy changes after this record."
+}

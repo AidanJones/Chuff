@@ -1,0 +1,6797 @@
+[
+  {
+    "suite": "background/input",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "background/input",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          15.0,
+          15.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5826086956521739,
+        "bootstrap_95": [
+          0.5652173913043478,
+          0.6
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6260869565217391,
+        "bootstrap_95": [
+          0.6,
+          0.6521739130434783
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          1.0,
+          3.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          19.0,
+          21.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.6992481203007519,
+        "bootstrap_95": [
+          0.6842105263157895,
+          0.7142857142857143
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          19.0,
+          20.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.7171052631578947,
+        "bootstrap_95": [
+          0.6842105263157895,
+          0.75
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          11.0,
+          12.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          11.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.4808695652173913,
+        "bootstrap_95": [
+          0.44,
+          0.5217391304347826
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4808695652173913,
+        "bootstrap_95": [
+          0.44,
+          0.5217391304347826
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          19.0,
+          21.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          11.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5776942355889725,
+        "bootstrap_95": [
+          0.5238095238095238,
+          0.631578947368421
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          19.0,
+          20.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          11.0,
+          12.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5907894736842105,
+        "bootstrap_95": [
+          0.55,
+          0.631578947368421
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 12.5,
+        "bootstrap_95": [
+          12.0,
+          13.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 12.5,
+        "bootstrap_95": [
+          12.0,
+          13.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5208695652173914,
+        "bootstrap_95": [
+          0.52,
+          0.5217391304347826
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5208695652173914,
+        "bootstrap_95": [
+          0.52,
+          0.5217391304347826
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          19.0,
+          21.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 12.5,
+        "bootstrap_95": [
+          12.0,
+          13.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.62531328320802,
+        "bootstrap_95": [
+          0.6190476190476191,
+          0.631578947368421
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          19.0,
+          20.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 12.5,
+        "bootstrap_95": [
+          12.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6407894736842106,
+        "bootstrap_95": [
+          0.631578947368421,
+          0.65
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 32.0,
+        "bootstrap_95": [
+          31.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 21.5,
+        "bootstrap_95": [
+          21.0,
+          22.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.436950146627566,
+        "bootstrap_95": [
+          0.41935483870967744,
+          0.45454545454545453
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6720430107526881,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.6774193548387096
+        ]
+      },
+      "ambiguous": {
+        "mean": 4.0,
+        "bootstrap_95": [
+          2.0,
+          6.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.0,
+        "bootstrap_95": [
+          25.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5377777777777778,
+        "bootstrap_95": [
+          0.52,
+          0.5555555555555556
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          13.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5826086956521739,
+        "bootstrap_95": [
+          0.5652173913043478,
+          0.6
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 32.0,
+        "bootstrap_95": [
+          31.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 18.0,
+        "bootstrap_95": [
+          17.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 12.0,
+        "bootstrap_95": [
+          12.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.375366568914956,
+        "bootstrap_95": [
+          0.36363636363636365,
+          0.3870967741935484
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5620723362658846,
+        "bootstrap_95": [
+          0.5483870967741935,
+          0.5757575757575758
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.0,
+        "bootstrap_95": [
+          25.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 12.0,
+        "bootstrap_95": [
+          12.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.4622222222222222,
+        "bootstrap_95": [
+          0.4444444444444444,
+          0.48
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 12.0,
+        "bootstrap_95": [
+          12.0,
+          12.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5008695652173913,
+        "bootstrap_95": [
+          0.48,
+          0.5217391304347826
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/input",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 32.0,
+        "bootstrap_95": [
+          31.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          17.0,
+          21.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          12.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.4056695992179863,
+        "bootstrap_95": [
+          0.3870967741935484,
+          0.42424242424242425
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5923753665689149,
+        "bootstrap_95": [
+          0.5483870967741935,
+          0.6363636363636364
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.0,
+        "bootstrap_95": [
+          25.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          12.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.49925925925925924,
+        "bootstrap_95": [
+          0.48,
+          0.5185185185185185
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          23.0,
+          25.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          12.0,
+          14.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5408695652173914,
+        "bootstrap_95": [
+          0.5217391304347826,
+          0.56
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "matched": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          8.0,
+          15.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          8.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5396419437340154,
+        "bootstrap_95": [
+          0.47058823529411764,
+          0.6086956521739131
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5613810741687979,
+        "bootstrap_95": [
+          0.47058823529411764,
+          0.6521739130434783
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          13.0,
+          19.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          8.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.6761133603238867,
+        "bootstrap_95": [
+          0.6153846153846154,
+          0.7368421052631579
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          12.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          8.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6944444444444444,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.7222222222222222
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "matched": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.4373401534526854,
+        "bootstrap_95": [
+          0.35294117647058826,
+          0.5217391304347826
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4373401534526854,
+        "bootstrap_95": [
+          0.35294117647058826,
+          0.5217391304347826
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          13.0,
+          19.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5465587044534412,
+        "bootstrap_95": [
+          0.46153846153846156,
+          0.631578947368421
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          12.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          6.0,
+          11.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5555555555555556,
+        "bootstrap_95": [
+          0.5,
+          0.6111111111111112
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "matched": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          8.0,
+          14.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          8.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5396419437340154,
+        "bootstrap_95": [
+          0.47058823529411764,
+          0.6086956521739131
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5396419437340154,
+        "bootstrap_95": [
+          0.47058823529411764,
+          0.6086956521739131
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          13.0,
+          19.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          8.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.6761133603238867,
+        "bootstrap_95": [
+          0.6153846153846154,
+          0.7368421052631579
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          12.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          8.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6944444444444444,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.7222222222222222
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 27.0,
+        "bootstrap_95": [
+          23.0,
+          31.0
+        ]
+      },
+      "matched": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          14.0,
+          18.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          5.0,
+          11.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.2861150070126227,
+        "bootstrap_95": [
+          0.21739130434782608,
+          0.3548387096774194
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5946704067321178,
+        "bootstrap_95": [
+          0.5806451612903226,
+          0.6086956521739131
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          3.0,
+          3.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          17.0,
+          25.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          5.0,
+          11.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.36705882352941177,
+        "bootstrap_95": [
+          0.29411764705882354,
+          0.44
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          5.0,
+          11.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.38618925831202044,
+        "bootstrap_95": [
+          0.29411764705882354,
+          0.4782608695652174
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 27.0,
+        "bootstrap_95": [
+          23.0,
+          31.0
+        ]
+      },
+      "matched": {
+        "mean": 13.5,
+        "bootstrap_95": [
+          10.0,
+          17.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 7.0,
+        "bootstrap_95": [
+          4.0,
+          10.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.2482468443197756,
+        "bootstrap_95": [
+          0.17391304347826086,
+          0.3225806451612903
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4915848527349228,
+        "bootstrap_95": [
+          0.43478260869565216,
+          0.5483870967741935
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          17.0,
+          25.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 7.0,
+        "bootstrap_95": [
+          4.0,
+          10.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.3176470588235294,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.4
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 7.0,
+        "bootstrap_95": [
+          4.0,
+          10.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.3350383631713555,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.43478260869565216
+        ]
+      }
+    }
+  },
+  {
+    "suite": "duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 27.0,
+        "bootstrap_95": [
+          23.0,
+          31.0
+        ]
+      },
+      "matched": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          12.0,
+          20.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          4.0,
+          13.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.2966339410939691,
+        "bootstrap_95": [
+          0.17391304347826086,
+          0.41935483870967744
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5834502103786816,
+        "bootstrap_95": [
+          0.5217391304347826,
+          0.6451612903225806
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          17.0,
+          25.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          4.0,
+          13.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.37764705882352945,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.52
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          4.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.4002557544757033,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.5652173913043478
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 12.5,
+        "bootstrap_95": [
+          11.0,
+          14.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          8.0,
+          13.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.406055900621118,
+        "bootstrap_95": [
+          0.34782608695652173,
+          0.4642857142857143
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4891304347826087,
+        "bootstrap_95": [
+          0.4782608695652174,
+          0.5
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          8.0,
+          13.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.4930555555555555,
+        "bootstrap_95": [
+          0.4444444444444444,
+          0.5416666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 10.0,
+        "bootstrap_95": [
+          7.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.48849104859335035,
+        "bootstrap_95": [
+          0.4117647058823529,
+          0.5652173913043478
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 7.5,
+        "bootstrap_95": [
+          6.0,
+          9.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          4.0,
+          8.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.22981366459627328,
+        "bootstrap_95": [
+          0.17391304347826086,
+          0.2857142857142857
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.2911490683229814,
+        "bootstrap_95": [
+          0.2608695652173913,
+          0.32142857142857145
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          4.0,
+          8.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.2777777777777778,
+        "bootstrap_95": [
+          0.2222222222222222,
+          0.3333333333333333
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          4.0,
+          8.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.2915601023017903,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.34782608695652173
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          6.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          4.0,
+          9.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.24767080745341616,
+        "bootstrap_95": [
+          0.17391304347826086,
+          0.32142857142857145
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.3090062111801242,
+        "bootstrap_95": [
+          0.2608695652173913,
+          0.35714285714285715
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          4.0,
+          9.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.2986111111111111,
+        "bootstrap_95": [
+          0.2222222222222222,
+          0.375
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          17.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          4.0,
+          9.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.3132992327365729,
+        "bootstrap_95": [
+          0.23529411764705882,
+          0.391304347826087
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          2.0,
+          5.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          2.0,
+          5.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          2.0,
+          5.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          32.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          14.0,
+          20.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          8.0,
+          9.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.26136363636363635,
+        "bootstrap_95": [
+          0.25,
+          0.2727272727272727
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5246212121212122,
+        "bootstrap_95": [
+          0.42424242424242425,
+          0.625
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          26.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          8.0,
+          9.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.3205128205128205,
+        "bootstrap_95": [
+          0.3076923076923077,
+          0.3333333333333333
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          24.0,
+          27.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          8.0,
+          9.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.3333333333333333,
+        "bootstrap_95": [
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          32.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          12.0,
+          14.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.19981060606060608,
+        "bootstrap_95": [
+          0.1875,
+          0.21212121212121213
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4005681818181818,
+        "bootstrap_95": [
+          0.36363636363636365,
+          0.4375
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          26.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.245014245014245,
+        "bootstrap_95": [
+          0.23076923076923078,
+          0.25925925925925924
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          24.0,
+          27.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25462962962962965,
+        "bootstrap_95": [
+          0.25,
+          0.25925925925925924
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/input",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          32.0,
+          33.0
+        ]
+      },
+      "matched": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          12.0,
+          16.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.19981060606060608,
+        "bootstrap_95": [
+          0.1875,
+          0.21212121212121213
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4318181818181818,
+        "bootstrap_95": [
+          0.36363636363636365,
+          0.5
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          26.0,
+          27.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.245014245014245,
+        "bootstrap_95": [
+          0.23076923076923078,
+          0.25925925925925924
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          24.0,
+          27.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          6.0,
+          7.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25462962962962965,
+        "bootstrap_95": [
+          0.25,
+          0.25925925925925924
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          18.0,
+          20.0
+        ]
+      },
+      "matched": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          6.0,
+          6.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          5.0,
+          6.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.28888888888888886,
+        "bootstrap_95": [
+          0.2777777777777778,
+          0.3
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.31666666666666665,
+        "bootstrap_95": [
+          0.3,
+          0.3333333333333333
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          14.0,
+          16.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          5.0,
+          6.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.3660714285714286,
+        "bootstrap_95": [
+          0.35714285714285715,
+          0.375
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          5.0,
+          6.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.42727272727272725,
+        "bootstrap_95": [
+          0.4,
+          0.45454545454545453
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          18.0,
+          20.0
+        ]
+      },
+      "matched": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.13055555555555554,
+        "bootstrap_95": [
+          0.1111111111111111,
+          0.15
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.13055555555555554,
+        "bootstrap_95": [
+          0.1111111111111111,
+          0.15
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          14.0,
+          16.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.16517857142857142,
+        "bootstrap_95": [
+          0.14285714285714285,
+          0.1875
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.19090909090909092,
+        "bootstrap_95": [
+          0.18181818181818182,
+          0.2
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          18.0,
+          20.0
+        ]
+      },
+      "matched": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.18611111111111112,
+        "bootstrap_95": [
+          0.15,
+          0.2222222222222222
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.18611111111111112,
+        "bootstrap_95": [
+          0.15,
+          0.2222222222222222
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          14.0,
+          16.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.23660714285714285,
+        "bootstrap_95": [
+          0.1875,
+          0.2857142857142857
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.28181818181818186,
+        "bootstrap_95": [
+          0.2,
+          0.36363636363636365
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          21.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 11.5,
+        "bootstrap_95": [
+          11.0,
+          12.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 4.5,
+        "bootstrap_95": [
+          3.0,
+          6.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.17857142857142855,
+        "bootstrap_95": [
+          0.14285714285714285,
+          0.21428571428571427
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4821428571428571,
+        "bootstrap_95": [
+          0.39285714285714285,
+          0.5714285714285714
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          16.0,
+          22.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 4.5,
+        "bootstrap_95": [
+          3.0,
+          6.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.23011363636363635,
+        "bootstrap_95": [
+          0.1875,
+          0.2727272727272727
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          15.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 4.5,
+        "bootstrap_95": [
+          3.0,
+          6.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.23636363636363636,
+        "bootstrap_95": [
+          0.2,
+          0.2727272727272727
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          21.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 10.0,
+        "bootstrap_95": [
+          9.0,
+          11.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.14285714285714285,
+        "bootstrap_95": [
+          0.14285714285714285,
+          0.14285714285714285
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.42261904761904767,
+        "bootstrap_95": [
+          0.32142857142857145,
+          0.5238095238095238
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          16.0,
+          22.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.1846590909090909,
+        "bootstrap_95": [
+          0.18181818181818182,
+          0.1875
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          15.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.19090909090909092,
+        "bootstrap_95": [
+          0.18181818181818182,
+          0.2
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch/post_residual",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          21.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          9.0,
+          12.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.14285714285714285,
+        "bootstrap_95": [
+          0.14285714285714285,
+          0.14285714285714285
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4464285714285714,
+        "bootstrap_95": [
+          0.32142857142857145,
+          0.5714285714285714
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          16.0,
+          22.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.1846590909090909,
+        "bootstrap_95": [
+          0.18181818181818182,
+          0.1875
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          15.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.19090909090909092,
+        "bootstrap_95": [
+          0.18181818181818182,
+          0.2
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 23.5,
+        "bootstrap_95": [
+          22.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          11.0,
+          11.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          6.0,
+          11.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.3563636363636363,
+        "bootstrap_95": [
+          0.2727272727272727,
+          0.44
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.47,
+        "bootstrap_95": [
+          0.44,
+          0.5
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          1.0,
+          3.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.0,
+        "bootstrap_95": [
+          16.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          6.0,
+          11.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.4625,
+        "bootstrap_95": [
+          0.375,
+          0.55
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          15.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          5.0,
+          11.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.45614035087719296,
+        "bootstrap_95": [
+          0.3333333333333333,
+          0.5789473684210527
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 23.5,
+        "bootstrap_95": [
+          22.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 7.5,
+        "bootstrap_95": [
+          5.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          3.0,
+          10.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.2681818181818182,
+        "bootstrap_95": [
+          0.13636363636363635,
+          0.4
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.31363636363636366,
+        "bootstrap_95": [
+          0.22727272727272727,
+          0.4
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.0,
+        "bootstrap_95": [
+          16.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          3.0,
+          10.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.34375,
+        "bootstrap_95": [
+          0.1875,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          15.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          2.0,
+          10.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.32982456140350874,
+        "bootstrap_95": [
+          0.13333333333333333,
+          0.5263157894736842
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 23.5,
+        "bootstrap_95": [
+          22.0,
+          25.0
+        ]
+      },
+      "matched": {
+        "mean": 7.5,
+        "bootstrap_95": [
+          5.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          3.0,
+          10.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.2681818181818182,
+        "bootstrap_95": [
+          0.13636363636363635,
+          0.4
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.31363636363636366,
+        "bootstrap_95": [
+          0.22727272727272727,
+          0.4
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.0,
+        "bootstrap_95": [
+          16.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.5,
+        "bootstrap_95": [
+          3.0,
+          10.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.34375,
+        "bootstrap_95": [
+          0.1875,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          15.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          2.0,
+          10.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.32982456140350874,
+        "bootstrap_95": [
+          0.13333333333333333,
+          0.5263157894736842
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          2.0,
+          3.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 30.0,
+        "bootstrap_95": [
+          30.0,
+          30.0
+        ]
+      },
+      "matched": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          10.0,
+          16.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 4.0,
+        "bootstrap_95": [
+          3.0,
+          5.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.13333333333333333,
+        "bootstrap_95": [
+          0.1,
+          0.16666666666666666
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.43333333333333335,
+        "bootstrap_95": [
+          0.3333333333333333,
+          0.5333333333333333
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          24.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 4.0,
+        "bootstrap_95": [
+          3.0,
+          5.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.16666666666666669,
+        "bootstrap_95": [
+          0.125,
+          0.20833333333333334
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 23.0,
+        "bootstrap_95": [
+          23.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 4.0,
+        "bootstrap_95": [
+          3.0,
+          5.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.17391304347826086,
+        "bootstrap_95": [
+          0.13043478260869565,
+          0.21739130434782608
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 30.0,
+        "bootstrap_95": [
+          30.0,
+          30.0
+        ]
+      },
+      "matched": {
+        "mean": 9.5,
+        "bootstrap_95": [
+          9.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.08333333333333333,
+        "bootstrap_95": [
+          0.03333333333333333,
+          0.13333333333333333
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.31666666666666665,
+        "bootstrap_95": [
+          0.3,
+          0.3333333333333333
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          24.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.10416666666666666,
+        "bootstrap_95": [
+          0.041666666666666664,
+          0.16666666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 23.0,
+        "bootstrap_95": [
+          23.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.10869565217391304,
+        "bootstrap_95": [
+          0.043478260869565216,
+          0.17391304347826086
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/input",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 30.0,
+        "bootstrap_95": [
+          30.0,
+          30.0
+        ]
+      },
+      "matched": {
+        "mean": 9.5,
+        "bootstrap_95": [
+          9.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.08333333333333333,
+        "bootstrap_95": [
+          0.03333333333333333,
+          0.13333333333333333
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.31666666666666665,
+        "bootstrap_95": [
+          0.3,
+          0.3333333333333333
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 24.0,
+        "bootstrap_95": [
+          24.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.10416666666666666,
+        "bootstrap_95": [
+          0.041666666666666664,
+          0.16666666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 23.0,
+        "bootstrap_95": [
+          23.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 2.5,
+        "bootstrap_95": [
+          1.0,
+          4.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.10869565217391304,
+        "bootstrap_95": [
+          0.043478260869565216,
+          0.17391304347826086
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 17.5,
+        "bootstrap_95": [
+          16.0,
+          19.0
+        ]
+      },
+      "matched": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          7.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          6.0,
+          10.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.4506578947368421,
+        "bootstrap_95": [
+          0.375,
+          0.5263157894736842
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.4819078947368421,
+        "bootstrap_95": [
+          0.4375,
+          0.5263157894736842
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          6.0,
+          10.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.606060606060606,
+        "bootstrap_95": [
+          0.5454545454545454,
+          0.6666666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.0,
+        "bootstrap_95": [
+          6.0,
+          10.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.606060606060606,
+        "bootstrap_95": [
+          0.5454545454545454,
+          0.6666666666666666
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 17.5,
+        "bootstrap_95": [
+          16.0,
+          19.0
+        ]
+      },
+      "matched": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          3.0,
+          8.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          3.0,
+          8.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.3042763157894737,
+        "bootstrap_95": [
+          0.1875,
+          0.42105263157894735
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.3042763157894737,
+        "bootstrap_95": [
+          0.1875,
+          0.42105263157894735
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          3.0,
+          8.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.403030303030303,
+        "bootstrap_95": [
+          0.2727272727272727,
+          0.5333333333333333
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 5.5,
+        "bootstrap_95": [
+          3.0,
+          8.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.403030303030303,
+        "bootstrap_95": [
+          0.2727272727272727,
+          0.5333333333333333
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 17.5,
+        "bootstrap_95": [
+          16.0,
+          19.0
+        ]
+      },
+      "matched": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          3.0,
+          9.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          3.0,
+          9.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.33059210526315785,
+        "bootstrap_95": [
+          0.1875,
+          0.47368421052631576
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.33059210526315785,
+        "bootstrap_95": [
+          0.1875,
+          0.47368421052631576
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          3.0,
+          9.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.43636363636363634,
+        "bootstrap_95": [
+          0.2727272727272727,
+          0.6
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 13.0,
+        "bootstrap_95": [
+          11.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 6.0,
+        "bootstrap_95": [
+          3.0,
+          9.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.43636363636363634,
+        "bootstrap_95": [
+          0.2727272727272727,
+          0.6
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          20.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 10.0,
+        "bootstrap_95": [
+          8.0,
+          12.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          1.0,
+          5.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.11120689655172414,
+        "bootstrap_95": [
+          0.05,
+          0.1724137931034483
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.40689655172413797,
+        "bootstrap_95": [
+          0.4,
+          0.41379310344827586
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          14.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          1.0,
+          5.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.14440993788819875,
+        "bootstrap_95": [
+          0.07142857142857142,
+          0.21739130434782608
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          13.0,
+          21.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          1.0,
+          5.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.1575091575091575,
+        "bootstrap_95": [
+          0.07692307692307693,
+          0.23809523809523808
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          20.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          7.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.05172413793103448,
+        "bootstrap_95": [
+          0.0,
+          0.10344827586206896
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.3474137931034483,
+        "bootstrap_95": [
+          0.3448275862068966,
+          0.35
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          14.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.06521739130434782,
+        "bootstrap_95": [
+          0.0,
+          0.13043478260869565
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          13.0,
+          21.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.07142857142857142,
+        "bootstrap_95": [
+          0.0,
+          0.14285714285714285
+        ]
+      }
+    }
+  },
+  {
+    "suite": "pitch_duration/post_residual",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 24.5,
+        "bootstrap_95": [
+          20.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          8.0,
+          10.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.05172413793103448,
+        "bootstrap_95": [
+          0.0,
+          0.10344827586206896
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.3724137931034483,
+        "bootstrap_95": [
+          0.3448275862068966,
+          0.4
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 18.5,
+        "bootstrap_95": [
+          14.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.06521739130434782,
+        "bootstrap_95": [
+          0.0,
+          0.13043478260869565
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 17.0,
+        "bootstrap_95": [
+          13.0,
+          21.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          0.0,
+          3.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.07142857142857142,
+        "bootstrap_95": [
+          0.0,
+          0.14285714285714285
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 16.0,
+        "bootstrap_95": [
+          13.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.6001552795031055,
+        "bootstrap_95": [
+          0.5217391304347826,
+          0.6785714285714286
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6218944099378882,
+        "bootstrap_95": [
+          0.5652173913043478,
+          0.6785714285714286
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.7291666666666666,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.7916666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          12.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.7246376811594203,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.782608695652174
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5784161490683231,
+        "bootstrap_95": [
+          0.4782608695652174,
+          0.6785714285714286
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5784161490683231,
+        "bootstrap_95": [
+          0.4782608695652174,
+          0.6785714285714286
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.7013888888888888,
+        "bootstrap_95": [
+          0.6111111111111112,
+          0.7916666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.5,
+        "bootstrap_95": [
+          11.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6968599033816425,
+        "bootstrap_95": [
+          0.6111111111111112,
+          0.782608695652174
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 25.5,
+        "bootstrap_95": [
+          23.0,
+          28.0
+        ]
+      },
+      "matched": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.6001552795031055,
+        "bootstrap_95": [
+          0.5217391304347826,
+          0.6785714285714286
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6001552795031055,
+        "bootstrap_95": [
+          0.5217391304347826,
+          0.6785714285714286
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 21.0,
+        "bootstrap_95": [
+          18.0,
+          24.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.7291666666666666,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.7916666666666666
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          12.0,
+          18.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.7246376811594203,
+        "bootstrap_95": [
+          0.6666666666666666,
+          0.782608695652174
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 3.5,
+        "bootstrap_95": [
+          3.0,
+          4.0
+        ]
+      },
+      "matched": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.125,
+        "bootstrap_95": [
+          0.0,
+          0.25
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 1.5,
+        "bootstrap_95": [
+          1.0,
+          2.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.5,
+        "bootstrap_95": [
+          0.0,
+          1.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.25,
+        "bootstrap_95": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          31.0,
+          34.0
+        ]
+      },
+      "matched": {
+        "mean": 22.0,
+        "bootstrap_95": [
+          22.0,
+          22.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          14.0,
+          16.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.461100569259962,
+        "bootstrap_95": [
+          0.45161290322580644,
+          0.47058823529411764
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6783681214421253,
+        "bootstrap_95": [
+          0.6470588235294118,
+          0.7096774193548387
+        ]
+      },
+      "ambiguous": {
+        "mean": 4.5,
+        "bootstrap_95": [
+          4.0,
+          5.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          25.0,
+          28.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          14.0,
+          16.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5657142857142857,
+        "bootstrap_95": [
+          0.56,
+          0.5714285714285714
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.0,
+        "bootstrap_95": [
+          24.0,
+          26.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.5,
+        "bootstrap_95": [
+          14.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5801282051282051,
+        "bootstrap_95": [
+          0.5769230769230769,
+          0.5833333333333334
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          31.0,
+          34.0
+        ]
+      },
+      "matched": {
+        "mean": 20.0,
+        "bootstrap_95": [
+          19.0,
+          21.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          14.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.43168880455407965,
+        "bootstrap_95": [
+          0.4117647058823529,
+          0.45161290322580644
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6152751423149905,
+        "bootstrap_95": [
+          0.6129032258064516,
+          0.6176470588235294
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          25.0,
+          28.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          14.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.53,
+        "bootstrap_95": [
+          0.5,
+          0.56
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.0,
+        "bootstrap_95": [
+          24.0,
+          26.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.0,
+        "bootstrap_95": [
+          14.0,
+          14.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5608974358974359,
+        "bootstrap_95": [
+          0.5384615384615384,
+          0.5833333333333334
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/input",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 32.5,
+        "bootstrap_95": [
+          31.0,
+          34.0
+        ]
+      },
+      "matched": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          19.0,
+          22.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 14.5,
+        "bootstrap_95": [
+          14.0,
+          15.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.4463946869070209,
+        "bootstrap_95": [
+          0.4411764705882353,
+          0.45161290322580644
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6299810246679317,
+        "bootstrap_95": [
+          0.6129032258064516,
+          0.6470588235294118
+        ]
+      },
+      "ambiguous": {
+        "mean": 3.0,
+        "bootstrap_95": [
+          2.0,
+          4.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          25.0,
+          28.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 14.5,
+        "bootstrap_95": [
+          14.0,
+          15.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5478571428571428,
+        "bootstrap_95": [
+          0.5357142857142857,
+          0.56
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 25.0,
+        "bootstrap_95": [
+          24.0,
+          26.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 14.5,
+        "bootstrap_95": [
+          14.0,
+          15.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.5801282051282051,
+        "bootstrap_95": [
+          0.5769230769230769,
+          0.5833333333333334
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          14.0,
+          24.0
+        ]
+      },
+      "matched": {
+        "mean": 11.0,
+        "bootstrap_95": [
+          7.0,
+          15.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5416666666666667,
+        "bootstrap_95": [
+          0.5,
+          0.5833333333333334
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5625,
+        "bootstrap_95": [
+          0.5,
+          0.625
+        ]
+      },
+      "ambiguous": {
+        "mean": 1.0,
+        "bootstrap_95": [
+          0.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          11.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.6681818181818182,
+        "bootstrap_95": [
+          0.6363636363636364,
+          0.7
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6866028708133971,
+        "bootstrap_95": [
+          0.6363636363636364,
+          0.7368421052631579
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          14.0,
+          24.0
+        ]
+      },
+      "matched": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          5.0,
+          13.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          5.0,
+          13.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.44940476190476186,
+        "bootstrap_95": [
+          0.35714285714285715,
+          0.5416666666666666
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.44940476190476186,
+        "bootstrap_95": [
+          0.35714285714285715,
+          0.5416666666666666
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          11.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          5.0,
+          13.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.5522727272727272,
+        "bootstrap_95": [
+          0.45454545454545453,
+          0.65
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          5.0,
+          13.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.569377990430622,
+        "bootstrap_95": [
+          0.45454545454545453,
+          0.6842105263157895
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "calibrated_gain",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 19.0,
+        "bootstrap_95": [
+          14.0,
+          24.0
+        ]
+      },
+      "matched": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.5416666666666667,
+        "bootstrap_95": [
+          0.5,
+          0.5833333333333334
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5416666666666667,
+        "bootstrap_95": [
+          0.5,
+          0.5833333333333334
+        ]
+      },
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          11.0,
+          20.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.6681818181818182,
+        "bootstrap_95": [
+          0.6363636363636364,
+          0.7
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 15.0,
+        "bootstrap_95": [
+          11.0,
+          19.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 10.5,
+        "bootstrap_95": [
+          7.0,
+          14.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.6866028708133971,
+        "bootstrap_95": [
+          0.6363636363636364,
+          0.7368421052631579
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "original",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "original",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "original",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "identity_rate": null,
+      "matched_rate": null,
+      "ambiguous": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "repeat_identity_rate": null,
+      "localized_repeat_queries": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "localized_repeat_identity_rate": null
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "quiet_band",
+    "strategy": "aligned",
+    "metrics": {
+      "queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          24.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 16.5,
+        "bootstrap_95": [
+          14.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.3318965517241379,
+        "bootstrap_95": [
+          0.25,
+          0.41379310344827586
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6192528735632183,
+        "bootstrap_95": [
+          0.5833333333333334,
+          0.6551724137931034
+        ]
+      },
+      "ambiguous": {
+        "mean": 4.0,
+        "bootstrap_95": [
+          2.0,
+          6.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.427536231884058,
+        "bootstrap_95": [
+          0.3333333333333333,
+          0.5217391304347826
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          17.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 9.0,
+        "bootstrap_95": [
+          6.0,
+          12.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.44919786096256686,
+        "bootstrap_95": [
+          0.35294117647058826,
+          0.5454545454545454
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "quiet_band",
+    "strategy": "cosine",
+    "metrics": {
+      "queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          24.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 15.5,
+        "bootstrap_95": [
+          12.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.3110632183908046,
+        "bootstrap_95": [
+          0.20833333333333334,
+          0.41379310344827586
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.5775862068965517,
+        "bootstrap_95": [
+          0.5,
+          0.6551724137931034
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.3997584541062802,
+        "bootstrap_95": [
+          0.2777777777777778,
+          0.5217391304347826
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          17.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.4197860962566845,
+        "bootstrap_95": [
+          0.29411764705882354,
+          0.5454545454545454
+        ]
+      }
+    }
+  },
+  {
+    "suite": "reference/post_residual",
+    "mode": "quiet_band",
+    "strategy": "multi",
+    "metrics": {
+      "queries": {
+        "mean": 26.5,
+        "bootstrap_95": [
+          24.0,
+          29.0
+        ]
+      },
+      "matched": {
+        "mean": 16.5,
+        "bootstrap_95": [
+          14.0,
+          19.0
+        ]
+      },
+      "identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "identity_rate": {
+        "mean": 0.3110632183908046,
+        "bootstrap_95": [
+          0.20833333333333334,
+          0.41379310344827586
+        ]
+      },
+      "matched_rate": {
+        "mean": 0.6192528735632183,
+        "bootstrap_95": [
+          0.5833333333333334,
+          0.6551724137931034
+        ]
+      },
+      "ambiguous": {
+        "mean": 2.0,
+        "bootstrap_95": [
+          2.0,
+          2.0
+        ]
+      },
+      "repeat_queries": {
+        "mean": 20.5,
+        "bootstrap_95": [
+          18.0,
+          23.0
+        ]
+      },
+      "repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "repeat_identity_rate": {
+        "mean": 0.3997584541062802,
+        "bootstrap_95": [
+          0.2777777777777778,
+          0.5217391304347826
+        ]
+      },
+      "localized_repeat_queries": {
+        "mean": 19.5,
+        "bootstrap_95": [
+          17.0,
+          22.0
+        ]
+      },
+      "localized_repeat_identity_correct": {
+        "mean": 8.5,
+        "bootstrap_95": [
+          5.0,
+          12.0
+        ]
+      },
+      "localized_repeat_identity_rate": {
+        "mean": 0.4197860962566845,
+        "bootstrap_95": [
+          0.29411764705882354,
+          0.5454545454545454
+        ]
+      }
+    }
+  }
+]
