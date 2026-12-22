@@ -182,10 +182,11 @@ No detector settings are changed by this measurement task.
 
 Paper [06](06-changing-backgrounds.md) now uses these component/deletion
 tools for silent startup, changing modulation and spectral shifts. Deliberate
-startup contamination and independent source overlap remain
-ch-6w4.10.4.2.3. Bounded pitch/duration-tolerant identity matching without
-merging distinct classes remains ch-6w4.10.6. Recorded evaluation and direct published
-baselines remain ch-6w4.1/.7. Seeds 1600–1609 are now observed evidence, not a
+startup contamination and independent source overlap were subsequently
+completed under ch-6w4.10.4.2.3; bounded pitch/duration-tolerant matching was
+evaluated under ch-6w4.10.6 and integrated under ch-6w4.10.10 (next section);
+recorded evaluation and direct published baselines were completed under
+ch-6w4.1/.7. Seeds 1600–1609 are now observed evidence, not a
 future sealed test set. Source separation, semantic importance and field
 robustness are not established by this procedural study.
 
@@ -261,7 +262,47 @@ Limits: this is an evaluator-side identity-matching diagnostic, not a learner
 with a modified matcher; a deployed bounded-alignment or multi-exemplar matcher
 still needs a fresh frozen evaluation of admission, false memories and record
 consequences. Procedural classes and phase-vocoder transforms remain
-evaluator proxies, and recorded source variants are not yet available
-(ch-6w4.1.3). Archives: `results/masked-events/pitch-alignment-development`
-and `pitch-alignment-evaluation` (raw rows, matching records, source snapshots,
+evaluator proxies; the recorded-speech follow-up using the extended catalog
+(ch-6w4.1.3) is added in the next section. Archives:
+`results/masked-events/pitch-alignment-development` and
+`pitch-alignment-evaluation` (raw rows, matching records, source snapshots,
 hashes, bootstrap aggregates).
+
+## Integrated learner matching (ch-6w4.10.10)
+
+The evaluator-side result was followed by an opt-in learner implementation:
+`python/src/chuff_mpu/aligned_foreground.py` (`chuff.foreground.aligned-band.v1`)
+preserves one primary embedding and optional bounded bank of up to four
+exemplars per prototype, with explicit `npz` persistence of identifiers, hits,
+bank counts and bank vectors. Default learners and frozen archives are
+untouched. Four strategies on fresh seeds 6000–6004 (nine suites, 21,600
+decisions) gave post-residual localized repeat identity:
+
+| Source factor | cosine | aligned | multi | aligned_multi |
+|---|---:|---:|---:|---:|
+| Reference | .369 | .410 | .394 | .462 |
+| Pitch | .227 | .317 | .246 | .401 |
+| Duration | .259 | .338 | .334 | .378 |
+| Pitch+duration | .192 | .307 | .280 | .313 |
+
+Paired aligned_multi-minus-cosine localized identity was +.094 [.035,.151] on
+reference, +.174 [.132,.216] on pitch, +.119 [.066,.172] on duration and
++.121 [-.004,.228] on combined. Wrong identity rose significantly on pitch
+(+.047 [.018,.076]) and combined (+.067 [.007,.137]); background admissions
+fell .2/stream but remained .6–1.0 per stream (including .8–1.2 on the pure-
+background input control), and deletion repeat identity stayed near zero
+(.006–.018). Memory footprint rose (e.g. reference stored vectors 4.8 vs 15.4
+mean for cosine vs multi strategies). Thus integrating matching improves
+procedural repeat identity but is not a solution for false memories or source
+sensitivity. A recorded-speech follow-up on six source-disjoint extended-
+catalog speech recordings (fresh seeds 7900–7909) reversed the identity result:
+aligned_multi localized repeat identity dropped by .078 [-.151,-.003] on
+pitch+duration and wrong identity rose +.130 to +.195 on both suites while
+background admissions fell .2 and deletion identity stayed ~.01–.02. That
+negative transfer is retained explicitly rather than hidden; extended-catalog
+footsteps and sustained alarms were not included because they exceed the
+one-second scene event margin without cropping. Archives:
+`results/masked-events/aligned-learner-evaluation` and
+`aligned-learner-recorded-evaluation` (raw rows, summaries, protocol/source
+hashes, paired bootstrap reports, audits). No audio field or semantic claim
+follows.

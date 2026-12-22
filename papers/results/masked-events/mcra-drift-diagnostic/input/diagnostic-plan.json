@@ -1,0 +1,19 @@
+{
+  "trace_seeds": [
+    2900,
+    2901
+  ],
+  "trace_suites": [
+    "recorded/0/positive",
+    "recorded/-6/positive",
+    "modulated/0/positive",
+    "modulated/-6/positive",
+    "recorded/0/control",
+    "modulated/0/control"
+  ],
+  "modes": [
+    "mcra128-f0-l3.5-b1.5",
+    "mcra128-f1-l3.5-b1.5"
+  ],
+  "scope": "Observed-data diagnostic; no revised method or new evaluation claim"
+}

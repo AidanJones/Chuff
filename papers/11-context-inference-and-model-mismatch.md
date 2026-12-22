@@ -216,13 +216,15 @@ to propose a richer temporal model rather than persist with an inadequate
 bank or overfit random input. Those choices must be frozen before opening
 reserved seeds.
 
-`ch-6w4.3.1.3` bridges to paired audio with independently varied background,
-channel and source identity, comparing waveform-only features with this
-oracle-token diagnostic. Unresolved-state admission remains
-`ch-6w4.3.1.4` together with mixture-only evidence task `ch-6w4.10.9`.
-Temporal/action prediction and budgeted probe calls remain
-`ch-6w4.3.1.5`/`.6`. Importance needs a task or feedback signal, and
-one-off events must be scored separately from permanent memory.
+`ch-6w4.3.1.3` subsequently bridged to paired audio with independently varied
+background, channel and source identity, comparing waveform-only features with
+this oracle-token diagnostic (paper 13). Unresolved-state admission
+(`ch-6w4.3.1.4`) with mixture-only evidence (`ch-6w4.10.9`) and
+temporal/action prediction, budgeted probe calls and importance/one-off
+separation (`ch-6w4.3.1.5`/`.6`, `ch-6w4.3`) were subsequently completed in
+paper 15; one-off responses remain scored separately from permanent memory.
+Physical audio and self-echo work remains the open bench dependency in
+`HUMAN_TODO.md` (ch-6w4.5).
 
 No additional human input was needed for this pilot. Physical audio and
 self-echo validation retain the dependencies in `HUMAN_TODO.md`.

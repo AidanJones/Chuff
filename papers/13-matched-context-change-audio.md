@@ -277,15 +277,14 @@ zero observed counts do not prove zero risk elsewhere. No admission policy,
 waveform feature extractor, original Chuff default or semantic relevance
 claim changes as a result.
 
-Beads `ch-6w4.3.1.3` is completed. Remaining programme work stays separate:
-`ch-6w4.3.1.4` owns bounded unresolved-state behaviour and separation of
-immediate attention from permanent admission (still dependent on
-`ch-6w4.10.9` mixture-only evidence); `ch-6w4.3.1.5` compares
-temporal/action-conditioned prediction with dream interpolation;
-`ch-6w4.3.1.6` evaluates budgeted information-seeking probes; and
-`ch-6w4.3.1.7` tests selective expansion to richer temporal hypotheses when
-fixed contexts cannot explain a learnable rule. Physical audio and self-echo
-checks retain their dependencies in `HUMAN_TODO.md`.
+Beads `ch-6w4.3.1.3` is completed. Subsequent programme work was completed:
+`ch-6w4.3.1.4` bounded unresolved-state behaviour and immediate-response
+separation with `ch-6w4.10.9` mixture-only evidence (paper 15);
+`ch-6w4.3.1.5` temporal/action-conditioned prediction and `ch-6w4.3.1.6`
+budgeted information-seeking probes (paper 15); and `ch-6w4.3.1.7` selective
+expansion to richer temporal hypotheses (paper 14). Physical audio and
+self-echo checks retain their open bench dependency in `HUMAN_TODO.md`
+(ch-6w4.5).
 
 ## Evidence and reproduction
 

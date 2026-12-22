@@ -1,0 +1,5662 @@
+{
+  "schema": "chuff.startup-overlap-analysis.v1",
+  "entries": [
+    {
+      "suite": "stationary_clean_overlap/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_clean_overlap/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.99,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.97,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.6,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.6,
+              3.4
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.99,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.97,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.2,
+                4.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.6,
+              3.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2,
+                1.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.99,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.97,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 4.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.4,
+                4.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.6,
+              3.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.8
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.6
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_clean_single/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_clean_single/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.457041814021219,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3605991262741835,
+                0.5468899521531101
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.457041814021219,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3605991262741835,
+                0.5468899521531101
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.457041814021219,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3605991262741835,
+                0.5468899521531101
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_contaminated_overlap/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.2766666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2033333333333333,
+                0.3333333333333333
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9939393939393939,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9818181818181818,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 6.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.4,
+                6.6
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_contaminated_overlap/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.981304347826087,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.961304347826087,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.8,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.6
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.981304347826087,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.961304347826087,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.6,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.136600790513834,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06000000000000001,
+                0.19841897233201583
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6355072463768117,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5637681159420289,
+                0.7021739130434783
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.25490297990297994,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.18310810810810813,
+                0.3234927234927235
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2,
+                1.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.32888198757763976,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.26149068322981367,
+                0.4195652173913043
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.981304347826087,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.961304347826087,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.2,
+                4.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.6,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.8
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.6
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_contaminated_single/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_contaminated_single/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.21021367521367518,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.15598290598290598,
+                0.2644444444444444
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.46690476190476193,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4269047619047619,
+                0.5133333333333333
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.4379258422736684,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3553359683794467,
+                0.5134199134199134
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.21021367521367518,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.15598290598290598,
+                0.2644444444444444
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.46690476190476193,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4269047619047619,
+                0.5133333333333333
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.4379258422736684,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3553359683794467,
+                0.5134199134199134
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.21021367521367518,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.15598290598290598,
+                0.2644444444444444
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.46690476190476193,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4269047619047619,
+                0.5133333333333333
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.4379258422736684,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3553359683794467,
+                0.5134199134199134
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5237060041407868,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4579710144927536,
+                0.5913043478260869
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.8
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_clean_overlap/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_clean_overlap/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.11920948616600788,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.19011857707509883
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6028778467908902,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5573291925465839,
+                0.6484057971014492
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.3516926541926542,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2589864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9775,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9525,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.06914462938191752,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.049178369652945926,
+                0.08806193806193807
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.8,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.8
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.11920948616600788,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.19011857707509883
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6028778467908902,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5573291925465839,
+                0.6484057971014492
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.3516926541926542,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2589864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9775,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9525,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.06914462938191752,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.049178369652945926,
+                0.08806193806193807
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.6,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.6,
+              3.4
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.14190476190476192,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06857142857142857,
+                0.1933333333333333
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.607537560478737,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5086580086580087,
+                0.7064171122994652
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.28344205773826336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.25532435740514076,
+                0.31120421805856324
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.3331041507512096,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.24851031321619557,
+                0.41265597147950095
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.02,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.06000000000000001
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.11920948616600788,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.19011857707509883
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6028778467908902,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5573291925465839,
+                0.6484057971014492
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.3516926541926542,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2589864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9775,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9525,
+                1.0
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.06914462938191752,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.049178369652945926,
+                0.08806193806193807
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                3.0,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.6,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.6,
+              3.4
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.8,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_clean_single/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.058333333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058333333333333334,
+                0.058333333333333334
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.058333333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058333333333333334,
+                0.058333333333333334
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.058333333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058333333333333334,
+                0.058333333333333334
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_clean_single/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.34946952361140005,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.28391928437695024,
+                0.42727272727272725
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5392960662525881,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.50351966873706,
+                0.5694202898550724
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11052841302841303,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.07726264726264725,
+                0.1417879417879418
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.11763975155279502,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06252587991718427,
+                0.17275362318840579
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.01,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.030000000000000006
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.05475538319643856,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.03826735513482501,
+                0.07046153846153846
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.34946952361140005,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.28391928437695024,
+                0.42727272727272725
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5392960662525881,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.50351966873706,
+                0.5694202898550724
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11052841302841303,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.07726264726264725,
+                0.1417879417879418
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.11763975155279502,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06252587991718427,
+                0.17275362318840579
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.01,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.030000000000000006
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.05475538319643856,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.03826735513482501,
+                0.07046153846153846
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.31549783549783544,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21454545454545454,
+                0.44952380952380955
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5642984466513877,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.49722434428316775,
+                0.6341736694677871
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.34946952361140005,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.28391928437695024,
+                0.42727272727272725
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5392960662525881,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.50351966873706,
+                0.5694202898550724
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11052841302841303,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.07726264726264725,
+                0.1417879417879418
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.11763975155279502,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06252587991718427,
+                0.17275362318840579
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.01,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.030000000000000006
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": null,
+            "empty_attention_rate": {
+              "mean": 0.05475538319643856,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.03826735513482501,
+                0.07046153846153846
+              ]
+            },
+            "masker_only_admissions": null,
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 4.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              4.0,
+              4.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_contaminated_overlap/control",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.29666666666666663,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.27,
+                0.3333333333333333
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 5.6,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.3633333333333334,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2833333333333334,
+                0.42666666666666664
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9676219336219336,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9416825396825397,
+                0.9883838383838384
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07036969320812496,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.06469728698403834,
+                0.07727834414581401
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 5.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                5.2,
+                6.4
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": null,
+            "residual_contains_masker": null
+          },
+          "final_memory": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast_contaminated_overlap/positive",
+      "n_seeds": 5,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.1373913043478261,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.2363636363636364
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6115734989648033,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5660248447204969,
+                0.6484057971014493
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.35669265419265417,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2639864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9688043478260869,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.946304347826087,
+                0.9913043478260869
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07655866894411367,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058745133273435154,
+                0.09319481058025533
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.4,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.8
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 3.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              2.0,
+              3.8
+            ]
+          }
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.1373913043478261,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.2363636363636364
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6115734989648033,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5660248447204969,
+                0.6484057971014493
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.35669265419265417,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2639864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9688043478260869,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.946304347826087,
+                0.9913043478260869
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07655866894411367,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058745133273435154,
+                0.09319481058025533
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.8,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.6
+            ]
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.09799145299145298,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.045,
+                0.13653846153846155
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.504,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4033333333333333,
+                0.604
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.3008058608058608,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2654212454212454,
+                0.33619047619047615
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.27695238095238095,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.21200000000000002,
+                0.34361904761904766
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.015384615384615385,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.046153846153846156
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.1373913043478261,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.05375494071146245,
+                0.2363636363636364
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6115734989648033,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5660248447204969,
+                0.6484057971014493
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.35669265419265417,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2639864864864865,
+                0.43811503811503816
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.3816356107660456,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.30269151138716355,
+                0.47782608695652173
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.008695652173913044,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02608695652173913
+              ]
+            }
+          },
+          "nuisance": {
+            "masker_attention_rate": {
+              "mean": 0.9688043478260869,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.946304347826087,
+                0.9913043478260869
+              ]
+            },
+            "empty_attention_rate": {
+              "mean": 0.07655866894411367,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.058745133273435154,
+                0.09319481058025533
+              ]
+            },
+            "masker_only_admissions": {
+              "mean": 3.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                2.4,
+                4.2
+              ]
+            },
+            "empty_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "overlap_target_windows": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            },
+            "residual_contains_masker": {
+              "mean": 12.8,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                10.2,
+                15.6
+              ]
+            }
+          },
+          "final_memory": {
+            "mean": 2.8,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              1.8,
+              3.6
+            ]
+          }
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.4,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.8,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 5,
+            "bootstrap_95": [
+              -0.6,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "uncertainty": "10000 paired seed-bootstrap draws RNG731; after-phase and nuisance-key rates"
+}

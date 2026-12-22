@@ -1,0 +1,280 @@
+{
+  "schema": "chuff.context-expansion-protocol.v1",
+  "phase": "frozen development and reserved-seed expansion evaluation",
+  "scope": "Token prediction only; selective expansion among known-rule switching, IID-seen null and online order-1/order-2 tables; no audio, admission, semantic or causal claim",
+  "cases": [
+    "unchanged",
+    "known_context",
+    "rapid_known_switch",
+    "unsupported_rule",
+    "stochastic",
+    "new_symbol",
+    "one_off",
+    "unseen_period4",
+    "unseen_balanced_order2",
+    "unseen_order3",
+    "unseen_period5"
+  ],
+  "observed_cases": [
+    "unchanged",
+    "known_context",
+    "rapid_known_switch",
+    "unsupported_rule",
+    "stochastic",
+    "new_symbol",
+    "one_off"
+  ],
+  "unseen_families": {
+    "unseen_period4": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "unseen_balanced_order2": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    "unseen_order3": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "unseen_period5": [
+      0,
+      1,
+      2,
+      0,
+      2
+    ]
+  },
+  "patterns": {
+    "A": [
+      0,
+      1,
+      2
+    ],
+    "B": [
+      0,
+      2,
+      1
+    ],
+    "new_symbol": [
+      0,
+      1,
+      3
+    ],
+    "unsupported_rule": [
+      0,
+      1,
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  "phase_length": 96,
+  "score_start": 2,
+  "training_seeds": [
+    3100,
+    3101
+  ],
+  "training_length": 6000,
+  "training_noise": 0.02,
+  "development_seeds": [
+    3600,
+    3601,
+    3602,
+    3603,
+    3604,
+    3605,
+    3606,
+    3607,
+    3608,
+    3609
+  ],
+  "reserved_seeds": [
+    3700,
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3706,
+    3707,
+    3708,
+    3709,
+    3710,
+    3711,
+    3712,
+    3713,
+    3714,
+    3715,
+    3716,
+    3717,
+    3718,
+    3719,
+    3720,
+    3721,
+    3722,
+    3723,
+    3724,
+    3725,
+    3726,
+    3727,
+    3728,
+    3729
+  ],
+  "namespace": 811,
+  "scenario_namespace": 812,
+  "rapid_switch_hazard": 0.15,
+  "alphabet": 4,
+  "settings": {
+    "context_window": 8,
+    "context_confidence": 0.9,
+    "update_rate": 0.15,
+    "probability_floor": 0.001,
+    "bank2_prior": [
+      0.5,
+      0.5
+    ],
+    "bank3_prior": [
+      0.49,
+      0.49,
+      0.02
+    ],
+    "switch_hazard": 0.15,
+    "switch_uniform_leak": 0.01,
+    "switch_prior": [
+      0.49,
+      0.49,
+      0.02
+    ]
+  },
+  "expansion": {
+    "selection_window": 32,
+    "complexity_penalty_per_cell": 0.06,
+    "switch_margin": 1.5,
+    "sustained_steps": 12
+  },
+  "complexity_sensitivity": {
+    "complexity_penalty_per_cell": [
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.12
+    ],
+    "sustained_steps": [
+      6,
+      12,
+      18
+    ],
+    "switch_margin": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "note": "Pre-specified diagnostic on reserved seeds; primary settings are not retuned"
+  },
+  "modes": [
+    "frozen",
+    "online_order1",
+    "online_order2",
+    "frozen_order2",
+    "mixed_order1",
+    "mixed_order2",
+    "bank2",
+    "bank3",
+    "iid_seen",
+    "switch_bank",
+    "selective"
+  ],
+  "predictor_resources": {
+    "frozen": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order1": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "frozen_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "mixed_order1": {
+      "probability_cells": 16,
+      "training_observations": 12000
+    },
+    "mixed_order2": {
+      "probability_cells": 64,
+      "training_observations": 12000
+    },
+    "bank2": {
+      "probability_cells": 32,
+      "training_observations": 12000
+    },
+    "bank3": {
+      "probability_cells": 48,
+      "training_observations": 12000
+    },
+    "iid_seen": {
+      "probability_cells": 4,
+      "training_observations": 0
+    },
+    "switch_bank": {
+      "probability_cells": 48,
+      "training_observations": 12000,
+      "state": "three component beliefs plus fixed switching matrix",
+      "context_window_loglikelihood_cells": 0
+    },
+    "selective": {
+      "probability_cells": 132,
+      "training_observations": 12000,
+      "incremental_order1_cells": 16,
+      "incremental_order2_cells": 64,
+      "shared_pretrained_cells": 48,
+      "null_cells": 4,
+      "context_window_loglikelihood_cells": 24,
+      "state": "banks + switch + null + order1 + order2; all experts updated online",
+      "note": "Total cells count unique tables if shared; not total RAM or compute"
+    }
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  },
+  "uncertainty": "Seed bootstrap within each partition, conditional on fixed token rules and designed scenarios; development seeds were observed during design and are not held out",
+  "recovery": {
+    "window": 12,
+    "consecutive_windows": 2,
+    "excess_nll": 0.1
+  },
+  "context_confirmation_windows": 3,
+  "bootstrap": {
+    "seed": 1803,
+    "draws": 10000
+  },
+  "limitations": [
+    "Development seeds 3600-3609 were observed during design; reserved seeds 3700-3729 were frozen before evaluation",
+    "Unseen rule families were pre-specified, not discovered, and use the existing alphabet",
+    "Rapid known-rule switching is a hidden Markov switching process over A/B; deterministic unsupported_rule remains a learnable order-2 pattern",
+    "Complexity penalties compare explicit probability cells and training observations, not total RAM or compute",
+    "Selective expansion has delayed adaptation because it requires sustained evidence; it does not solve open-ended structural revision",
+    "No audio perception, semantic relevance, memory admission or causal-discovery claim"
+  ],
+  "selected_configuration": "Primary expansion settings fixed before reserved seeds 3700-3729 were opened"
+}

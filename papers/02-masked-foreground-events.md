@@ -384,10 +384,10 @@ evaluation and stress seeds are now observed.
 | ch-6w4.3 | Recurrence, learning progress and one-off importance | Admission delay, nuisance memory, missed rare events and semantic relevance measured separately; novelty alone is insufficient. |
 | ch-6w4.5 | Physical capture and cue feedback | Measured audio gaps, latency, cue self-echo, CPU/RAM and energy with real hardware. |
 
-The next important test is a disjoint recorded-audio benchmark, already
-tracked as ch-6w4.1. It should vary foreground recordings, backgrounds, room
-responses and microphone characteristics independently, including overlap
-and classes not used to design these heuristics. Synthetic broadband bursts
+The next important test, ch-6w4.1 (subsequently completed across papers
+07–10), varies foreground recordings, backgrounds, room responses and
+microphone characteristics independently, including overlap and classes not
+used to design these heuristics. Synthetic broadband bursts
 do not substitute for recorded speech or footsteps.
 
 Long alarms under masking remain a specific target: reduce contamination
@@ -526,8 +526,8 @@ fidelity or semantic importance follows from these procedural tests.
 
 ### 11.1 Fixed diagnostic design (25 October 2026)
 
-The next experiment, ch-6w4.10.1, partitions the failures exposed in section
-10 before changing the representation. The prospective local plan is
+The follow-up experiment, ch-6w4.10.1, partitioned the failures exposed in
+section 10 before changing the representation. The prospective local plan is
 `results/masked-events/admission-protocol.json`. Five fixed policies receive
 identical waveform windows: the original frontend, the existing quiet-band
 default, quiet-band requiring four confirmations, quiet-band with cosine
@@ -647,15 +647,18 @@ of each internal failure, but now separate the main observable failure modes.
 ### 11.4 Next experiment and reproducibility
 
 Keep the existing defaults: none of these fixed policy changes resolves the
-combined identity/noise problem. The next experiment, ch-6w4.10.2, should isolate why
-modulated ambience passes the noise estimator and gate, including modulation
-depth/rate, stationary matched spectra and foreground-positive controls.
+combined identity/noise problem. The follow-up experiment, ch-6w4.10.2,
+subsequently isolated why modulated ambience passed the noise estimator and
+gate, including modulation depth/rate, stationary matched spectra and
+foreground-positive controls.
 Evaluate background rejection before increasing memory tolerance; otherwise
 an invariant representation could make nuisance memories still easier to
 match. Compare any improved gate with the unchanged quiet-band learner on a
 new frozen split, with both affected-stream counts and total false admissions.
-Ch-6w4.10 remains open for this broader robustness problem; this diagnostic
-subtask does not claim to solve semantic relevance or importance.
+Ch-6w4.10 remained open after this diagnostic; the follow-up studies in
+sections 12–13 and papers 03, 06, 08 and 10 subsequently completed all
+software children, while only the hardware bench task ch-6w4.5 remains open.
+This diagnostic does not claim to solve semantic relevance or importance.
 
 `results/masked-events/admission-evaluation/` contains the 100-run matrix,
 source snapshots, sampled parameters, class metrics, diagnostic partitions
@@ -674,7 +677,51 @@ For the subsequent controlled modulation/noise-estimator experiment, see
 slow-modulation background-admission failure and shows why window-level
 detection and zero false-prototype counts can both be misleading under
 fast modulation. Historical detection values above retain their original
-definition; event localization is a new tracked requirement (ch-6w4.10.3).
+definition; event localization was subsequently evaluated under ch-6w4.10.3.
+
+## 13. Follow-up: sustained foreground tracking (ch-6w4.6)
+
+An opt-in `SustainedBandForegroundLearner` (`chuff.foreground.sustained-band.v1`)
+extends band-relative detection without changing the default learner: it
+tracks the dominant mel-band trace against the prior bed for weak sustained
+tones, freezes background updates while the floor is elevated, absorbs
+persistent level/spectral changes after three clocks (rolling back provisional
+prototypes and clearing candidates), and defers sustained-only promotions
+while the floor is contested. A cross-window feature carry is implemented;
+zero merges triggered in this evaluation.
+
+Paired fresh-seed evaluation (seeds 7300–7309; earlier seeds 6600–6601 and
+6900–7209 are observed development evidence) compared archived quiet-band
+against sustained on extended inventory, continuous boundary-crossing alarms,
+and pure stationary hum/fan controls at -6 and 0 dB:
+
+| Suite | Method | Detection | Repeat identity | Long-alarm detected | Later-episode identity | Background attention | False admissions |
+|---|---|---:|---:|---:|---:|---:|---:|
+| extended/-6 | quiet | 0.819 | 0.570 | 0.523 | — | 0.065 | 0.000 |
+| extended/-6 | sustained | 0.898 | 0.610 | 0.961 | — | 0.078 | 0.000 |
+| extended/0 | quiet | 0.990 | 0.765 | 0.950 | — | 0.065 | 0.000 |
+| extended/0 | sustained | 0.983 | 0.718 | 0.992 | — | 0.078 | 0.000 |
+| boundary/-6 | quiet | 0.630 | 0.502 | — | 0.613 | 0.000 | 0.000 |
+| boundary/-6 | sustained | 0.979 | 0.659 | — | 0.805 | 0.021 | 0.000 |
+| boundary/0 | quiet | 0.634 | 0.497 | — | 0.608 | 0.000 | 0.000 |
+| boundary/0 | sustained | 0.987 | 0.669 | — | 0.816 | 0.021 | 0.000 |
+| background (both SNRs) | sustained | — | — | — | — | 0.017 | 0.000 |
+
+Paired differences sustained minus quiet: at extended/-6 long-alarm detection
++.438 [95% .284, .579] and long-alarm recognition +.283 [.124, .449], overall
+detection +.079 [.043, .117], repeat identity +.040 [-.001, .086]; boundary/-6
+detection +.349 [.338, .362] and later-episode identity +.192 [.101, .262];
+at extended/0 repeat identity -.047 [-.062, -.029] (detection -.007
+[-.016, .004], long-alarm detection +.042 [-.023, .150]). Pure stationary
+backgrounds had zero false admissions and 0.017 attention from two windows
+around the halfway background change before absorption; nuisance admissions
+were zero. Duplicate-class admissions rose by +0.2 at -6 dB extended
+(interval 0.0–0.5), leaving prototype instability as a tradeoff. Cross-window
+boundary alarms were included and measured separately from stationary
+controls; recurrence carry had zero observed merges here. Evidence:
+`results/masked-events/sustained-tracking-evaluation/` (16,800 decisions,
+protocol, source snapshots, audit). Defaults and prior archives are unchanged;
+these are procedural results, not a field claim.
 
 ## AI assistance and responsibility
 

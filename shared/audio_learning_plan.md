@@ -144,26 +144,36 @@ Status snapshot:
 
 | Epic | Title | State |
 | --- | --- | --- |
-| `ch-6w4` | Evaluate recorded and heavily masked foreground sounds beyond tonal novelty | open |
-| `ch-6w4.1` | Build a held-out recorded foreground and background benchmark | in_progress (catalog + integration done; `.1.3` catalog categories open; `.1.4` active-support SNR calibration open) |
-| `ch-6w4.3` | Compare recurrence with learning-progress and one-off importance policies | open (`ch-6w4.3.1` in_progress: token pilot done; `.1.2` freeze/replicate, `.1.3` matched context-change audio, `.1.4` unexplained state, `.1.5` temporal/action-conditioned prediction, `.1.6` info-seeking probes, `.1.7` selective model expansion open) |
-| `ch-6w4.7` | Compare masked-event frontend with PCEN and adaptive noise estimation baselines | in_progress (PCEN/MCRA adapters done; matched-budget comparison done; continuous-STFT framing primitives done (`ch-6w4.7.3.1`); `.7.3` framing evaluation in_progress; `.7.3.2` frame->learner integration open; `.7.4` MCRA drift diagnosis open) |
-| `ch-6w4.10` | Stabilize foreground identity across source variation and reject modulated ambience | open (`.10.1`–`.10.3` closed; `.10.4` in_progress; `.10.6` open; `.10.8` in_progress; `.10.9` open) |
+| `ch-6w4` | Evaluate recorded and heavily masked foreground sounds beyond tonal novelty | open only for hardware bench task `ch-6w4.5` (all software children closed) |
+| `ch-6w4.1` | Build a held-out recorded foreground and background benchmark | closed (catalog, integration, extended speech/footsteps/alarms catalog, active-support calibration) |
+| `ch-6w4.3` | Compare recurrence with learning-progress and one-off importance policies | closed (`ch-6w4.3.1` context/action/unresolved/info-seeking/expansion programme closed across papers 11–15) |
+| `ch-6w4.7` | Compare masked-event frontend with PCEN and adaptive noise estimation baselines | closed (PCEN/MCRA adapters, matched-budget comparison, continuous-STFT framing evaluation, MCRA drift diagnosis) |
+| `ch-6w4.10` | Stabilize foreground identity across source variation and reject modulated ambience | closed (all software children `.10.1`–`.10.10` complete; procedural and recorded-speech archives audited; defaults unchanged) |
 | phase 2 comms | learnable call duration/bandwidth (`ch-51`), repertoire tie-break (`ch-64`), DSL mining (`ch-61`), transport-vs-discovery caution (`ch-62`) | open; babbling (`ch-53`) and the DSL itself (`ch-60`) are closed |
 
-Closed work that must not be redone: token pilot
-(`ch-6w4.3.1.1`), PCEN/MCRA adapters (`ch-6w4.7.1`), matched-budget
-frontend comparison (`ch-6w4.7.2`), continuous-STFT framing
-primitives (`ch-6w4.7.3.1`), recorded catalog + integration
-(`ch-6w4.1.1`, `ch-6w4.1.2`), feature-probe infrastructure
-(`ch-6w4.10.8.1`, `ch-6w4.10.8.2`), localization controls, the
-frame-to-window adapter (`ch-6w4.7.3.2`), babbling (`ch-53`) and
-the call DSL itself (`ch-60`).
+Closed work that must not be redone: token pilot and context replication
+(`ch-6w4.3.1.1`, `ch-6w4.3.1.2`), matched context-change audio
+(`ch-6w4.3.1.3`), unresolved-state policy comparison (`ch-6w4.3.1.4`),
+temporal/action prediction (`ch-6w4.3.1.5`), information-seeking probes
+(`ch-6w4.3.1.6`), selective model expansion (`ch-6w4.3.1.7`), recurrence vs
+learning-progress/importance policy comparison (`ch-6w4.3`), PCEN/MCRA
+adapters and matched-budget comparison (`ch-6w4.7.1`, `ch-6w4.7.2`),
+continuous-STFT framing evaluation (`ch-6w4.7.3`), MCRA drift diagnosis
+(`ch-6w4.7.4`), recorded catalog/integration/extended catalog/active-support
+calibration (`ch-6w4.1.*`), feature-probe infrastructure and replay
+(`ch-6w4.10.8.*`), fixed-region attribution (`ch-6w4.10.8.3`), mixture-only
+admission diagnostic (`ch-6w4.10.9`), pitch/duration-tolerant matching
+integration (`ch-6w4.10.10`) and sustained foreground tracking (`ch-6w4.6`),
+localization controls, the frame-to-window adapter (`ch-6w4.7.3.2`),
+babbling (`ch-53`) and the call DSL itself (`ch-60`).
 
 ### 2.4 Validation status
 
-Full python test suite passes: `cd python && uv run --with pytest
-pytest -q` → 169 passed, 20 subtests passed.
+Python suite passes after the final batch: `cd python && uv run --no-sync
+python -m unittest discover -s tests -q` → 272 tests OK (plus the unittest
+subsuite/audit checks). The physical capture/self-echo bench task `ch-6w4.5`
+remains open and is documented in `HUMAN_TODO.md`; software simulation cannot
+satisfy it.
 
 ## 3. Priority order
 
@@ -175,56 +185,44 @@ build on top of it.
 
 ### P0 — frame the stream into learners
 
-The single biggest gap: the "stateful" PCEN/MCRA frontends and the
-continuous-STFT work compute per-clip, unpadded STFTs; boundary
-frames are dropped and filter updates do not equal a continuously
-framed stream. `ContinuousSTFT` (v1) exists with chunk-invariance and
-boundary tests; the remaining work is to give a learner an explicit
-schema that consumes each frame once, with explicit decision
-ownership/latency, smoothing and within-window floor semantics.
-
-- `ch-6w4.7.3.2` — Integrate continuous frames with explicit learner
-  decision ownership. (Parent `ch-6w4.7.3` is in_progress.)
-- Unblocks: `ch-6w4.7.4` (MCRA onset-to-repeat feature drift on full
-  recorded episodes) and the `ch-6w4.7` baseline comparison.
+Completed in this batch: the stateful PCEN/MCRA frontends and
+continuous-STFT work now use explicit timestamped framing with
+chunk-invariance and boundary tests; learner integration gives each frame
+one owner with explicit decision latency, smoothing and within-window floor
+semantics (`ch-6w4.7.3.2` closed). This unblocked the completed MCRA
+onset-to-repeat drift diagnostic (`ch-6w4.7.4`) and the closed `ch-6w4.7`
+baseline comparison; see paper 08.
 
 ### P1 — real recorded audio testbed + direct frontend baselines
 
-- `ch-6w4.1.3` — Extend the recorded catalog with speech, footsteps
-  and sustained alarms (currently ESC-10 environmental clips only).
-- `ch-6w4.1.4` — Calibrate active-support SNR without cropping full
-  recorded episodes.
-- `ch-6w4.7` / `ch-6w4.7.4` — Compare the masked-event frontend
-  against direct, carefully configured PCEN/MCRA baselines on the
-  recorded benchmark, matched budgets, held-out sources.
+Completed in the current batch: extended recorded catalog (`ch-6w4.1.3`),
+active-support SNR calibration (`ch-6w4.1.4`), and the PCEN/MCRA matched-
+budget/continuous-framing/MCRA-drift studies (`ch-6w4.7.*`). The recorded-speech aligned-matcher follow-up is archived in
+`papers/results/masked-events/aligned-learner-recorded-evaluation/`; a
+footsteps/sustained-alarm recorded scene would be a new protocol, not an open
+blocker for this programme.
 
 ### P2 — make identity robust to environment change
 
-- `ch-6w4.10` epic, in dependency order:
-  - `ch-6w4.10.4` (modulation-robust noise estimation) with
-    `ch-6w4.10.4.2` (spectral-gain calibration failure modes) and
-    `ch-6w4.10.4.2.2` (adapt compensation safely), plus
-    `ch-6w4.10.4.2.2.4` (protect first changed-window admissions while
-    retaining broadband learning) and `ch-6w4.10.4.2.3`/`.4`.
-  - `ch-6w4.10.6` — pitch-tolerant identity matching with calibrated
-    masking and source-deletion controls.
-  - `ch-6w4.10.8` (+ `ch-6w4.10.8.3`) — candidate feature dependence
-    at birth/confirmation, and fixed-region vs region reselection.
-  - `ch-6w4.10.9` — mixture-only admission evidence against
-    bed-reproducible candidates.
-  - `ch-6w4.6` — sustained foreground tracking when quiet frames are
-    scarce.
+- `ch-6w4.10` — all software children closed: modulation-robust noise
+  estimation and calibration stress (`ch-6w4.10.4.*`), pitch-tolerant
+  evaluator matching (`ch-6w4.10.6`), candidate provenance and feature
+  probes including fixed-region attribution (`ch-6w4.10.7.*`,
+  `ch-6w4.10.8.*`), mixture-only admission diagnostic (`ch-6w4.10.9`), and
+  integrated aligned/multi-exemplar learner matching with procedural and
+  recorded-speech fresh evaluations (`ch-6w4.10.10`).
+- `ch-6w4.6` — sustained foreground tracking evaluation completed (long-alarm
+  detection .523->.961 at -6 dB extended, boundary later-episode identity
+  +.19/.21, zero stationary-control false admissions; small 0 dB repeat
+  identity tradeoff documented).
 
 ### P3 — open-world inference programme, then comms
 
-- `ch-6w4.3.1` children: `ch-6w4.3.1.2` (freeze and replicate the
-  token pilot on reserved seeds and unseen rule families),
-  `ch-6w4.3.1.3` (render matched context-change audio and isolate
-  perception from inference failures — completed in paper 13),
-  `ch-6w4.3.1.4` (bounded unexplained-state behaviour), `ch-6w4.3.1.5`
-  (temporal/action-conditioned prediction vs the dream baseline),
-  `ch-6w4.3.1.6` (information-seeking probes under an action budget),
-  `ch-6w4.3.1.7` (selective model expansion).
+- `ch-6w4.3.1` children completed across papers 11–15: context
+  replication (`.1.2`), matched context-change audio (`.1.3`), bounded
+  unresolved state (`.1.4`), temporal/action-conditioned prediction
+  (`.1.5`), information-seeking probes (`.1.6`) and selective model
+  expansion (`.1.7`). Parent `ch-6w4.3` policy comparison is closed.
 - Phase 2 comms: `ch-51` (learnable call duration/bandwidth — needed
   before the compression-vs-redundancy question is testable),
   `ch-64` (repertoire tie-break), `ch-61` (DSL mining; blocked
@@ -233,7 +231,7 @@ ownership/latency, smoothing and within-window floor semantics.
 
 ### Already-done, do not redo
 
-Token pilot, frozen reserved-seed context replication (paper 12) and matched context-change audio bridge (paper 13), PCEN/MCRA adapters, matched-budget frontend comparison,
+Token pilot, frozen reserved-seed context replication (paper 12), matched context-change audio bridge (paper 13) and selective temporal-model expansion (paper 14), PCEN/MCRA adapters, matched-budget frontend comparison,
 continuous-STFT framing primitives, recorded catalog + integration,
 feature-probe infrastructure, localization controls, the
 Babbling/grounding/two-unit findings recorded in
@@ -268,20 +266,24 @@ Babbling/grounding/two-unit findings recorded in
    sustained alarms); this is the testbed for the frontend baselines.
    **Done** — `python/src/chuff_mpu/sim/extended_catalog.py` and
    `papers/data/extended-recorded/` (20 clips, pinned/disjoint).
-3. `ch-6w4.10.6` — pitch-tolerant identity matching with calibrated
-   masking and source-deletion controls (ready leaf under `ch-6w4.10`).
-   **Done** — evaluator-side causal matching comparison in
-   `python/src/chuff_mpu/sim/pitch_alignment_experiment.py`; follow-up
-   `ch-6w4.10.10` tracks integrating matching into a learner.
+3. `ch-6w4.10.6` / `ch-6w4.10.10` — pitch-tolerant identity matching and
+   integrated learner follow-up. **Done** — evaluator-side comparison
+   (`pitch_alignment_experiment.py`), opt-in
+   `aligned_foreground.AlignedBandForegroundLearner`, fresh procedural
+   archive and recorded-speech archive using the extended catalog; see
+   paper 05 and `results/masked-events/aligned-learner-*`.
 4. `ch-6w4.3.1.2` — freeze and replicate the token pilot on reserved
    seeds with unseen rule families, matched-history probes and sensitivity
    grids. **Done** — paper 12 and
    `papers/results/open-world/context-token-replication/`.
 5. `ch-6w4.3.1.3` — render matched context-change audio and isolate
    perception from inference failures. **Done** — paper 13 and
-   `papers/results/open-world/context-audio-development/`; next
-   open-world children are `ch-6w4.3.1.7` (selective model expansion)
-   and `ch-6w4.3.1.4` (still partly blocked by `ch-6w4.10.9`).
+   `papers/results/open-world/context-audio-development/`.
+6. `ch-6w4.3.1.7` — selective model expansion with complexity, switching
+   and IID-null controls. **Done** — paper 14 and
+   `papers/results/open-world/context-selective-expansion/`; the remaining
+   open-world children (`.1.4`, `.1.5`, `.1.6`) and policy comparison are
+   also complete in papers 14–15 and their result archives.
 
-Validation command for the python track: `cd python && uv run
---with pytest pytest -q`.
+Validation command for the python track: `cd python && uv run --no-sync
+python -m unittest discover -s tests -q` (272 tests OK).

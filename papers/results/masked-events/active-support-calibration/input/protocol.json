@@ -1,0 +1,36 @@
+{
+  "schema": "chuff.active-support-calibration-protocol.v1",
+  "task": "ch-6w4.1.4",
+  "catalog": "papers/data/esc10-active-support-evaluation/catalog.json",
+  "seeds": [
+    4500,
+    4501,
+    4502
+  ],
+  "calibrations": [
+    "whole",
+    "active"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "quiet_band",
+    "adaptive_gain"
+  ],
+  "snr_db": -6.0,
+  "full_episode_seconds": 5.0,
+  "mask": {
+    "frame_ms": 10,
+    "threshold_db": -20.0,
+    "provenance": "Frame RMS of full clean source recording; active if frame RMS >= peak frame RMS * 10^(threshold_db/20); sample mask repeats 10ms frame mask; evaluator-only, not field event purity"
+  },
+  "scoring": "Episode-aware replay identity with pre-episode admitted prototype and source-deletion probe",
+  "scope": "Calibration comparison on fresh source-disjoint fold3 recordings; no model tuning",
+  "limitations": [
+    "Active support is energy-based on isolated source assets, not annotated event purity",
+    "Public environmental recordings can contain other sounds in active support",
+    "Three mixer seeds descriptive; MATLAB-like channel/room model is procedural"
+  ]
+}

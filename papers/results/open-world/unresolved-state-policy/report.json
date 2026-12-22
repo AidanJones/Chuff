@@ -1,0 +1,496 @@
+{
+  "schema": "chuff.unresolved-state-report.v1",
+  "uncertainty": "Paired seed bootstrap over10 evaluation seeds; conditional on synthetic schedules",
+  "cases": {
+    "unchanged": {
+      "two_sighting": {
+        "mismatch_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": null,
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      },
+      "bounded_unresolved": {
+        "mismatch_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": null,
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      }
+    },
+    "transient_surprise": {
+      "two_sighting": {
+        "mismatch_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      },
+      "bounded_unresolved": {
+        "mismatch_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      }
+    },
+    "sustained_mismatch": {
+      "two_sighting": {
+        "mismatch_observations": {
+          "mean": 3.0,
+          "bootstrap_95": [
+            3.0,
+            3.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 3.0,
+          "mean": 3.0
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "sustained_admitted_count": 10
+      },
+      "bounded_unresolved": {
+        "mismatch_observations": {
+          "mean": 6.0,
+          "bootstrap_95": [
+            6.0,
+            6.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 5.0,
+          "bootstrap_95": [
+            5.0,
+            5.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 0.8333333333333334,
+          "bootstrap_95": [
+            0.8333333333333334,
+            0.8333333333333334
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "sustained_admitted_count": 10
+      }
+    },
+    "irreducible_noise": {
+      "two_sighting": {
+        "mismatch_observations": {
+          "mean": 2.1,
+          "bootstrap_95": [
+            2.0,
+            2.3
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.7209848484848485,
+          "bootstrap_95": [
+            0.6772222222222222,
+            0.7636363636363637
+          ]
+        },
+        "false_admissions": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 5.0,
+          "mean": 5.3
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      },
+      "bounded_unresolved": {
+        "mismatch_observations": {
+          "mean": 7.9,
+          "bootstrap_95": [
+            6.8,
+            8.9
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 7.9,
+          "bootstrap_95": [
+            6.8,
+            8.9
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        },
+        "feedback_response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        }
+      }
+    },
+    "useful_one_off": {
+      "two_sighting": {
+        "mismatch_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "mean": null
+        },
+        "feedback_response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        }
+      },
+      "bounded_unresolved": {
+        "mismatch_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unresolved_observations": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "abstention_coverage": {
+          "mean": 1.0,
+          "bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recognition_risk": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "false_admissions": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        },
+        "feedback_response_latency": {
+          "resolved": 10,
+          "total": 10,
+          "median": 1.0,
+          "mean": 1.0
+        }
+      }
+    }
+  }
+}

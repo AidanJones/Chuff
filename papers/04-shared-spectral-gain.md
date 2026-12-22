@@ -29,7 +29,7 @@ spotting; that supervised task and learned frontend differ from our
 unsupervised prototype-memory experiment.
 [Primary paper](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45911.pdf).
 Our shared-gain transform is not PCEN and does not demonstrate superiority
-over it. Direct published-method baselines remain ch-6w4.7. The
+over it. Direct published-method baselines were subsequently evaluated under ch-6w4.7 (paper 08). The
 [librosa 0.11 PCEN reference](https://librosa.org/doc/0.11.0/generated/librosa.pcen.html)
 specifies input scaling and streaming filter-state handling that must be
 configured deliberately for that comparison.
@@ -143,10 +143,11 @@ class. The frozen profile also needs tests for silence or foreground during
 calibration, background spectral changes, overlapping sources, and wider
 pitch/duration variation. None is established by this study.
 
-Recorded source-disjoint audio (ch-6w4.1), PCEN/adaptive-noise baselines
-(ch-6w4.7), post-channel SNR and identical-state probes (ch-6w4.9), and physical
-timing/echo checks (ch-6w4.5) remain necessary. No recorded audio was available
-in this repository for this experiment. There is no new claim of semantic
+Recorded source-disjoint audio (ch-6w4.1, completed in papers 07–10),
+PCEN/adaptive-noise baselines (ch-6w4.7, paper 08), post-channel SNR and
+identical-state probes (ch-6w4.9, paper 05) were subsequently added. Physical
+timing/echo checks (ch-6w4.5) remain necessary. No recorded audio was
+available in this repository for this experiment. There is no new claim of semantic
 importance, source separation or hardware energy savings.
 
 The original capture default stays unchanged. The opt-in
@@ -216,7 +217,8 @@ The original default stays unchanged. Tests verify that later input cannot
 silently change the frozen choice, and that loading begins a new calibration.
 
 This resolves the stationary-regression task on the controlled split, while
-calibration and environment generalization remain ch-6w4.10.4.2. Silence,
+calibration and environment generalization were subsequently studied under
+ch-6w4.10.4.2 (paper 06). Silence,
 foreground during calibration, slower/shallower modulation, a mode that changes
 mid-run, spectral shifts and overlapping recordings are not established by
 this result. A frozen three-window choice can be wrong when initialization
@@ -253,7 +255,8 @@ The archive `results/masked-events/startup-recovery/` contains both source
 versions, observations and summaries; its independent stored-decision/hash
 audit passes. Tests cover late-calibration memory retention and calibrated
 raw-path parity. Broader startup contamination, overlap and changing-room
-tests remain ch-6w4.10.4.2. Earlier evaluation snapshots are preserved rather
+tests were subsequently completed under ch-6w4.10.4.2.3 and `.2.4` (paper 06).
+Earlier evaluation snapshots are preserved rather
 than retrospectively replacing their model code.
 
 ## Evidence and checks

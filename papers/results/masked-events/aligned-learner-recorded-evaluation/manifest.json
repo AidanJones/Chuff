@@ -1,0 +1,89 @@
+{
+  "schema": "chuff.aligned-recorded-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/aligned_foreground.py": "c35714eb11f18726fadcb6e2453d233ff7887afa650015b9b9ccad49152e2374",
+    "python/src/chuff_mpu/attention.py": "4f94aa2dc4f51056e543be1ff2694eec0afcc0b4110e91688768aec7a94daf38",
+    "python/src/chuff_mpu/band_attention.py": "cf999d4f5c6b595a81d72b330cd49792c2f74c563e4dd221024c7a94a00a6a0d",
+    "python/src/chuff_mpu/sim/extended_catalog.py": "6228e7f6e8095dfe0cce9f0db28a8b20e2e3d16757fb1c70b9b8aa76c145b37f",
+    "python/src/chuff_mpu/sim/independent_scene.py": "3eb6b8ef497e753063f0b81ebff0d232b17dc3f0eb9de8cd917d27e95894c63b",
+    "python/src/chuff_mpu/sim/pitch_alignment_experiment.py": "c1c893215cba42fd6209f6172a0b18321fc18626dfc2ee58f49408615d5e7487",
+    "python/src/chuff_mpu/sim/aligned_learner_experiment.py": "5e32467caf45d4bc06cb167f8f2e7d51e7e3122d0e45bdcdb66eea7d04610c7b",
+    "python/src/chuff_mpu/sim/aligned_recorded_experiment.py": "826cbf3f7d43ad8c14cd6a0dc008a88dd5ced08fbfd8d80c44f43136cce6cc8c",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "f756d696556b0ff48b8a1a58c3f3e210db2d25c3ea6064cb4a748417304273ce",
+    "input/catalog.json": "453ad17f83b1ee3365b6b632d30d59f789abb5068d7801f7ed2b5fc4cd8ce70f"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "7d9a40f243b94f044eb8375d71d1d65e69b1195f62c5fc87fee75490587aafb3",
+    "summary.json": "a95101f9e2787e67f77f48a8356e9bd6020bdc8c5fd94e6262c67c69df72ed3b",
+    "report.json": "e44a86718482cddd54046426f525a1f24e36b6e27796c8e4f69502944bb8d845",
+    "report.md": "b9afb3a35a51d886f1427f45759ae45bfafdd06a765a4313fd05ea1fd5822bc2"
+  },
+  "seeds": [
+    7900,
+    7901,
+    7902,
+    7903,
+    7904,
+    7905,
+    7906,
+    7907,
+    7908,
+    7909
+  ],
+  "suites": [
+    "reference/post_residual",
+    "pitch_duration/post_residual"
+  ],
+  "strategies": [
+    "cosine",
+    "aligned_multi"
+  ],
+  "clips": [
+    {
+      "filename": "0_nicolas_0.wav",
+      "sha256": "527b1d27c2b931204b24995f035580dd248b908978a27756b4698ce0aa7e1aa8",
+      "bytes": 7044,
+      "source_group": "fsdd:nicolas",
+      "duration_s": 0.4375
+    },
+    {
+      "filename": "7_nicolas_5.wav",
+      "sha256": "5aeb58629aa736d5f065df5a4b2ec1fe615e8f6ebb15002d8373318a4b45a6f5",
+      "bytes": 4932,
+      "source_group": "fsdd:nicolas",
+      "duration_s": 0.3055
+    },
+    {
+      "filename": "0_yweweler_0.wav",
+      "sha256": "c2d53137898d6d32ae86e9703676bcaf595080a1f4e2e3efa5ede5a49f54b6a5",
+      "bytes": 6250,
+      "source_group": "fsdd:yweweler",
+      "duration_s": 0.387875
+    },
+    {
+      "filename": "7_yweweler_5.wav",
+      "sha256": "983225e728ea5647a32b41bc702c934bf2db70850c1d6148c127e66ebc00d1e7",
+      "bytes": 7600,
+      "source_group": "fsdd:yweweler",
+      "duration_s": 0.47225
+    },
+    {
+      "filename": "0_lucas_0.wav",
+      "sha256": "1d942e79c200ae1f84618314f2669d9c154718276b38ccf341630635073f7c06",
+      "bytes": 10210,
+      "source_group": "fsdd:lucas",
+      "duration_s": 0.635375
+    },
+    {
+      "filename": "7_lucas_5.wav",
+      "sha256": "8b38116a18776e8d40471829c5a914c0e61b337a9947529e3d8e7c46000a2e1b",
+      "bytes": 8672,
+      "source_group": "fsdd:lucas",
+      "duration_s": 0.53925
+    }
+  ]
+}

@@ -51,8 +51,8 @@ divided by −log(0.7), following the exponential-periodogram approximation
 already described in paper 02. It keeps the band evidence thresholds and
 prototype memory unchanged. That approximation is a heuristic under these
 nonstationary mixtures, not a known true noise estimate. No direct PCEN or
-MCRA implementation is evaluated here; those literature baselines remain
-tracked separately as ch-6w4.7.
+MCRA implementation is evaluated here; those literature baselines were
+subsequently evaluated under ch-6w4.7 in paper 08.
 
 ## Background admission and attention
 
@@ -243,8 +243,8 @@ have perfect IoU-threshold success with zero excess over either control,
 and that legal margins, lengths and pairing are preserved. Fifty software
 tests pass; the original grader remains 1.0.
 
-The gate experiment ch-6w4.10.4 should report these controls alongside localized
-identity and false attention. Ch-6w4.9's separated source/channel stems can
+The gate experiment ch-6w4.10.4 subsequently reported these controls alongside
+localized identity and false attention (papers 04 and 06). Ch-6w4.9's separated source/channel stems can
 support a stronger future experiment: compare foreground-present and
 foreground-removed probes from identical prior learner state, retaining
 previous-source tails. This controls the history difference that the present

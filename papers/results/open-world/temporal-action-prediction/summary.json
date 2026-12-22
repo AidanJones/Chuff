@@ -1,0 +1,1442 @@
+[
+  {
+    "seed": 5200,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.3252839214209975,
+        "brier": 0.9515819539094027,
+        "cosine_surprise": 0.5484206303954124,
+        "learning_progress": 1.0313391643031755,
+        "early_nll": 3.646690313960632,
+        "late_nll": 2.6153511496574566,
+        "after_nll": 1.7821769162470438,
+        "nuisance_sensitivity": -0.8331742334104129,
+        "before_change_nll": 3.0278868153787273,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 0.9242918974603738,
+        "brier": 0.4598519773715044,
+        "cosine_surprise": 0.2689648357530435,
+        "learning_progress": 0.5718304897707377,
+        "early_nll": 0.6962722027006326,
+        "late_nll": 0.12444171292989488,
+        "after_nll": 1.4140377101990877,
+        "nuisance_sensitivity": 1.2895959972691928,
+        "before_change_nll": 0.35317390883819,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7336187641132228,
+        "brier": 0.46987401634762493,
+        "cosine_surprise": 0.27254363025228184,
+        "learning_progress": 0.2105115481528993,
+        "early_nll": 0.9392329899271792,
+        "late_nll": 0.7287214417742799,
+        "after_nll": 0.5935870718579863,
+        "nuisance_sensitivity": -0.13513436991629357,
+        "before_change_nll": 0.8129260610354395,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5201,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.5155592776269393,
+        "brier": 0.9844692089973645,
+        "cosine_surprise": 0.5640320964157581,
+        "learning_progress": 0.47351325434039593,
+        "early_nll": 2.790701238481798,
+        "late_nll": 2.3171879841414023,
+        "after_nll": 2.710571218022864,
+        "nuisance_sensitivity": 0.3933832338814618,
+        "before_change_nll": 2.506593285877561,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.173359958283155,
+        "brier": 0.6994442300545046,
+        "cosine_surprise": 0.4471423278252284,
+        "learning_progress": -0.00020166631858087314,
+        "early_nll": 1.2766424719278366,
+        "late_nll": 1.2768441382464175,
+        "after_nll": 1.0575932129984482,
+        "nuisance_sensitivity": -0.2192509252479693,
+        "before_change_nll": 1.276763471718985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.811598213209289,
+        "brier": 0.49220912415908624,
+        "cosine_surprise": 0.2887634988874197,
+        "learning_progress": 0.16486616513703578,
+        "early_nll": 0.9725843358935415,
+        "late_nll": 0.8077181707565058,
+        "after_nll": 0.711221383203021,
+        "nuisance_sensitivity": -0.09649678755348479,
+        "before_change_nll": 0.8736646368113201,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5202,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.3312919188925316,
+        "brier": 0.9416010672021157,
+        "cosine_surprise": 0.5487812831997871,
+        "learning_progress": 0.3191226761312378,
+        "early_nll": 2.5293643540537274,
+        "late_nll": 2.2102416779224896,
+        "after_nll": 2.3291424189419834,
+        "nuisance_sensitivity": 0.11890074101949377,
+        "before_change_nll": 2.337890748374985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.1971689237856535,
+        "brier": 0.7157387086140701,
+        "cosine_surprise": 0.458633741363883,
+        "learning_progress": 0.036420131579130155,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2534319653339507,
+        "after_nll": 1.1391154524579343,
+        "nuisance_sensitivity": -0.11431651287601641,
+        "before_change_nll": 1.268000017965603,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7375638731671902,
+        "brier": 0.4731666071006692,
+        "cosine_surprise": 0.27430760115385056,
+        "learning_progress": 0.23764042693449694,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.694287129145331,
+        "after_nll": 0.6155162399982814,
+        "nuisance_sensitivity": -0.07877088914704955,
+        "before_change_nll": 0.7893432999191298,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5203,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.653690647345509,
+        "brier": 1.0580566690181372,
+        "cosine_surprise": 0.6073364180823168,
+        "learning_progress": 0.6919459066071165,
+        "early_nll": 3.1082198958268252,
+        "late_nll": 2.4162739892197087,
+        "after_nll": 2.7536948273991206,
+        "nuisance_sensitivity": 0.33742083817941193,
+        "before_change_nll": 2.693052351862555,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2718524587763127,
+        "brier": 0.7657431649031737,
+        "cosine_surprise": 0.49592239906390506,
+        "learning_progress": 0.001950661314219948,
+        "early_nll": 1.2842248833979095,
+        "late_nll": 1.2822742220836896,
+        "after_nll": 1.2794020000052568,
+        "nuisance_sensitivity": -0.00287222207843274,
+        "before_change_nll": 1.2830544866093774,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7892075511682007,
+        "brier": 0.49439316168870945,
+        "cosine_surprise": 0.2900474251558383,
+        "learning_progress": 0.2716298444499249,
+        "early_nll": 1.0731057305134433,
+        "late_nll": 0.8014758860635184,
+        "after_nll": 0.6314344705810988,
+        "nuisance_sensitivity": -0.17004141548241958,
+        "before_change_nll": 0.9101278238434883,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5204,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.6850299412491694,
+        "brier": 1.0325849850442075,
+        "cosine_surprise": 0.6195710406949123,
+        "learning_progress": 0.08392987156220544,
+        "early_nll": 3.1429294962983496,
+        "late_nll": 3.058999624736144,
+        "after_nll": 2.3034844907722376,
+        "nuisance_sensitivity": -0.7555151339639066,
+        "before_change_nll": 3.092571573361026,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.1043984374350038,
+        "brier": 0.6493417301805972,
+        "cosine_surprise": 0.4102281369268894,
+        "learning_progress": 0.0013057048833167162,
+        "early_nll": 1.2811252758244154,
+        "late_nll": 1.2798195709410987,
+        "after_nll": 0.9396881276716677,
+        "nuisance_sensitivity": -0.340131443269431,
+        "before_change_nll": 1.2803418528944253,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7646198409246612,
+        "brier": 0.4697526663983262,
+        "cosine_surprise": 0.27177208351592225,
+        "learning_progress": 0.21480931577068063,
+        "early_nll": 0.9432033530119983,
+        "late_nll": 0.7283940372413177,
+        "after_nll": 0.632439770496117,
+        "nuisance_sensitivity": -0.09595426674520069,
+        "before_change_nll": 0.81431776354959,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5205,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.312106568362207,
+        "brier": 0.9278279940560324,
+        "cosine_surprise": 0.5579252584526936,
+        "learning_progress": 1.2808477501520548,
+        "early_nll": 3.155697404029306,
+        "late_nll": 1.8748496538772512,
+        "after_nll": 2.2192759628084113,
+        "nuisance_sensitivity": 0.3444263089311601,
+        "before_change_nll": 2.387188753938073,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2716519067054355,
+        "brier": 0.7653052077165977,
+        "cosine_surprise": 0.49503621459007263,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 1.2812528455741372,
+        "nuisance_sensitivity": 0.005459116049657542,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7439003437644914,
+        "brier": 0.47911514563265717,
+        "cosine_surprise": 0.27787111575404805,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.6232973835658717,
+        "nuisance_sensitivity": -0.11004542799172634,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5206,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.7653707353979686,
+        "brier": 1.099041972170317,
+        "cosine_surprise": 0.6307171794275442,
+        "learning_progress": 0.25459212538955,
+        "early_nll": 2.690814510385968,
+        "late_nll": 2.436222384996418,
+        "after_nll": 2.8534801872532882,
+        "nuisance_sensitivity": 0.41725780225687004,
+        "before_change_nll": 2.538059235152238,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2657418921607073,
+        "brier": 0.7602297468933322,
+        "cosine_surprise": 0.49041982740163803,
+        "learning_progress": -0.08775069469095587,
+        "early_nll": 1.2182235476006564,
+        "late_nll": 1.3059742422916123,
+        "after_nll": 1.28111547720953,
+        "nuisance_sensitivity": -0.0248587650820824,
+        "before_change_nll": 1.2708739644152298,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7399169776155533,
+        "brier": 0.4747389935939547,
+        "cosine_surprise": 0.2739734717955192,
+        "learning_progress": 0.1015839401051305,
+        "early_nll": 0.8662666913731711,
+        "late_nll": 0.7646827512680406,
+        "after_nll": 0.6273639416238693,
+        "nuisance_sensitivity": -0.1373188096441713,
+        "before_change_nll": 0.8053163273100928,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5207,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.2541705860272727,
+        "brier": 0.9134903434902811,
+        "cosine_surprise": 0.5223933154096206,
+        "learning_progress": -1.120474550888105,
+        "early_nll": 1.6582069326452533,
+        "late_nll": 2.7786814835333584,
+        "after_nll": 2.4831092451578494,
+        "nuisance_sensitivity": -0.29557223837550906,
+        "before_change_nll": 2.3304916631781163,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 0.5440671699658876,
+        "brier": 0.2658802620439868,
+        "cosine_surprise": 0.1583329134931167,
+        "learning_progress": 0.9418537163223568,
+        "early_nll": 1.2649481547295198,
+        "late_nll": 0.32309443840716306,
+        "after_nll": 0.35782130708459503,
+        "nuisance_sensitivity": 0.034726868677431966,
+        "before_change_nll": 0.6998359249361057,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7751115888871144,
+        "brier": 0.47199162348732965,
+        "cosine_surprise": 0.27390952594578266,
+        "learning_progress": 0.19954937681013052,
+        "early_nll": 0.9393817033065563,
+        "late_nll": 0.7398323264964258,
+        "after_nll": 0.6962672431280937,
+        "nuisance_sensitivity": -0.04356508336833209,
+        "before_change_nll": 0.8196520772204782,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5208,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.3707415099168725,
+        "brier": 0.9621042021303278,
+        "cosine_surprise": 0.5548732671886683,
+        "learning_progress": -0.05601295673411322,
+        "early_nll": 1.951135849767855,
+        "late_nll": 2.0071488065019683,
+        "after_nll": 2.8365177120938445,
+        "nuisance_sensitivity": 0.8293689055918763,
+        "before_change_nll": 1.984743623808323,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2701218112187547,
+        "brier": 0.764047649041873,
+        "cosine_surprise": 0.4949967035402854,
+        "learning_progress": 0.010559505402057745,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2792925915110231,
+        "after_nll": 1.278121533217679,
+        "nuisance_sensitivity": -0.0011710582933441849,
+        "before_change_nll": 1.2835163936718463,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7740604066853991,
+        "brier": 0.49053941180930066,
+        "cosine_surprise": 0.2871656473726034,
+        "learning_progress": 0.0899730790403025,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.8419544770395254,
+        "after_nll": 0.6279074648738585,
+        "nuisance_sensitivity": -0.2140470121656669,
+        "before_change_nll": 0.8779437086556463,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5209,
+    "condition": "stable",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.896191092065255,
+        "brier": 1.075038563806563,
+        "cosine_surprise": 0.6288087541858355,
+        "learning_progress": 0.4281096818041732,
+        "early_nll": 3.3982381448410366,
+        "late_nll": 2.9701284630368634,
+        "after_nll": 2.4498406346286785,
+        "nuisance_sensitivity": -0.5202878284081849,
+        "before_change_nll": 3.1413723357585326,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2727888884126013,
+        "brier": 0.7667712636330357,
+        "cosine_surprise": 0.497082294896245,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 1.2839816016713346,
+        "nuisance_sensitivity": 0.008187872146854902,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.7994588289726196,
+        "brier": 0.49204541985809286,
+        "cosine_surprise": 0.2875668816268444,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.7566377480653793,
+        "nuisance_sensitivity": 0.02329493650778125,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5200,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.369094059698124,
+        "brier": 0.9450558629031632,
+        "cosine_surprise": 0.5491023237506548,
+        "learning_progress": 1.0313391643031755,
+        "early_nll": 3.646690313960632,
+        "late_nll": 2.6153511496574566,
+        "after_nll": 1.8930943052686036,
+        "nuisance_sensitivity": -0.7222568443888531,
+        "before_change_nll": 3.0278868153787273,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 0.6607964302760507,
+        "brier": 0.27675535229181,
+        "cosine_surprise": 0.15206871926784515,
+        "learning_progress": 0.5718304897707377,
+        "early_nll": 0.6962722027006326,
+        "late_nll": 0.12444171292989488,
+        "after_nll": 0.6763815960119208,
+        "nuisance_sensitivity": 0.5519398830820259,
+        "before_change_nll": 0.35317390883819,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8475153363674286,
+        "brier": 0.5551773699476249,
+        "cosine_surprise": 0.3278870067248742,
+        "learning_progress": 0.2105115481528993,
+        "early_nll": 0.9392329899271792,
+        "late_nll": 0.7287214417742799,
+        "after_nll": 0.7833255459072317,
+        "nuisance_sensitivity": 0.0546041041329518,
+        "before_change_nll": 0.8129260610354395,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5201,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.556069418114109,
+        "brier": 0.982813950778989,
+        "cosine_surprise": 0.5684267729520798,
+        "learning_progress": 0.47351325434039593,
+        "early_nll": 2.790701238481798,
+        "late_nll": 2.3171879841414023,
+        "after_nll": 2.7900595086951654,
+        "nuisance_sensitivity": 0.47287152455376313,
+        "before_change_nll": 2.506593285877561,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2620514033302708,
+        "brier": 0.7567893166739839,
+        "cosine_surprise": 0.48811948609848815,
+        "learning_progress": -0.00020166631858087314,
+        "early_nll": 1.2766424719278366,
+        "late_nll": 1.2768441382464175,
+        "after_nll": 1.2955091673874124,
+        "nuisance_sensitivity": 0.018665029140994882,
+        "before_change_nll": 1.276763471718985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.9254947854634948,
+        "brier": 0.5775124777590862,
+        "cosine_surprise": 0.34410687536001205,
+        "learning_progress": 0.16486616513703578,
+        "early_nll": 0.9725843358935415,
+        "late_nll": 0.8077181707565058,
+        "after_nll": 0.9009598572522662,
+        "nuisance_sensitivity": 0.09324168649576048,
+        "before_change_nll": 0.8736646368113201,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5202,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.3471511826113036,
+        "brier": 0.9449502151183781,
+        "cosine_surprise": 0.5424927944938341,
+        "learning_progress": 0.3191226761312378,
+        "early_nll": 2.5293643540537274,
+        "late_nll": 2.2102416779224896,
+        "after_nll": 2.3480259259758407,
+        "nuisance_sensitivity": 0.1377842480533511,
+        "before_change_nll": 2.337890748374985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2490376505517713,
+        "brier": 0.7452633743194336,
+        "cosine_surprise": 0.4776653163135052,
+        "learning_progress": 0.036420131579130155,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2534319653339507,
+        "after_nll": 1.309111957044602,
+        "nuisance_sensitivity": 0.05567999171065119,
+        "before_change_nll": 1.268000017965603,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8514604454213958,
+        "brier": 0.5584699607006691,
+        "cosine_surprise": 0.3296509776264429,
+        "learning_progress": 0.23764042693449694,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.694287129145331,
+        "after_nll": 0.8052547140475268,
+        "nuisance_sensitivity": 0.11096758490219583,
+        "before_change_nll": 0.7893432999191298,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5203,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.562690493934449,
+        "brier": 1.0482296811750336,
+        "cosine_surprise": 0.5951200549801191,
+        "learning_progress": 0.6919459066071165,
+        "early_nll": 3.1082198958268252,
+        "late_nll": 2.4162739892197087,
+        "after_nll": 2.4000959486299656,
+        "nuisance_sensitivity": -0.016178040589743148,
+        "before_change_nll": 2.693052351862555,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2677939945055379,
+        "brier": 0.7623852105948202,
+        "cosine_surprise": 0.4933630023151636,
+        "learning_progress": 0.001950661314219948,
+        "early_nll": 1.2842248833979095,
+        "late_nll": 1.2822742220836896,
+        "after_nll": 1.288622772469927,
+        "nuisance_sensitivity": 0.006348550386237495,
+        "before_change_nll": 1.2830544866093774,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.9031041234224064,
+        "brier": 0.5796965152887094,
+        "cosine_surprise": 0.34539080162843067,
+        "learning_progress": 0.2716298444499249,
+        "early_nll": 1.0731057305134433,
+        "late_nll": 0.8014758860635184,
+        "after_nll": 0.8211729446303442,
+        "nuisance_sensitivity": 0.019697058566825798,
+        "before_change_nll": 0.9101278238434883,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5204,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.8024535688419028,
+        "brier": 1.0585957112722424,
+        "cosine_surprise": 0.6338670992602905,
+        "learning_progress": 0.08392987156220544,
+        "early_nll": 3.1429294962983496,
+        "late_nll": 3.058999624736144,
+        "after_nll": 2.7105670793472028,
+        "nuisance_sensitivity": -0.3484325453889414,
+        "before_change_nll": 3.092571573361026,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.063730841855554,
+        "brier": 0.5809292228689195,
+        "cosine_surprise": 0.3547803567101558,
+        "learning_progress": 0.0013057048833167162,
+        "early_nll": 1.2811252758244154,
+        "late_nll": 1.2798195709410987,
+        "after_nll": 0.8894632563575176,
+        "nuisance_sensitivity": -0.3903563145835811,
+        "before_change_nll": 1.2803418528944253,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.878516413178867,
+        "brier": 0.5550560199983261,
+        "cosine_surprise": 0.3271154599885146,
+        "learning_progress": 0.21480931577068063,
+        "early_nll": 0.9432033530119983,
+        "late_nll": 0.7283940372413177,
+        "after_nll": 0.8221782445453624,
+        "nuisance_sensitivity": 0.09378420730404469,
+        "before_change_nll": 0.81431776354959,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5205,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.4596969474153485,
+        "brier": 0.9645797503434279,
+        "cosine_surprise": 0.5849834953745207,
+        "learning_progress": 1.2808477501520548,
+        "early_nll": 3.155697404029306,
+        "late_nll": 1.8748496538772512,
+        "after_nll": 2.6821093386138513,
+        "nuisance_sensitivity": 0.8072596847366,
+        "before_change_nll": 2.387188753938073,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.267863969642035,
+        "brier": 0.7621483436318854,
+        "cosine_surprise": 0.49271219906707603,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 1.2882968292090171,
+        "nuisance_sensitivity": 0.012503099684537444,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8577969160186972,
+        "brier": 0.5644184992326571,
+        "cosine_surprise": 0.3332144922266404,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.8130358576151171,
+        "nuisance_sensitivity": 0.07969304605751903,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5206,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.5555691756802634,
+        "brier": 1.0555572931577706,
+        "cosine_surprise": 0.6045528842757145,
+        "learning_progress": 0.25459212538955,
+        "early_nll": 2.690814510385968,
+        "late_nll": 2.436222384996418,
+        "after_nll": 2.3612288197738707,
+        "nuisance_sensitivity": -0.07499356522254752,
+        "before_change_nll": 2.538059235152238,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2620550007609068,
+        "brier": 0.7571097858785428,
+        "cosine_surprise": 0.4881847898165385,
+        "learning_progress": -0.08775069469095587,
+        "early_nll": 1.2182235476006564,
+        "late_nll": 1.3059742422916123,
+        "after_nll": 1.2959718727500324,
+        "nuisance_sensitivity": -0.010002369541579847,
+        "before_change_nll": 1.2708739644152298,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8538135498697591,
+        "brier": 0.5600423471939546,
+        "cosine_surprise": 0.32931684826811153,
+        "learning_progress": 0.1015839401051305,
+        "early_nll": 0.8662666913731711,
+        "late_nll": 0.7646827512680406,
+        "after_nll": 0.8171024156731146,
+        "nuisance_sensitivity": 0.05241966440507395,
+        "before_change_nll": 0.8053163273100928,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5207,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.348294449666447,
+        "brier": 0.9444415788498405,
+        "cosine_surprise": 0.5389626926432053,
+        "learning_progress": -1.120474550888105,
+        "early_nll": 1.6582069326452533,
+        "late_nll": 2.7786814835333584,
+        "after_nll": 2.594916449657759,
+        "nuisance_sensitivity": -0.1837650338755994,
+        "before_change_nll": 2.3304916631781163,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.0742585854761304,
+        "brier": 0.5905243682068511,
+        "cosine_surprise": 0.356528889387846,
+        "learning_progress": 0.9418537163223568,
+        "early_nll": 1.2649481547295198,
+        "late_nll": 0.32309443840716306,
+        "after_nll": 1.3607189206171681,
+        "nuisance_sensitivity": 1.0376244822100051,
+        "before_change_nll": 0.6998359249361057,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8890081611413202,
+        "brier": 0.5572949770873296,
+        "cosine_surprise": 0.329252902418375,
+        "learning_progress": 0.19954937681013052,
+        "early_nll": 0.9393817033065563,
+        "late_nll": 0.7398323264964258,
+        "after_nll": 0.8860057171773391,
+        "nuisance_sensitivity": 0.14617339068091328,
+        "before_change_nll": 0.8196520772204782,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5208,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.2944227920932447,
+        "brier": 0.9462603716228015,
+        "cosine_surprise": 0.5441908867408832,
+        "learning_progress": -0.05601295673411322,
+        "early_nll": 1.951135849767855,
+        "late_nll": 2.0071488065019683,
+        "after_nll": 2.551991275774872,
+        "nuisance_sensitivity": 0.5448424692729037,
+        "before_change_nll": 1.984743623808323,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 0.746435352557074,
+        "brier": 0.4290899414976615,
+        "cosine_surprise": 0.27159985216955346,
+        "learning_progress": 0.010559505402057745,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2792925915110231,
+        "after_nll": 0.12207395843926597,
+        "nuisance_sensitivity": -1.157218633071757,
+        "before_change_nll": 1.2835163936718463,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8879569789396049,
+        "brier": 0.5758427654093007,
+        "cosine_surprise": 0.34250902384519577,
+        "learning_progress": 0.0899730790403025,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.8419544770395254,
+        "after_nll": 0.8176459389231038,
+        "nuisance_sensitivity": -0.02430853811642164,
+        "before_change_nll": 0.8779437086556463,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5209,
+    "condition": "response_change",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.7977550299396987,
+        "brier": 1.0289849865657381,
+        "cosine_surprise": 0.6134949748714765,
+        "learning_progress": 0.4281096818041732,
+        "early_nll": 3.3982381448410366,
+        "late_nll": 2.9701284630368634,
+        "after_nll": 2.419990288386937,
+        "nuisance_sensitivity": -0.5501381746499265,
+        "before_change_nll": 3.1413723357585326,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.06568592946827,
+        "brier": 0.6275281406344554,
+        "cosine_surprise": 0.3997032046318054,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 0.8030695327919807,
+        "nuisance_sensitivity": -0.472724196732499,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.9133554012268256,
+        "brier": 0.5773487734580929,
+        "cosine_surprise": 0.34291025809943676,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.9463762221146247,
+        "nuisance_sensitivity": 0.21303341055702663,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.923419457447531,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5200,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.6030252388018775,
+        "brier": 1.0437905852918783,
+        "cosine_surprise": 0.5913712574789921,
+        "learning_progress": 1.0313391643031755,
+        "early_nll": 3.646690313960632,
+        "late_nll": 2.6153511496574566,
+        "after_nll": 2.4679851190965634,
+        "nuisance_sensitivity": -0.14736603056089326,
+        "before_change_nll": 3.0278868153787273,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 0.9243061147906566,
+        "brier": 0.44817843796140777,
+        "cosine_surprise": 0.2643495773275693,
+        "learning_progress": 0.5718304897707377,
+        "early_nll": 0.6962722027006326,
+        "late_nll": 0.12444171292989488,
+        "after_nll": 1.3902021640929252,
+        "nuisance_sensitivity": 1.2657604511630303,
+        "before_change_nll": 0.35317390883819,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.9144975628321701,
+        "brier": 0.5151335030561522,
+        "cosine_surprise": 0.3060820382088423,
+        "learning_progress": 0.2105115481528993,
+        "early_nll": 0.9392329899271792,
+        "late_nll": 0.7287214417742799,
+        "after_nll": 0.9819400756464434,
+        "nuisance_sensitivity": 0.2532186338721635,
+        "before_change_nll": 0.8129260610354395,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5201,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.564020506031636,
+        "brier": 0.9885574701968981,
+        "cosine_surprise": 0.5737030450254679,
+        "learning_progress": 0.47351325434039593,
+        "early_nll": 2.790701238481798,
+        "late_nll": 2.3171879841414023,
+        "after_nll": 2.7073759147914402,
+        "nuisance_sensitivity": 0.390187930650038,
+        "before_change_nll": 2.506593285877561,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2120436927065865,
+        "brier": 0.7256511499453012,
+        "cosine_surprise": 0.4637619921316703,
+        "learning_progress": -0.00020166631858087314,
+        "early_nll": 1.2766424719278366,
+        "late_nll": 1.2768441382464175,
+        "after_nll": 1.1472685576057042,
+        "nuisance_sensitivity": -0.12957558064071328,
+        "before_change_nll": 1.276763471718985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.9513780008763666,
+        "brier": 0.5434506787495818,
+        "cosine_surprise": 0.32642964149514836,
+        "learning_progress": 0.16486616513703578,
+        "early_nll": 0.9725843358935415,
+        "late_nll": 0.8077181707565058,
+        "after_nll": 0.935031519083598,
+        "nuisance_sensitivity": 0.1273133483270923,
+        "before_change_nll": 0.8736646368113201,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5202,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.3858174507681897,
+        "brier": 0.9471963166302594,
+        "cosine_surprise": 0.5400042124092579,
+        "learning_progress": 0.3191226761312378,
+        "early_nll": 2.5293643540537274,
+        "late_nll": 2.2102416779224896,
+        "after_nll": 2.460003695443563,
+        "nuisance_sensitivity": 0.24976201752107352,
+        "before_change_nll": 2.337890748374985,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2265471652307198,
+        "brier": 0.7350346103319119,
+        "cosine_surprise": 0.4698939739416043,
+        "learning_progress": 0.036420131579130155,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2534319653339507,
+        "after_nll": 1.2096232319260938,
+        "nuisance_sensitivity": -0.04380873340785696,
+        "before_change_nll": 1.268000017965603,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8682557038653128,
+        "brier": 0.503544404273874,
+        "cosine_surprise": 0.29502499538163346,
+        "learning_progress": 0.23764042693449694,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.694287129145331,
+        "after_nll": 0.9291766336737759,
+        "nuisance_sensitivity": 0.23488950452844493,
+        "before_change_nll": 0.7893432999191298,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5203,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.35259484877922,
+        "brier": 0.959629151518672,
+        "cosine_surprise": 0.55044014689823,
+        "learning_progress": 0.6919459066071165,
+        "early_nll": 3.1082198958268252,
+        "late_nll": 2.4162739892197087,
+        "after_nll": 2.0310649108400276,
+        "nuisance_sensitivity": -0.3852090783796811,
+        "before_change_nll": 2.693052351862555,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.1605264447120553,
+        "brier": 0.6873736121587103,
+        "cosine_surprise": 0.43605487917860347,
+        "learning_progress": 0.001950661314219948,
+        "early_nll": 1.2842248833979095,
+        "late_nll": 1.2822742220836896,
+        "after_nll": 1.012219566251039,
+        "nuisance_sensitivity": -0.27005465583265065,
+        "before_change_nll": 1.2830544866093774,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8607193434143735,
+        "brier": 0.4912077743064411,
+        "cosine_surprise": 0.2877878434956074,
+        "learning_progress": 0.2716298444499249,
+        "early_nll": 1.0731057305134433,
+        "late_nll": 0.8014758860635184,
+        "after_nll": 0.8030627719719139,
+        "nuisance_sensitivity": 0.0015868859083955078,
+        "before_change_nll": 0.9101278238434883,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5204,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.859203590337941,
+        "brier": 1.0842183551162938,
+        "cosine_surprise": 0.642461659386754,
+        "learning_progress": 0.08392987156220544,
+        "early_nll": 3.1429294962983496,
+        "late_nll": 3.058999624736144,
+        "after_nll": 2.7215012485852896,
+        "nuisance_sensitivity": -0.33749837615085454,
+        "before_change_nll": 3.092571573361026,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.0802209332784691,
+        "brier": 0.62517991158823,
+        "cosine_surprise": 0.3890676299730937,
+        "learning_progress": 0.0013057048833167162,
+        "early_nll": 1.2811252758244154,
+        "late_nll": 1.2798195709410987,
+        "after_nll": 0.8816621176959842,
+        "nuisance_sensitivity": -0.3981574532451144,
+        "before_change_nll": 1.2803418528944253,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8974807180074071,
+        "brier": 0.509468362870704,
+        "cosine_surprise": 0.30028919378916424,
+        "learning_progress": 0.21480931577068063,
+        "early_nll": 0.9432033530119983,
+        "late_nll": 0.7283940372413177,
+        "after_nll": 0.9513058754947071,
+        "nuisance_sensitivity": 0.22291183825338945,
+        "before_change_nll": 0.81431776354959,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5205,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.2527589944834574,
+        "brier": 0.8778158493742899,
+        "cosine_surprise": 0.5272468831390142,
+        "learning_progress": 1.2808477501520548,
+        "early_nll": 3.155697404029306,
+        "late_nll": 1.8748496538772512,
+        "after_nll": 2.070083630475758,
+        "nuisance_sensitivity": 0.19523397659850694,
+        "before_change_nll": 2.387188753938073,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2099814967406364,
+        "brier": 0.722829543136732,
+        "cosine_surprise": 0.4597920061399539,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 1.1752717043159913,
+        "nuisance_sensitivity": -0.10052202520848841,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.862740663260038,
+        "brier": 0.5013687872680442,
+        "cosine_surprise": 0.2933154838780562,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.9507397893458773,
+        "nuisance_sensitivity": 0.21739697778827927,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5206,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.7283761059993545,
+        "brier": 1.0951388656487617,
+        "cosine_surprise": 0.6276370603591204,
+        "learning_progress": 0.25459212538955,
+        "early_nll": 2.690814510385968,
+        "late_nll": 2.436222384996418,
+        "after_nll": 2.8651359237758105,
+        "nuisance_sensitivity": 0.4289135387793923,
+        "before_change_nll": 2.538059235152238,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.235837227670879,
+        "brier": 0.7389577518345085,
+        "cosine_surprise": 0.4725509105871121,
+        "learning_progress": -0.08775069469095587,
+        "early_nll": 1.2182235476006564,
+        "late_nll": 1.3059742422916123,
+        "after_nll": 1.1865032227687053,
+        "nuisance_sensitivity": -0.11947101952290695,
+        "before_change_nll": 1.2708739644152298,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8713276445968016,
+        "brier": 0.5040612824430158,
+        "cosine_surprise": 0.29458831747372943,
+        "learning_progress": 0.1015839401051305,
+        "early_nll": 0.8662666913731711,
+        "late_nll": 0.7646827512680406,
+        "after_nll": 0.8491639629473895,
+        "nuisance_sensitivity": 0.08448121167934886,
+        "before_change_nll": 0.8053163273100928,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5207,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.2942432846571026,
+        "brier": 0.9371221923501235,
+        "cosine_surprise": 0.5292369549473127,
+        "learning_progress": -1.120474550888105,
+        "early_nll": 1.6582069326452533,
+        "late_nll": 2.7786814835333584,
+        "after_nll": 2.6964684183768393,
+        "nuisance_sensitivity": -0.08221306515651916,
+        "before_change_nll": 2.3304916631781163,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.075678852357408,
+        "brier": 0.589567888478498,
+        "cosine_surprise": 0.36122987667719525,
+        "learning_progress": 0.9418537163223568,
+        "early_nll": 1.2649481547295198,
+        "late_nll": 0.32309443840716306,
+        "after_nll": 1.4625874431352817,
+        "nuisance_sensitivity": 1.1394930047281187,
+        "before_change_nll": 0.6998359249361057,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8961068299293101,
+        "brier": 0.5237698513524159,
+        "cosine_surprise": 0.3125111802170674,
+        "learning_progress": 0.19954937681013052,
+        "early_nll": 0.9393817033065563,
+        "late_nll": 0.7398323264964258,
+        "after_nll": 0.9817900538649346,
+        "nuisance_sensitivity": 0.24195772736850873,
+        "before_change_nll": 0.8196520772204782,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5208,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.1535116698307846,
+        "brier": 0.8875451879546277,
+        "cosine_surprise": 0.5085121920953194,
+        "learning_progress": -0.05601295673411322,
+        "early_nll": 1.951135849767855,
+        "late_nll": 2.0071488065019683,
+        "after_nll": 2.3533117835757302,
+        "nuisance_sensitivity": 0.346162977073762,
+        "before_change_nll": 1.984743623808323,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.1413342970033582,
+        "brier": 0.6803425025350546,
+        "cosine_surprise": 0.4284552335739136,
+        "learning_progress": 0.010559505402057745,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2792925915110231,
+        "after_nll": 0.9676496536890692,
+        "nuisance_sensitivity": -0.31164293782195396,
+        "before_change_nll": 1.2835163936718463,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.912109346367524,
+        "brier": 0.5270867294744512,
+        "cosine_surprise": 0.31725470411280793,
+        "learning_progress": 0.0899730790403025,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.8419544770395254,
+        "after_nll": 0.9340263197680929,
+        "nuisance_sensitivity": 0.0920718427285675,
+        "before_change_nll": 0.8779437086556463,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  },
+  {
+    "seed": 5209,
+    "condition": "nuisance",
+    "predictors": {
+      "dream_interpolation": {
+        "nll": 2.9489488160025252,
+        "brier": 1.0847639633150619,
+        "cosine_surprise": 0.6410128970940908,
+        "learning_progress": 0.4281096818041732,
+        "early_nll": 3.3982381448410366,
+        "late_nll": 2.9701284630368634,
+        "after_nll": 2.6719792207462434,
+        "nuisance_sensitivity": -0.29814924229062,
+        "before_change_nll": 3.1413723357585326,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "up to 32 stored 3-vector one-hot observations"
+      },
+      "temporal_passive": {
+        "nll": 1.2365367671206826,
+        "brier": 0.7342356052036134,
+        "cosine_surprise": 0.4700129957248767,
+        "learning_progress": 0.014058367388601223,
+        "early_nll": 1.289852096913081,
+        "late_nll": 1.2757937295244797,
+        "after_nll": 1.1904111377356155,
+        "nuisance_sensitivity": -0.0853825917888642,
+        "before_change_nll": 1.2814170764799202,
+        "response_nll": null,
+        "response_steps": 0,
+        "memory_budget": "exogenous 3x3 transition table = 9 cells plus last token"
+      },
+      "temporal_action": {
+        "nll": 0.8785870481218582,
+        "brier": 0.5104713055359783,
+        "cosine_surprise": 0.3020096228768428,
+        "learning_progress": 0.19858474452222985,
+        "early_nll": 0.9319275560798279,
+        "late_nll": 0.7333428115575981,
+        "after_nll": 0.8551237031195946,
+        "nuisance_sensitivity": 0.12178089156199656,
+        "before_change_nll": 0.81277670936649,
+        "response_nll": 0.46783316843070777,
+        "response_steps": 24,
+        "memory_budget": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+      }
+    }
+  }
+]

@@ -1,0 +1,1932 @@
+[
+  {
+    "seed": 5700,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "unchanged",
+    "policy": "two_sighting",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "unchanged",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 0,
+    "unresolved_observations": 0,
+    "abstention_coverage": null,
+    "recognition_risk": 0.0,
+    "novel_observations": 0,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "transient_surprise",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "transient_surprise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "sustained_mismatch",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "sustained_mismatch",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 5,
+    "abstention_coverage": 0.8333333333333334,
+    "recognition_risk": 0.0,
+    "novel_observations": 32,
+    "false_admissions": 0,
+    "sustained_admitted": true,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.75,
+    "novel_observations": 8,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 5,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.7777777777777778,
+    "novel_observations": 9,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 4,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 3,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.625,
+    "novel_observations": 8,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 13,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.7777777777777778,
+    "novel_observations": 9,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.7777777777777778,
+    "novel_observations": 9,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 5,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.6,
+    "novel_observations": 5,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 5,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.8181818181818182,
+    "novel_observations": 11,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 5,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.6666666666666666,
+    "novel_observations": 6,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 7,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.6666666666666666,
+    "novel_observations": 6,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "irreducible_noise",
+    "policy": "two_sighting",
+    "mismatch_observations": 2,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.75,
+    "novel_observations": 8,
+    "false_admissions": 1,
+    "sustained_admitted": null,
+    "response_latency": 3,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 8,
+    "unresolved_observations": 8,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 8,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 9,
+    "unresolved_observations": 9,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 9,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 8,
+    "unresolved_observations": 8,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 8,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 9,
+    "unresolved_observations": 9,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 9,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 9,
+    "unresolved_observations": 9,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 9,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 5,
+    "unresolved_observations": 5,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 5,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 11,
+    "unresolved_observations": 11,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 11,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 6,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 6,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 6,
+    "unresolved_observations": 6,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 6,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "irreducible_noise",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 8,
+    "unresolved_observations": 8,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 8,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": null,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "useful_one_off",
+    "policy": "two_sighting",
+    "mismatch_observations": 1,
+    "unresolved_observations": 0,
+    "abstention_coverage": 0.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": null,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5700,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5701,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5702,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5703,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5704,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5705,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5706,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5707,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5708,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "seed": 5709,
+    "case": "useful_one_off",
+    "policy": "bounded_unresolved",
+    "mismatch_observations": 1,
+    "unresolved_observations": 1,
+    "abstention_coverage": 1.0,
+    "recognition_risk": 0.0,
+    "novel_observations": 1,
+    "false_admissions": 0,
+    "sustained_admitted": null,
+    "response_latency": 1,
+    "feedback_response_latency": 1,
+    "final_permanent": [
+      0,
+      1,
+      2
+    ]
+  }
+]

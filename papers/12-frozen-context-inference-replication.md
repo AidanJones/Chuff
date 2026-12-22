@@ -345,16 +345,11 @@ multiplicity correction is applied to the sensitivity grids.
 No learner policy, admission rule, waveform feature extractor or original
 Chuff default changes as a result. Beads `ch-6w4.3.1.2` is completed.
 
-The remaining programme tasks stay separate: `ch-6w4.3.1.3` renders matched
-paired audio to compare perception with inference failure;
-`ch-6w4.3.1.4` defines bounded unexplained-state behaviour and separates
-attention from permanent admission; `ch-6w4.3.1.5` compares
-temporal/action-conditioned prediction with dream interpolation;
-`ch-6w4.3.1.6` evaluates budgeted information-seeking probes; and
-`ch-6w4.3.1.7` tests selective expansion to richer temporal hypotheses when
-fixed contexts remain inadequate. Mixture-only admission evidence remains
-`ch-6w4.10.9`. Physical audio and self-echo validation retain their existing
-dependencies in `HUMAN_TODO.md`.
+The remaining programme tasks were subsequently completed: `ch-6w4.3.1.3`
+(paper 13), `ch-6w4.3.1.4` and `.1.5`/`.1.6` (paper 15), `.1.7` (paper 14),
+and mixture-only admission evidence `ch-6w4.10.9` (paper 10). Physical audio
+and self-echo validation retain the open bench dependency in
+`HUMAN_TODO.md` (ch-6w4.5).
 
 ## Evidence and reproduction
 

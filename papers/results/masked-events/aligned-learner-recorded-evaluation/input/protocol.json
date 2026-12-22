@@ -1,0 +1,80 @@
+{
+  "schema": "chuff.aligned-recorded-protocol.v1",
+  "task": "ch-6w4.10.10",
+  "development_seeds": [
+    7800,
+    7801
+  ],
+  "evaluation_seeds": [
+    7900,
+    7901,
+    7902,
+    7903,
+    7904,
+    7905,
+    7906,
+    7907,
+    7908,
+    7909
+  ],
+  "frozen_before_evaluation": true,
+  "source_catalog": "papers/data/extended-recorded/catalog.json",
+  "source_split": "evaluation",
+  "source_category": "speech",
+  "source_scope": "Six source-group-disjoint FSDD speech recordings (speakers nicolas/yweweler/lucas); footsteps and sustained alarms in the extended catalog exceed the one-second scene margin and are not included in this recorded-speech follow-up.",
+  "suites": [
+    "reference/post_residual",
+    "pitch_duration/post_residual"
+  ],
+  "strategies": [
+    "cosine",
+    "aligned_multi"
+  ],
+  "aligned_settings": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "hop": 160,
+    "bands": 32,
+    "warmup_clips": 3,
+    "background_rate": 0.15,
+    "subtraction": 2.0,
+    "min_excess_ratio": 0.8,
+    "min_duration_s": 0.08,
+    "max_duration_s": 0.95,
+    "max_flatness": 0.35,
+    "match_distance": 0.18,
+    "confirmations": 2,
+    "candidate_ttl": 40,
+    "capacity": 32,
+    "local_threshold": 3.5,
+    "broad_threshold": 1.5,
+    "smoothing_frames": 5,
+    "feature_mode": 0,
+    "noise_mode": 1,
+    "strategy": "cosine",
+    "alignment_min_scale": 0.9,
+    "alignment_max_scale": 1.1,
+    "alignment_scale_count": 21,
+    "exemplar_bank_max": 4
+  },
+  "rounds": 120,
+  "snr_db": -6.0,
+  "event_probability": 0.35,
+  "localization_threshold": 0.25,
+  "memory_schema": "chuff.foreground.aligned-band.v1; npz snapshot persists primary embedding, identifiers, hits, bank counts and bank vectors (up to4 per prototype)",
+  "metrics": [
+    "Detection",
+    "Repeat and localized repeat identity IoU>=.25",
+    "Wrong identity/merging",
+    "Background attention/admissions",
+    "Source-deletion probes",
+    "Stored-vector bank size/memory footprint"
+  ],
+  "controls": "Source-deletion probes and fresh seeds; recorded speech source identity, not semantic digit recognition",
+  "scope": "Recorded-source follow-up on extended-catalog evaluation speech clips with procedurally varied environments and optional pitch/time transforms",
+  "limitations": [
+    "Recorded follow-up covers speech only; footsteps and sustained alarms exceed one-second event margin",
+    "No field or semantic-relevance claim",
+    "Aligned-multi uses up to four vectors per prototype versus one for cosine"
+  ]
+}

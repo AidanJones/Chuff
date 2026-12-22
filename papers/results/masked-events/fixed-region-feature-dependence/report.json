@@ -1,0 +1,3265 @@
+{
+  "schema": "chuff.recorded.fixed-region-dependence-report.v1",
+  "scope": "Observed-data fixed-region versus full-reselection selected-feature diagnostic; not semantic causality or new policy",
+  "denominator": "Actual feature must match stored vector; zero/unmatchable actuals excluded explicitly",
+  "contexts": "recording, recording_changed_audio (changed float32 audio), gap_with_tail, gap_without_tail, control",
+  "stages": "birth, confirmation, adjacent partition; admission overlaps confirmation",
+  "modes": {
+    "adaptive_gain": {
+      "contexts": {
+        "recording": {
+          "all": {
+            "bed": {
+              "windows": 1343,
+              "actual_matches_stored": 1343,
+              "actual_outside_radius": 0,
+              "full_match": 268,
+              "fixed_match": 390,
+              "both_match": 265,
+              "full_only": 3,
+              "fixed_only": 125,
+              "neither": 950,
+              "region_mask_changed": 1133,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            },
+            "without_current": {
+              "windows": 1343,
+              "actual_matches_stored": 1343,
+              "actual_outside_radius": 0,
+              "full_match": 268,
+              "fixed_match": 390,
+              "both_match": 265,
+              "full_only": 3,
+              "fixed_only": 125,
+              "neither": 950,
+              "region_mask_changed": 1133,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 1015,
+              "actual_matches_stored": 1015,
+              "actual_outside_radius": 0,
+              "full_match": 174,
+              "fixed_match": 286,
+              "both_match": 173,
+              "full_only": 1,
+              "fixed_only": 113,
+              "neither": 728,
+              "region_mask_changed": 876,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 66
+            },
+            "without_current": {
+              "windows": 1015,
+              "actual_matches_stored": 1015,
+              "actual_outside_radius": 0,
+              "full_match": 174,
+              "fixed_match": 286,
+              "both_match": 173,
+              "full_only": 1,
+              "fixed_only": 113,
+              "neither": 728,
+              "region_mask_changed": 876,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 66
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 238,
+              "actual_matches_stored": 238,
+              "actual_outside_radius": 0,
+              "full_match": 72,
+              "fixed_match": 82,
+              "both_match": 70,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 38
+            },
+            "without_current": {
+              "windows": 238,
+              "actual_matches_stored": 238,
+              "actual_outside_radius": 0,
+              "full_match": 72,
+              "fixed_match": 82,
+              "both_match": 70,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 38
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 90,
+              "actual_matches_stored": 90,
+              "actual_outside_radius": 0,
+              "full_match": 22,
+              "fixed_match": 22,
+              "both_match": 22,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 68,
+              "region_mask_changed": 76,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 8
+            },
+            "without_current": {
+              "windows": 90,
+              "actual_matches_stored": 90,
+              "actual_outside_radius": 0,
+              "full_match": 22,
+              "fixed_match": 22,
+              "both_match": 22,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 68,
+              "region_mask_changed": 76,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 8
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 238,
+              "actual_matches_stored": 238,
+              "actual_outside_radius": 0,
+              "full_match": 72,
+              "fixed_match": 82,
+              "both_match": 70,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 38
+            },
+            "without_current": {
+              "windows": 238,
+              "actual_matches_stored": 238,
+              "actual_outside_radius": 0,
+              "full_match": 72,
+              "fixed_match": 82,
+              "both_match": 70,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 38
+            }
+          }
+        },
+        "recording_changed_audio": {
+          "all": {
+            "bed": {
+              "windows": 1237,
+              "actual_matches_stored": 1237,
+              "actual_outside_radius": 0,
+              "full_match": 162,
+              "fixed_match": 284,
+              "both_match": 159,
+              "full_only": 3,
+              "fixed_only": 125,
+              "neither": 950,
+              "region_mask_changed": 1133,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            },
+            "without_current": {
+              "windows": 1237,
+              "actual_matches_stored": 1237,
+              "actual_outside_radius": 0,
+              "full_match": 162,
+              "fixed_match": 284,
+              "both_match": 159,
+              "full_only": 3,
+              "fixed_only": 125,
+              "neither": 950,
+              "region_mask_changed": 1133,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 950,
+              "actual_matches_stored": 950,
+              "actual_outside_radius": 0,
+              "full_match": 109,
+              "fixed_match": 221,
+              "both_match": 108,
+              "full_only": 1,
+              "fixed_only": 113,
+              "neither": 728,
+              "region_mask_changed": 876,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1
+            },
+            "without_current": {
+              "windows": 950,
+              "actual_matches_stored": 950,
+              "actual_outside_radius": 0,
+              "full_match": 109,
+              "fixed_match": 221,
+              "both_match": 108,
+              "full_only": 1,
+              "fixed_only": 113,
+              "neither": 728,
+              "region_mask_changed": 876,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 205,
+              "actual_matches_stored": 205,
+              "actual_outside_radius": 0,
+              "full_match": 39,
+              "fixed_match": 49,
+              "both_match": 37,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            },
+            "without_current": {
+              "windows": 205,
+              "actual_matches_stored": 205,
+              "actual_outside_radius": 0,
+              "full_match": 39,
+              "fixed_match": 49,
+              "both_match": 37,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 82,
+              "actual_matches_stored": 82,
+              "actual_outside_radius": 0,
+              "full_match": 14,
+              "fixed_match": 14,
+              "both_match": 14,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 68,
+              "region_mask_changed": 76,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 82,
+              "actual_matches_stored": 82,
+              "actual_outside_radius": 0,
+              "full_match": 14,
+              "fixed_match": 14,
+              "both_match": 14,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 68,
+              "region_mask_changed": 76,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 205,
+              "actual_matches_stored": 205,
+              "actual_outside_radius": 0,
+              "full_match": 39,
+              "fixed_match": 49,
+              "both_match": 37,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            },
+            "without_current": {
+              "windows": 205,
+              "actual_matches_stored": 205,
+              "actual_outside_radius": 0,
+              "full_match": 39,
+              "fixed_match": 49,
+              "both_match": 37,
+              "full_only": 2,
+              "fixed_only": 12,
+              "neither": 154,
+              "region_mask_changed": 181,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            }
+          }
+        },
+        "gap_with_tail": {
+          "all": {
+            "bed": {
+              "windows": 59,
+              "actual_matches_stored": 59,
+              "actual_outside_radius": 0,
+              "full_match": 57,
+              "fixed_match": 59,
+              "both_match": 57,
+              "full_only": 0,
+              "fixed_only": 2,
+              "neither": 0,
+              "region_mask_changed": 4,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 17
+            },
+            "without_current": {
+              "windows": 59,
+              "actual_matches_stored": 59,
+              "actual_outside_radius": 0,
+              "full_match": 59,
+              "fixed_match": 59,
+              "both_match": 59,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 59
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 33,
+              "actual_matches_stored": 33,
+              "actual_outside_radius": 0,
+              "full_match": 32,
+              "fixed_match": 33,
+              "both_match": 32,
+              "full_only": 0,
+              "fixed_only": 1,
+              "neither": 0,
+              "region_mask_changed": 3,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 11
+            },
+            "without_current": {
+              "windows": 33,
+              "actual_matches_stored": 33,
+              "actual_outside_radius": 0,
+              "full_match": 33,
+              "fixed_match": 33,
+              "both_match": 33,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 33
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 19,
+              "actual_matches_stored": 19,
+              "actual_outside_radius": 0,
+              "full_match": 18,
+              "fixed_match": 19,
+              "both_match": 18,
+              "full_only": 0,
+              "fixed_only": 1,
+              "neither": 0,
+              "region_mask_changed": 1,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 4
+            },
+            "without_current": {
+              "windows": 19,
+              "actual_matches_stored": 19,
+              "actual_outside_radius": 0,
+              "full_match": 19,
+              "fixed_match": 19,
+              "both_match": 19,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 19
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 7,
+              "actual_matches_stored": 7,
+              "actual_outside_radius": 0,
+              "full_match": 7,
+              "fixed_match": 7,
+              "both_match": 7,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 7,
+              "actual_matches_stored": 7,
+              "actual_outside_radius": 0,
+              "full_match": 7,
+              "fixed_match": 7,
+              "both_match": 7,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 7
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 19,
+              "actual_matches_stored": 19,
+              "actual_outside_radius": 0,
+              "full_match": 18,
+              "fixed_match": 19,
+              "both_match": 18,
+              "full_only": 0,
+              "fixed_only": 1,
+              "neither": 0,
+              "region_mask_changed": 1,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 4
+            },
+            "without_current": {
+              "windows": 19,
+              "actual_matches_stored": 19,
+              "actual_outside_radius": 0,
+              "full_match": 19,
+              "fixed_match": 19,
+              "both_match": 19,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 19
+            }
+          }
+        },
+        "gap_without_tail": {
+          "all": {
+            "bed": {
+              "windows": 480,
+              "actual_matches_stored": 480,
+              "actual_outside_radius": 0,
+              "full_match": 480,
+              "fixed_match": 480,
+              "both_match": 480,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 480
+            },
+            "without_current": {
+              "windows": 480,
+              "actual_matches_stored": 480,
+              "actual_outside_radius": 0,
+              "full_match": 480,
+              "fixed_match": 480,
+              "both_match": 480,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 480
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 275,
+              "actual_matches_stored": 275,
+              "actual_outside_radius": 0,
+              "full_match": 275,
+              "fixed_match": 275,
+              "both_match": 275,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 275
+            },
+            "without_current": {
+              "windows": 275,
+              "actual_matches_stored": 275,
+              "actual_outside_radius": 0,
+              "full_match": 275,
+              "fixed_match": 275,
+              "both_match": 275,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 275
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 131,
+              "actual_matches_stored": 131,
+              "actual_outside_radius": 0,
+              "full_match": 131,
+              "fixed_match": 131,
+              "both_match": 131,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 131
+            },
+            "without_current": {
+              "windows": 131,
+              "actual_matches_stored": 131,
+              "actual_outside_radius": 0,
+              "full_match": 131,
+              "fixed_match": 131,
+              "both_match": 131,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 131
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 74
+            },
+            "without_current": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 74
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 131,
+              "actual_matches_stored": 131,
+              "actual_outside_radius": 0,
+              "full_match": 131,
+              "fixed_match": 131,
+              "both_match": 131,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 131
+            },
+            "without_current": {
+              "windows": 131,
+              "actual_matches_stored": 131,
+              "actual_outside_radius": 0,
+              "full_match": 131,
+              "fixed_match": 131,
+              "both_match": 131,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 131
+            }
+          }
+        },
+        "control": {
+          "all": {
+            "bed": {
+              "windows": 433,
+              "actual_matches_stored": 433,
+              "actual_outside_radius": 0,
+              "full_match": 433,
+              "fixed_match": 433,
+              "both_match": 433,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 433
+            },
+            "without_current": {
+              "windows": 433,
+              "actual_matches_stored": 433,
+              "actual_outside_radius": 0,
+              "full_match": 433,
+              "fixed_match": 433,
+              "both_match": 433,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 433
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 250,
+              "actual_matches_stored": 250,
+              "actual_outside_radius": 0,
+              "full_match": 250,
+              "fixed_match": 250,
+              "both_match": 250,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 250
+            },
+            "without_current": {
+              "windows": 250,
+              "actual_matches_stored": 250,
+              "actual_outside_radius": 0,
+              "full_match": 250,
+              "fixed_match": 250,
+              "both_match": 250,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 250
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 124,
+              "actual_matches_stored": 124,
+              "actual_outside_radius": 0,
+              "full_match": 124,
+              "fixed_match": 124,
+              "both_match": 124,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 124
+            },
+            "without_current": {
+              "windows": 124,
+              "actual_matches_stored": 124,
+              "actual_outside_radius": 0,
+              "full_match": 124,
+              "fixed_match": 124,
+              "both_match": 124,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 124
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 59,
+              "actual_matches_stored": 59,
+              "actual_outside_radius": 0,
+              "full_match": 59,
+              "fixed_match": 59,
+              "both_match": 59,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 59
+            },
+            "without_current": {
+              "windows": 59,
+              "actual_matches_stored": 59,
+              "actual_outside_radius": 0,
+              "full_match": 59,
+              "fixed_match": 59,
+              "both_match": 59,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 59
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 124,
+              "actual_matches_stored": 124,
+              "actual_outside_radius": 0,
+              "full_match": 124,
+              "fixed_match": 124,
+              "both_match": 124,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 124
+            },
+            "without_current": {
+              "windows": 124,
+              "actual_matches_stored": 124,
+              "actual_outside_radius": 0,
+              "full_match": 124,
+              "fixed_match": 124,
+              "both_match": 124,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 124
+            }
+          }
+        }
+      }
+    },
+    "mcra128-f0-l3.5-b1.5": {
+      "contexts": {
+        "recording": {
+          "all": {
+            "bed": {
+              "windows": 776,
+              "actual_matches_stored": 776,
+              "actual_outside_radius": 0,
+              "full_match": 343,
+              "fixed_match": 370,
+              "both_match": 336,
+              "full_only": 7,
+              "fixed_only": 34,
+              "neither": 399,
+              "region_mask_changed": 521,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            },
+            "without_current": {
+              "windows": 776,
+              "actual_matches_stored": 776,
+              "actual_outside_radius": 0,
+              "full_match": 343,
+              "fixed_match": 370,
+              "both_match": 336,
+              "full_only": 7,
+              "fixed_only": 34,
+              "neither": 399,
+              "region_mask_changed": 521,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 603,
+              "actual_matches_stored": 603,
+              "actual_outside_radius": 0,
+              "full_match": 233,
+              "fixed_match": 252,
+              "both_match": 226,
+              "full_only": 7,
+              "fixed_only": 26,
+              "neither": 344,
+              "region_mask_changed": 429,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 72
+            },
+            "without_current": {
+              "windows": 603,
+              "actual_matches_stored": 603,
+              "actual_outside_radius": 0,
+              "full_match": 233,
+              "fixed_match": 252,
+              "both_match": 226,
+              "full_only": 7,
+              "fixed_only": 26,
+              "neither": 344,
+              "region_mask_changed": 429,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 72
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 140,
+              "actual_matches_stored": 140,
+              "actual_outside_radius": 0,
+              "full_match": 98,
+              "fixed_match": 106,
+              "both_match": 98,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 35
+            },
+            "without_current": {
+              "windows": 140,
+              "actual_matches_stored": 140,
+              "actual_outside_radius": 0,
+              "full_match": 98,
+              "fixed_match": 106,
+              "both_match": 98,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 35
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 33,
+              "actual_matches_stored": 33,
+              "actual_outside_radius": 0,
+              "full_match": 12,
+              "fixed_match": 12,
+              "both_match": 12,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 21,
+              "region_mask_changed": 24,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            },
+            "without_current": {
+              "windows": 33,
+              "actual_matches_stored": 33,
+              "actual_outside_radius": 0,
+              "full_match": 12,
+              "fixed_match": 12,
+              "both_match": 12,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 21,
+              "region_mask_changed": 24,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 140,
+              "actual_matches_stored": 140,
+              "actual_outside_radius": 0,
+              "full_match": 98,
+              "fixed_match": 106,
+              "both_match": 98,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 35
+            },
+            "without_current": {
+              "windows": 140,
+              "actual_matches_stored": 140,
+              "actual_outside_radius": 0,
+              "full_match": 98,
+              "fixed_match": 106,
+              "both_match": 98,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 35
+            }
+          }
+        },
+        "recording_changed_audio": {
+          "all": {
+            "bed": {
+              "windows": 670,
+              "actual_matches_stored": 670,
+              "actual_outside_radius": 0,
+              "full_match": 237,
+              "fixed_match": 264,
+              "both_match": 230,
+              "full_only": 7,
+              "fixed_only": 34,
+              "neither": 399,
+              "region_mask_changed": 521,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            },
+            "without_current": {
+              "windows": 670,
+              "actual_matches_stored": 670,
+              "actual_outside_radius": 0,
+              "full_match": 237,
+              "fixed_match": 264,
+              "both_match": 230,
+              "full_only": 7,
+              "fixed_only": 34,
+              "neither": 399,
+              "region_mask_changed": 521,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 535,
+              "actual_matches_stored": 535,
+              "actual_outside_radius": 0,
+              "full_match": 165,
+              "fixed_match": 184,
+              "both_match": 158,
+              "full_only": 7,
+              "fixed_only": 26,
+              "neither": 344,
+              "region_mask_changed": 429,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 4
+            },
+            "without_current": {
+              "windows": 535,
+              "actual_matches_stored": 535,
+              "actual_outside_radius": 0,
+              "full_match": 165,
+              "fixed_match": 184,
+              "both_match": 158,
+              "full_only": 7,
+              "fixed_only": 26,
+              "neither": 344,
+              "region_mask_changed": 429,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 4
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 107,
+              "actual_matches_stored": 107,
+              "actual_outside_radius": 0,
+              "full_match": 65,
+              "fixed_match": 73,
+              "both_match": 65,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 107,
+              "actual_matches_stored": 107,
+              "actual_outside_radius": 0,
+              "full_match": 65,
+              "fixed_match": 73,
+              "both_match": 65,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 2
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 28,
+              "actual_matches_stored": 28,
+              "actual_outside_radius": 0,
+              "full_match": 7,
+              "fixed_match": 7,
+              "both_match": 7,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 21,
+              "region_mask_changed": 24,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 28,
+              "actual_matches_stored": 28,
+              "actual_outside_radius": 0,
+              "full_match": 7,
+              "fixed_match": 7,
+              "both_match": 7,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 21,
+              "region_mask_changed": 24,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 107,
+              "actual_matches_stored": 107,
+              "actual_outside_radius": 0,
+              "full_match": 65,
+              "fixed_match": 73,
+              "both_match": 65,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 107,
+              "actual_matches_stored": 107,
+              "actual_outside_radius": 0,
+              "full_match": 65,
+              "fixed_match": 73,
+              "both_match": 65,
+              "full_only": 0,
+              "fixed_only": 8,
+              "neither": 34,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 2
+            }
+          }
+        },
+        "gap_with_tail": {
+          "all": {
+            "bed": {
+              "windows": 110,
+              "actual_matches_stored": 110,
+              "actual_outside_radius": 0,
+              "full_match": 110,
+              "fixed_match": 110,
+              "both_match": 110,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 5,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 27
+            },
+            "without_current": {
+              "windows": 110,
+              "actual_matches_stored": 110,
+              "actual_outside_radius": 0,
+              "full_match": 110,
+              "fixed_match": 110,
+              "both_match": 110,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 110
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 2,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 14
+            },
+            "without_current": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 74
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 36,
+              "actual_matches_stored": 36,
+              "actual_outside_radius": 0,
+              "full_match": 36,
+              "fixed_match": 36,
+              "both_match": 36,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 3,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 13
+            },
+            "without_current": {
+              "windows": 36,
+              "actual_matches_stored": 36,
+              "actual_outside_radius": 0,
+              "full_match": 36,
+              "fixed_match": 36,
+              "both_match": 36,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 36
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 0,
+              "actual_matches_stored": 0,
+              "actual_outside_radius": 0,
+              "full_match": 0,
+              "fixed_match": 0,
+              "both_match": 0,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 0,
+              "actual_matches_stored": 0,
+              "actual_outside_radius": 0,
+              "full_match": 0,
+              "fixed_match": 0,
+              "both_match": 0,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 36,
+              "actual_matches_stored": 36,
+              "actual_outside_radius": 0,
+              "full_match": 36,
+              "fixed_match": 36,
+              "both_match": 36,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 3,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 13
+            },
+            "without_current": {
+              "windows": 36,
+              "actual_matches_stored": 36,
+              "actual_outside_radius": 0,
+              "full_match": 36,
+              "fixed_match": 36,
+              "both_match": 36,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 36
+            }
+          }
+        },
+        "gap_without_tail": {
+          "all": {
+            "bed": {
+              "windows": 508,
+              "actual_matches_stored": 508,
+              "actual_outside_radius": 0,
+              "full_match": 508,
+              "fixed_match": 508,
+              "both_match": 508,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 508
+            },
+            "without_current": {
+              "windows": 508,
+              "actual_matches_stored": 508,
+              "actual_outside_radius": 0,
+              "full_match": 508,
+              "fixed_match": 508,
+              "both_match": 508,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 508
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 331,
+              "actual_matches_stored": 331,
+              "actual_outside_radius": 0,
+              "full_match": 331,
+              "fixed_match": 331,
+              "both_match": 331,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 331
+            },
+            "without_current": {
+              "windows": 331,
+              "actual_matches_stored": 331,
+              "actual_outside_radius": 0,
+              "full_match": 331,
+              "fixed_match": 331,
+              "both_match": 331,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 331
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 130,
+              "actual_matches_stored": 130,
+              "actual_outside_radius": 0,
+              "full_match": 130,
+              "fixed_match": 130,
+              "both_match": 130,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 130
+            },
+            "without_current": {
+              "windows": 130,
+              "actual_matches_stored": 130,
+              "actual_outside_radius": 0,
+              "full_match": 130,
+              "fixed_match": 130,
+              "both_match": 130,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 130
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 47,
+              "actual_matches_stored": 47,
+              "actual_outside_radius": 0,
+              "full_match": 47,
+              "fixed_match": 47,
+              "both_match": 47,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 47
+            },
+            "without_current": {
+              "windows": 47,
+              "actual_matches_stored": 47,
+              "actual_outside_radius": 0,
+              "full_match": 47,
+              "fixed_match": 47,
+              "both_match": 47,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 47
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 130,
+              "actual_matches_stored": 130,
+              "actual_outside_radius": 0,
+              "full_match": 130,
+              "fixed_match": 130,
+              "both_match": 130,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 130
+            },
+            "without_current": {
+              "windows": 130,
+              "actual_matches_stored": 130,
+              "actual_outside_radius": 0,
+              "full_match": 130,
+              "fixed_match": 130,
+              "both_match": 130,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 130
+            }
+          }
+        },
+        "control": {
+          "all": {
+            "bed": {
+              "windows": 507,
+              "actual_matches_stored": 507,
+              "actual_outside_radius": 0,
+              "full_match": 507,
+              "fixed_match": 507,
+              "both_match": 507,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 507
+            },
+            "without_current": {
+              "windows": 507,
+              "actual_matches_stored": 507,
+              "actual_outside_radius": 0,
+              "full_match": 507,
+              "fixed_match": 507,
+              "both_match": 507,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 507
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 329,
+              "actual_matches_stored": 329,
+              "actual_outside_radius": 0,
+              "full_match": 329,
+              "fixed_match": 329,
+              "both_match": 329,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 329
+            },
+            "without_current": {
+              "windows": 329,
+              "actual_matches_stored": 329,
+              "actual_outside_radius": 0,
+              "full_match": 329,
+              "fixed_match": 329,
+              "both_match": 329,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 329
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 148,
+              "actual_matches_stored": 148,
+              "actual_outside_radius": 0,
+              "full_match": 148,
+              "fixed_match": 148,
+              "both_match": 148,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 148
+            },
+            "without_current": {
+              "windows": 148,
+              "actual_matches_stored": 148,
+              "actual_outside_radius": 0,
+              "full_match": 148,
+              "fixed_match": 148,
+              "both_match": 148,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 148
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 30,
+              "actual_matches_stored": 30,
+              "actual_outside_radius": 0,
+              "full_match": 30,
+              "fixed_match": 30,
+              "both_match": 30,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 30
+            },
+            "without_current": {
+              "windows": 30,
+              "actual_matches_stored": 30,
+              "actual_outside_radius": 0,
+              "full_match": 30,
+              "fixed_match": 30,
+              "both_match": 30,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 30
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 148,
+              "actual_matches_stored": 148,
+              "actual_outside_radius": 0,
+              "full_match": 148,
+              "fixed_match": 148,
+              "both_match": 148,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 148
+            },
+            "without_current": {
+              "windows": 148,
+              "actual_matches_stored": 148,
+              "actual_outside_radius": 0,
+              "full_match": 148,
+              "fixed_match": 148,
+              "both_match": 148,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 148
+            }
+          }
+        }
+      }
+    },
+    "pcen160-f1-l2.5-b1.15": {
+      "contexts": {
+        "recording": {
+          "all": {
+            "bed": {
+              "windows": 2014,
+              "actual_matches_stored": 2014,
+              "actual_outside_radius": 0,
+              "full_match": 1000,
+              "fixed_match": 1061,
+              "both_match": 975,
+              "full_only": 25,
+              "fixed_only": 86,
+              "neither": 928,
+              "region_mask_changed": 1339,
+              "fixed_absent": 0,
+              "fixed_zero": 72,
+              "fixed_exact_actual": 358
+            },
+            "without_current": {
+              "windows": 2014,
+              "actual_matches_stored": 2014,
+              "actual_outside_radius": 0,
+              "full_match": 1000,
+              "fixed_match": 1061,
+              "both_match": 975,
+              "full_only": 25,
+              "fixed_only": 86,
+              "neither": 928,
+              "region_mask_changed": 1339,
+              "fixed_absent": 0,
+              "fixed_zero": 72,
+              "fixed_exact_actual": 358
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 1717,
+              "actual_matches_stored": 1717,
+              "actual_outside_radius": 0,
+              "full_match": 814,
+              "fixed_match": 875,
+              "both_match": 795,
+              "full_only": 19,
+              "fixed_only": 80,
+              "neither": 823,
+              "region_mask_changed": 1166,
+              "fixed_absent": 0,
+              "fixed_zero": 60,
+              "fixed_exact_actual": 287
+            },
+            "without_current": {
+              "windows": 1717,
+              "actual_matches_stored": 1717,
+              "actual_outside_radius": 0,
+              "full_match": 814,
+              "fixed_match": 875,
+              "both_match": 795,
+              "full_only": 19,
+              "fixed_only": 80,
+              "neither": 823,
+              "region_mask_changed": 1166,
+              "fixed_absent": 0,
+              "fixed_zero": 60,
+              "fixed_exact_actual": 287
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 279,
+              "actual_matches_stored": 279,
+              "actual_outside_radius": 0,
+              "full_match": 178,
+              "fixed_match": 178,
+              "both_match": 172,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 71
+            },
+            "without_current": {
+              "windows": 279,
+              "actual_matches_stored": 279,
+              "actual_outside_radius": 0,
+              "full_match": 178,
+              "fixed_match": 178,
+              "both_match": 172,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 71
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 18,
+              "actual_matches_stored": 18,
+              "actual_outside_radius": 0,
+              "full_match": 8,
+              "fixed_match": 8,
+              "both_match": 8,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 10,
+              "region_mask_changed": 17,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 18,
+              "actual_matches_stored": 18,
+              "actual_outside_radius": 0,
+              "full_match": 8,
+              "fixed_match": 8,
+              "both_match": 8,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 10,
+              "region_mask_changed": 17,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 279,
+              "actual_matches_stored": 279,
+              "actual_outside_radius": 0,
+              "full_match": 178,
+              "fixed_match": 178,
+              "both_match": 172,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 71
+            },
+            "without_current": {
+              "windows": 279,
+              "actual_matches_stored": 279,
+              "actual_outside_radius": 0,
+              "full_match": 178,
+              "fixed_match": 178,
+              "both_match": 172,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 71
+            }
+          }
+        },
+        "recording_changed_audio": {
+          "all": {
+            "bed": {
+              "windows": 1661,
+              "actual_matches_stored": 1661,
+              "actual_outside_radius": 0,
+              "full_match": 647,
+              "fixed_match": 708,
+              "both_match": 622,
+              "full_only": 25,
+              "fixed_only": 86,
+              "neither": 928,
+              "region_mask_changed": 1339,
+              "fixed_absent": 0,
+              "fixed_zero": 72,
+              "fixed_exact_actual": 5
+            },
+            "without_current": {
+              "windows": 1661,
+              "actual_matches_stored": 1661,
+              "actual_outside_radius": 0,
+              "full_match": 647,
+              "fixed_match": 708,
+              "both_match": 622,
+              "full_only": 25,
+              "fixed_only": 86,
+              "neither": 928,
+              "region_mask_changed": 1339,
+              "fixed_absent": 0,
+              "fixed_zero": 72,
+              "fixed_exact_actual": 5
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 1434,
+              "actual_matches_stored": 1434,
+              "actual_outside_radius": 0,
+              "full_match": 531,
+              "fixed_match": 592,
+              "both_match": 512,
+              "full_only": 19,
+              "fixed_only": 80,
+              "neither": 823,
+              "region_mask_changed": 1166,
+              "fixed_absent": 0,
+              "fixed_zero": 60,
+              "fixed_exact_actual": 4
+            },
+            "without_current": {
+              "windows": 1434,
+              "actual_matches_stored": 1434,
+              "actual_outside_radius": 0,
+              "full_match": 531,
+              "fixed_match": 592,
+              "both_match": 512,
+              "full_only": 19,
+              "fixed_only": 80,
+              "neither": 823,
+              "region_mask_changed": 1166,
+              "fixed_absent": 0,
+              "fixed_zero": 60,
+              "fixed_exact_actual": 4
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 209,
+              "actual_matches_stored": 209,
+              "actual_outside_radius": 0,
+              "full_match": 108,
+              "fixed_match": 108,
+              "both_match": 102,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 1
+            },
+            "without_current": {
+              "windows": 209,
+              "actual_matches_stored": 209,
+              "actual_outside_radius": 0,
+              "full_match": 108,
+              "fixed_match": 108,
+              "both_match": 102,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 1
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 18,
+              "actual_matches_stored": 18,
+              "actual_outside_radius": 0,
+              "full_match": 8,
+              "fixed_match": 8,
+              "both_match": 8,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 10,
+              "region_mask_changed": 17,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 18,
+              "actual_matches_stored": 18,
+              "actual_outside_radius": 0,
+              "full_match": 8,
+              "fixed_match": 8,
+              "both_match": 8,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 10,
+              "region_mask_changed": 17,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 209,
+              "actual_matches_stored": 209,
+              "actual_outside_radius": 0,
+              "full_match": 108,
+              "fixed_match": 108,
+              "both_match": 102,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 1
+            },
+            "without_current": {
+              "windows": 209,
+              "actual_matches_stored": 209,
+              "actual_outside_radius": 0,
+              "full_match": 108,
+              "fixed_match": 108,
+              "both_match": 102,
+              "full_only": 6,
+              "fixed_only": 6,
+              "neither": 95,
+              "region_mask_changed": 156,
+              "fixed_absent": 0,
+              "fixed_zero": 12,
+              "fixed_exact_actual": 1
+            }
+          }
+        },
+        "gap_with_tail": {
+          "all": {
+            "bed": {
+              "windows": 319,
+              "actual_matches_stored": 319,
+              "actual_outside_radius": 0,
+              "full_match": 318,
+              "fixed_match": 319,
+              "both_match": 318,
+              "full_only": 0,
+              "fixed_only": 1,
+              "neither": 0,
+              "region_mask_changed": 20,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 128
+            },
+            "without_current": {
+              "windows": 319,
+              "actual_matches_stored": 319,
+              "actual_outside_radius": 0,
+              "full_match": 319,
+              "fixed_match": 319,
+              "both_match": 319,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 318
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 259,
+              "actual_matches_stored": 259,
+              "actual_outside_radius": 0,
+              "full_match": 258,
+              "fixed_match": 259,
+              "both_match": 258,
+              "full_only": 0,
+              "fixed_only": 1,
+              "neither": 0,
+              "region_mask_changed": 19,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 100
+            },
+            "without_current": {
+              "windows": 259,
+              "actual_matches_stored": 259,
+              "actual_outside_radius": 0,
+              "full_match": 259,
+              "fixed_match": 259,
+              "both_match": 259,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 258
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 60,
+              "actual_matches_stored": 60,
+              "actual_outside_radius": 0,
+              "full_match": 60,
+              "fixed_match": 60,
+              "both_match": 60,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 1,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 28
+            },
+            "without_current": {
+              "windows": 60,
+              "actual_matches_stored": 60,
+              "actual_outside_radius": 0,
+              "full_match": 60,
+              "fixed_match": 60,
+              "both_match": 60,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 60
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 0,
+              "actual_matches_stored": 0,
+              "actual_outside_radius": 0,
+              "full_match": 0,
+              "fixed_match": 0,
+              "both_match": 0,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 0,
+              "actual_matches_stored": 0,
+              "actual_outside_radius": 0,
+              "full_match": 0,
+              "fixed_match": 0,
+              "both_match": 0,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 60,
+              "actual_matches_stored": 60,
+              "actual_outside_radius": 0,
+              "full_match": 60,
+              "fixed_match": 60,
+              "both_match": 60,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 1,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 28
+            },
+            "without_current": {
+              "windows": 60,
+              "actual_matches_stored": 60,
+              "actual_outside_radius": 0,
+              "full_match": 60,
+              "fixed_match": 60,
+              "both_match": 60,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 60
+            }
+          }
+        },
+        "gap_without_tail": {
+          "all": {
+            "bed": {
+              "windows": 1359,
+              "actual_matches_stored": 1359,
+              "actual_outside_radius": 0,
+              "full_match": 1359,
+              "fixed_match": 1359,
+              "both_match": 1359,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1358
+            },
+            "without_current": {
+              "windows": 1359,
+              "actual_matches_stored": 1359,
+              "actual_outside_radius": 0,
+              "full_match": 1359,
+              "fixed_match": 1359,
+              "both_match": 1359,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1358
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 1107,
+              "actual_matches_stored": 1107,
+              "actual_outside_radius": 0,
+              "full_match": 1107,
+              "fixed_match": 1107,
+              "both_match": 1107,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1106
+            },
+            "without_current": {
+              "windows": 1107,
+              "actual_matches_stored": 1107,
+              "actual_outside_radius": 0,
+              "full_match": 1107,
+              "fixed_match": 1107,
+              "both_match": 1107,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1106
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 240,
+              "actual_matches_stored": 240,
+              "actual_outside_radius": 0,
+              "full_match": 240,
+              "fixed_match": 240,
+              "both_match": 240,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 240
+            },
+            "without_current": {
+              "windows": 240,
+              "actual_matches_stored": 240,
+              "actual_outside_radius": 0,
+              "full_match": 240,
+              "fixed_match": 240,
+              "both_match": 240,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 240
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 12,
+              "actual_matches_stored": 12,
+              "actual_outside_radius": 0,
+              "full_match": 12,
+              "fixed_match": 12,
+              "both_match": 12,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 12
+            },
+            "without_current": {
+              "windows": 12,
+              "actual_matches_stored": 12,
+              "actual_outside_radius": 0,
+              "full_match": 12,
+              "fixed_match": 12,
+              "both_match": 12,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 12
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 240,
+              "actual_matches_stored": 240,
+              "actual_outside_radius": 0,
+              "full_match": 240,
+              "fixed_match": 240,
+              "both_match": 240,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 240
+            },
+            "without_current": {
+              "windows": 240,
+              "actual_matches_stored": 240,
+              "actual_outside_radius": 0,
+              "full_match": 240,
+              "fixed_match": 240,
+              "both_match": 240,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 240
+            }
+          }
+        },
+        "control": {
+          "all": {
+            "bed": {
+              "windows": 1422,
+              "actual_matches_stored": 1422,
+              "actual_outside_radius": 0,
+              "full_match": 1422,
+              "fixed_match": 1422,
+              "both_match": 1422,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1415
+            },
+            "without_current": {
+              "windows": 1422,
+              "actual_matches_stored": 1422,
+              "actual_outside_radius": 0,
+              "full_match": 1422,
+              "fixed_match": 1422,
+              "both_match": 1422,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1415
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 1098,
+              "actual_matches_stored": 1098,
+              "actual_outside_radius": 0,
+              "full_match": 1098,
+              "fixed_match": 1098,
+              "both_match": 1098,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1093
+            },
+            "without_current": {
+              "windows": 1098,
+              "actual_matches_stored": 1098,
+              "actual_outside_radius": 0,
+              "full_match": 1098,
+              "fixed_match": 1098,
+              "both_match": 1098,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 1093
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 314,
+              "actual_matches_stored": 314,
+              "actual_outside_radius": 0,
+              "full_match": 314,
+              "fixed_match": 314,
+              "both_match": 314,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 312
+            },
+            "without_current": {
+              "windows": 314,
+              "actual_matches_stored": 314,
+              "actual_outside_radius": 0,
+              "full_match": 314,
+              "fixed_match": 314,
+              "both_match": 314,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 312
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 10,
+              "actual_matches_stored": 10,
+              "actual_outside_radius": 0,
+              "full_match": 10,
+              "fixed_match": 10,
+              "both_match": 10,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 10
+            },
+            "without_current": {
+              "windows": 10,
+              "actual_matches_stored": 10,
+              "actual_outside_radius": 0,
+              "full_match": 10,
+              "fixed_match": 10,
+              "both_match": 10,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 10
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 314,
+              "actual_matches_stored": 314,
+              "actual_outside_radius": 0,
+              "full_match": 314,
+              "fixed_match": 314,
+              "both_match": 314,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 312
+            },
+            "without_current": {
+              "windows": 314,
+              "actual_matches_stored": 314,
+              "actual_outside_radius": 0,
+              "full_match": 314,
+              "fixed_match": 314,
+              "both_match": 314,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 312
+            }
+          }
+        }
+      }
+    },
+    "quiet160-f0-l3.5-b1.5": {
+      "contexts": {
+        "recording": {
+          "all": {
+            "bed": {
+              "windows": 1213,
+              "actual_matches_stored": 1213,
+              "actual_outside_radius": 0,
+              "full_match": 330,
+              "fixed_match": 374,
+              "both_match": 315,
+              "full_only": 15,
+              "fixed_only": 59,
+              "neither": 824,
+              "region_mask_changed": 1025,
+              "fixed_absent": 0,
+              "fixed_zero": 7,
+              "fixed_exact_actual": 78
+            },
+            "without_current": {
+              "windows": 1213,
+              "actual_matches_stored": 1213,
+              "actual_outside_radius": 0,
+              "full_match": 330,
+              "fixed_match": 374,
+              "both_match": 315,
+              "full_only": 15,
+              "fixed_only": 59,
+              "neither": 824,
+              "region_mask_changed": 1025,
+              "fixed_absent": 0,
+              "fixed_zero": 7,
+              "fixed_exact_actual": 78
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 902,
+              "actual_matches_stored": 902,
+              "actual_outside_radius": 0,
+              "full_match": 201,
+              "fixed_match": 242,
+              "both_match": 189,
+              "full_only": 12,
+              "fixed_only": 53,
+              "neither": 648,
+              "region_mask_changed": 778,
+              "fixed_absent": 0,
+              "fixed_zero": 6,
+              "fixed_exact_actual": 49
+            },
+            "without_current": {
+              "windows": 902,
+              "actual_matches_stored": 902,
+              "actual_outside_radius": 0,
+              "full_match": 201,
+              "fixed_match": 242,
+              "both_match": 189,
+              "full_only": 12,
+              "fixed_only": 53,
+              "neither": 648,
+              "region_mask_changed": 778,
+              "fixed_absent": 0,
+              "fixed_zero": 6,
+              "fixed_exact_actual": 49
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 221,
+              "actual_matches_stored": 221,
+              "actual_outside_radius": 0,
+              "full_match": 91,
+              "fixed_match": 93,
+              "both_match": 90,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 20
+            },
+            "without_current": {
+              "windows": 221,
+              "actual_matches_stored": 221,
+              "actual_outside_radius": 0,
+              "full_match": 91,
+              "fixed_match": 93,
+              "both_match": 90,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 20
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 90,
+              "actual_matches_stored": 90,
+              "actual_outside_radius": 0,
+              "full_match": 38,
+              "fixed_match": 39,
+              "both_match": 36,
+              "full_only": 2,
+              "fixed_only": 3,
+              "neither": 49,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 9
+            },
+            "without_current": {
+              "windows": 90,
+              "actual_matches_stored": 90,
+              "actual_outside_radius": 0,
+              "full_match": 38,
+              "fixed_match": 39,
+              "both_match": 36,
+              "full_only": 2,
+              "fixed_only": 3,
+              "neither": 49,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 9
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 221,
+              "actual_matches_stored": 221,
+              "actual_outside_radius": 0,
+              "full_match": 91,
+              "fixed_match": 93,
+              "both_match": 90,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 20
+            },
+            "without_current": {
+              "windows": 221,
+              "actual_matches_stored": 221,
+              "actual_outside_radius": 0,
+              "full_match": 91,
+              "fixed_match": 93,
+              "both_match": 90,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 20
+            }
+          }
+        },
+        "recording_changed_audio": {
+          "all": {
+            "bed": {
+              "windows": 1137,
+              "actual_matches_stored": 1137,
+              "actual_outside_radius": 0,
+              "full_match": 254,
+              "fixed_match": 298,
+              "both_match": 239,
+              "full_only": 15,
+              "fixed_only": 59,
+              "neither": 824,
+              "region_mask_changed": 1025,
+              "fixed_absent": 0,
+              "fixed_zero": 7,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 1137,
+              "actual_matches_stored": 1137,
+              "actual_outside_radius": 0,
+              "full_match": 254,
+              "fixed_match": 298,
+              "both_match": 239,
+              "full_only": 15,
+              "fixed_only": 59,
+              "neither": 824,
+              "region_mask_changed": 1025,
+              "fixed_absent": 0,
+              "fixed_zero": 7,
+              "fixed_exact_actual": 2
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 853,
+              "actual_matches_stored": 853,
+              "actual_outside_radius": 0,
+              "full_match": 152,
+              "fixed_match": 193,
+              "both_match": 140,
+              "full_only": 12,
+              "fixed_only": 53,
+              "neither": 648,
+              "region_mask_changed": 778,
+              "fixed_absent": 0,
+              "fixed_zero": 6,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 853,
+              "actual_matches_stored": 853,
+              "actual_outside_radius": 0,
+              "full_match": 152,
+              "fixed_match": 193,
+              "both_match": 140,
+              "full_only": 12,
+              "fixed_only": 53,
+              "neither": 648,
+              "region_mask_changed": 778,
+              "fixed_absent": 0,
+              "fixed_zero": 6,
+              "fixed_exact_actual": 0
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 203,
+              "actual_matches_stored": 203,
+              "actual_outside_radius": 0,
+              "full_match": 73,
+              "fixed_match": 75,
+              "both_match": 72,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 203,
+              "actual_matches_stored": 203,
+              "actual_outside_radius": 0,
+              "full_match": 73,
+              "fixed_match": 75,
+              "both_match": 72,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 2
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 81,
+              "actual_matches_stored": 81,
+              "actual_outside_radius": 0,
+              "full_match": 29,
+              "fixed_match": 30,
+              "both_match": 27,
+              "full_only": 2,
+              "fixed_only": 3,
+              "neither": 49,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            },
+            "without_current": {
+              "windows": 81,
+              "actual_matches_stored": 81,
+              "actual_outside_radius": 0,
+              "full_match": 29,
+              "fixed_match": 30,
+              "both_match": 27,
+              "full_only": 2,
+              "fixed_only": 3,
+              "neither": 49,
+              "region_mask_changed": 68,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 0
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 203,
+              "actual_matches_stored": 203,
+              "actual_outside_radius": 0,
+              "full_match": 73,
+              "fixed_match": 75,
+              "both_match": 72,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 2
+            },
+            "without_current": {
+              "windows": 203,
+              "actual_matches_stored": 203,
+              "actual_outside_radius": 0,
+              "full_match": 73,
+              "fixed_match": 75,
+              "both_match": 72,
+              "full_only": 1,
+              "fixed_only": 3,
+              "neither": 127,
+              "region_mask_changed": 179,
+              "fixed_absent": 0,
+              "fixed_zero": 1,
+              "fixed_exact_actual": 2
+            }
+          }
+        },
+        "gap_with_tail": {
+          "all": {
+            "bed": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 20
+            },
+            "without_current": {
+              "windows": 74,
+              "actual_matches_stored": 74,
+              "actual_outside_radius": 0,
+              "full_match": 74,
+              "fixed_match": 74,
+              "both_match": 74,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 74
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 45,
+              "actual_matches_stored": 45,
+              "actual_outside_radius": 0,
+              "full_match": 45,
+              "fixed_match": 45,
+              "both_match": 45,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 9
+            },
+            "without_current": {
+              "windows": 45,
+              "actual_matches_stored": 45,
+              "actual_outside_radius": 0,
+              "full_match": 45,
+              "fixed_match": 45,
+              "both_match": 45,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 45
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 24,
+              "actual_matches_stored": 24,
+              "actual_outside_radius": 0,
+              "full_match": 24,
+              "fixed_match": 24,
+              "both_match": 24,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            },
+            "without_current": {
+              "windows": 24,
+              "actual_matches_stored": 24,
+              "actual_outside_radius": 0,
+              "full_match": 24,
+              "fixed_match": 24,
+              "both_match": 24,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 24
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 5,
+              "actual_matches_stored": 5,
+              "actual_outside_radius": 0,
+              "full_match": 5,
+              "fixed_match": 5,
+              "both_match": 5,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            },
+            "without_current": {
+              "windows": 5,
+              "actual_matches_stored": 5,
+              "actual_outside_radius": 0,
+              "full_match": 5,
+              "fixed_match": 5,
+              "both_match": 5,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 5
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 24,
+              "actual_matches_stored": 24,
+              "actual_outside_radius": 0,
+              "full_match": 24,
+              "fixed_match": 24,
+              "both_match": 24,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 6
+            },
+            "without_current": {
+              "windows": 24,
+              "actual_matches_stored": 24,
+              "actual_outside_radius": 0,
+              "full_match": 24,
+              "fixed_match": 24,
+              "both_match": 24,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 24
+            }
+          }
+        },
+        "gap_without_tail": {
+          "all": {
+            "bed": {
+              "windows": 542,
+              "actual_matches_stored": 542,
+              "actual_outside_radius": 0,
+              "full_match": 542,
+              "fixed_match": 542,
+              "both_match": 542,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 542
+            },
+            "without_current": {
+              "windows": 542,
+              "actual_matches_stored": 542,
+              "actual_outside_radius": 0,
+              "full_match": 542,
+              "fixed_match": 542,
+              "both_match": 542,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 542
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 301,
+              "actual_matches_stored": 301,
+              "actual_outside_radius": 0,
+              "full_match": 301,
+              "fixed_match": 301,
+              "both_match": 301,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 301
+            },
+            "without_current": {
+              "windows": 301,
+              "actual_matches_stored": 301,
+              "actual_outside_radius": 0,
+              "full_match": 301,
+              "fixed_match": 301,
+              "both_match": 301,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 301
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 112,
+              "actual_matches_stored": 112,
+              "actual_outside_radius": 0,
+              "full_match": 112,
+              "fixed_match": 112,
+              "both_match": 112,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            },
+            "without_current": {
+              "windows": 112,
+              "actual_matches_stored": 112,
+              "actual_outside_radius": 0,
+              "full_match": 112,
+              "fixed_match": 112,
+              "both_match": 112,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 129,
+              "actual_matches_stored": 129,
+              "actual_outside_radius": 0,
+              "full_match": 129,
+              "fixed_match": 129,
+              "both_match": 129,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 129
+            },
+            "without_current": {
+              "windows": 129,
+              "actual_matches_stored": 129,
+              "actual_outside_radius": 0,
+              "full_match": 129,
+              "fixed_match": 129,
+              "both_match": 129,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 129
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 112,
+              "actual_matches_stored": 112,
+              "actual_outside_radius": 0,
+              "full_match": 112,
+              "fixed_match": 112,
+              "both_match": 112,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            },
+            "without_current": {
+              "windows": 112,
+              "actual_matches_stored": 112,
+              "actual_outside_radius": 0,
+              "full_match": 112,
+              "fixed_match": 112,
+              "both_match": 112,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 112
+            }
+          }
+        },
+        "control": {
+          "all": {
+            "bed": {
+              "windows": 469,
+              "actual_matches_stored": 469,
+              "actual_outside_radius": 0,
+              "full_match": 469,
+              "fixed_match": 469,
+              "both_match": 469,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 469
+            },
+            "without_current": {
+              "windows": 469,
+              "actual_matches_stored": 469,
+              "actual_outside_radius": 0,
+              "full_match": 469,
+              "fixed_match": 469,
+              "both_match": 469,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 469
+            }
+          },
+          "birth": {
+            "bed": {
+              "windows": 267,
+              "actual_matches_stored": 267,
+              "actual_outside_radius": 0,
+              "full_match": 267,
+              "fixed_match": 267,
+              "both_match": 267,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 267
+            },
+            "without_current": {
+              "windows": 267,
+              "actual_matches_stored": 267,
+              "actual_outside_radius": 0,
+              "full_match": 267,
+              "fixed_match": 267,
+              "both_match": 267,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 267
+            }
+          },
+          "confirmation": {
+            "bed": {
+              "windows": 121,
+              "actual_matches_stored": 121,
+              "actual_outside_radius": 0,
+              "full_match": 121,
+              "fixed_match": 121,
+              "both_match": 121,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 121
+            },
+            "without_current": {
+              "windows": 121,
+              "actual_matches_stored": 121,
+              "actual_outside_radius": 0,
+              "full_match": 121,
+              "fixed_match": 121,
+              "both_match": 121,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 121
+            }
+          },
+          "adjacent": {
+            "bed": {
+              "windows": 81,
+              "actual_matches_stored": 81,
+              "actual_outside_radius": 0,
+              "full_match": 81,
+              "fixed_match": 81,
+              "both_match": 81,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 81
+            },
+            "without_current": {
+              "windows": 81,
+              "actual_matches_stored": 81,
+              "actual_outside_radius": 0,
+              "full_match": 81,
+              "fixed_match": 81,
+              "both_match": 81,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 81
+            }
+          },
+          "admission": {
+            "bed": {
+              "windows": 121,
+              "actual_matches_stored": 121,
+              "actual_outside_radius": 0,
+              "full_match": 121,
+              "fixed_match": 121,
+              "both_match": 121,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 121
+            },
+            "without_current": {
+              "windows": 121,
+              "actual_matches_stored": 121,
+              "actual_outside_radius": 0,
+              "full_match": 121,
+              "fixed_match": 121,
+              "both_match": 121,
+              "full_only": 0,
+              "fixed_only": 0,
+              "neither": 0,
+              "region_mask_changed": 0,
+              "fixed_absent": 0,
+              "fixed_zero": 0,
+              "fixed_exact_actual": 121
+            }
+          }
+        }
+      }
+    }
+  }
+}

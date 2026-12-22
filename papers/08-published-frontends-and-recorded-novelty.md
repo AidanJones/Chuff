@@ -315,12 +315,35 @@ The untuned raw PCEN default yields 12.00% strict identity and 3.50 control
 commitments; fewer commitments alone do not make it a preferable learner.
 No evaluation result triggers retuning or a relaxed feasibility criterion.
 
+## MCRA onset-to-repeat drift diagnostic
+
+Beads `ch-6w4.7.4` followed the raw/relative MCRA repeat failure on already
+observed inputs without changing the archived methods. Using the frozen
+evaluation rows, provenance admissions, feature-dependence probes and a
+state trace on two observed seeds (2900–2901, both MCRA configurations and all
+six suites), the diagnostic reproduces 96.5% episode detection but only 4.5%
+raw and 2.25% relative strict repeat identity (12.25%/10.25% admission-label
+repeat identity; 81.5%/69.5% wrong identity) and 58.7% background attention.
+Across 454 raw and 714 relative admissions, 269/444 are background-to-
+background and 323/496 births occur in no-tail gaps. Stored feature hashes
+never changed from birth to admission, yet every admission observation
+differed from the stored vector: mean distance to stored was ~0 at birth,
+.089/.105 at confirmation, and .102/.130 on later candidate observations
+(maximum .180 at the match radius). Traced per-window noise estimate changes
+averaged ~3.7 dB and presence .48; smooth/noise was only ~3.7 dB in detected
+windows (5.3 dB first occurrence, 4.0 dB repeats), while feature norms stayed
+1. The pattern points to long-source noise absorption plus region/feature
+representation drift and background birth provenance rather than a global
+normalisation or initialization failure. Evidence is preserved in
+`results/masked-events/mcra-drift-diagnostic/`; any revised estimator needs a
+fresh frozen source split.
+
 ## Remaining scope
 
-The frozen comparison is tracked in Beads ch-6w4.7.2. The resulting priorities
-are candidate birth/admission provenance (ch-6w4.10.7), continuous STFT
-framing (ch-6w4.7.3), and MCRA noise/feature-state drift diagnostics
-(ch-6w4.7.4). The latter must distinguish sustained-source noise absorption,
+The frozen comparison is recorded under Beads ch-6w4.7.2. The resulting
+priorities were completed: candidate birth/admission provenance
+(ch-6w4.10.7), continuous STFT framing (ch-6w4.7.3), and MCRA
+noise/feature-state drift diagnostics (ch-6w4.7.4). The latter must distinguish sustained-source noise absorption,
 initialization and representation drift from a presumed implementation
 failure. Existing observed recordings can support diagnosis; revised methods
 require a new frozen source split for evaluation.
@@ -328,16 +351,17 @@ require a new frozen source split for evaluation.
 The provenance and feature-removal diagnostics are now documented in
 [paper 09](09-candidate-birth-and-admission-labels.md) and
 [paper 10](10-selected-features-and-background-reproducibility.md). A separate
-`ContinuousSTFT` v1 primitive (ch-6w4.7.3.1) now matches one-shot complex
+`ContinuousSTFT` v1 primitive (ch-6w4.7.3.1) matches one-shot complex
 spectra under arbitrary chunking and recovers a boundary-impulse frame
-omitted by separate clips. This establishes framing behavior only. Its
-explicit sample ownership and unpadded tail accounting are documented in
-`python/src/chuff_mpu/STREAMING_STFT.md`. Learner integration and decision
-timing remain ch-6w4.7.3.2; the frozen comparison above still uses clip framing.
+omitted by separate clips. Its explicit sample ownership and unpadded tail
+accounting are documented in `python/src/chuff_mpu/STREAMING_STFT.md`.
+Learner integration and decision timing were subsequently completed under
+ch-6w4.7.3.2; the frozen comparison above used clip framing.
 
-Active-support calibration without cropping remains ch-6w4.1.4; broader
-categories and more original recordings remain ch-6w4.1.3. Importance and
-one-off relevance learning remain ch-6w4.3. These methods can emphasize
+Active-support calibration without cropping was completed under ch-6w4.1.4
+(papers 07 and 10); broader categories and more original recordings were added
+under ch-6w4.1.3. Importance and one-off relevance learning were evaluated
+under ch-6w4.3 (paper 15). These methods can emphasize
 spectral change without establishing that a learned sound matters to the
 robot. Neither recording replay nor source exclusion supplies semantic
 relevance labels. Physical capture and cue-echo validation still require

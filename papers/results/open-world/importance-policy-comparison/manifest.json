@@ -1,0 +1,43 @@
+{
+  "schema": "chuff.importance-policy-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/importance_policy_experiment.py": "bf0a0ce4839440e5529c4413e1f1a1a4f5e6bf9bb89ec76b182b702c92ac1a22",
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/context_replication.py": "ced6efce8f3037e65bc591b6552a46702045f535858ddc975e454258031e6c1c",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "2e0122fd5e516ea685e0d409c2d7ef97fbb3e8c515a5b165ee8f4de336e99fcd"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "c7e00346837db3b9e08d933ed7670a94a38fafeb54a17e50acefaf779799fa61",
+    "summary.json": "c2ab5d05ecc0aad19cb752e10b763181dd76775e1f0f835bc3c6681247b925aa",
+    "report.json": "0141f7c83009c953b1a73f0079b1e6770129cfce2dc1b62d5ea619eaf0eceb7b",
+    "report.md": "e07f29a412024e16ae7c9723cd02d272e7ec2ed78630b1091d647e5f8af985eb"
+  },
+  "seeds": [
+    7500,
+    7501,
+    7502,
+    7503,
+    7504,
+    7505,
+    7506,
+    7507,
+    7508,
+    7509
+  ],
+  "conditions": [
+    "unchanged",
+    "recurring_useful",
+    "recurring_nuisance",
+    "random_distractors",
+    "one_off_foreground"
+  ],
+  "policies": [
+    "recurrence",
+    "learning_progress",
+    "learning_progress_importance"
+  ]
+}

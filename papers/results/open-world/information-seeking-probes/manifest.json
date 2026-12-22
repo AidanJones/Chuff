@@ -1,0 +1,39 @@
+{
+  "schema": "chuff.information-seeking-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/information_seeking_probes.py": "2f2854a9d65b11fecce04886990e8cb43112f76ed4651a068908dcc91f661ac5",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "5e847854a92726a505d251071a65fdae9eda91720beaf587bd201e1ecbd337b7"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "4faa4eed90a871c07429e5a05e2414308bc48d97dff6e5acf42c51b6595c201c",
+    "summary.json": "2f6349877861d61f3e2e8329ed2b2e3bfc2fdf69741fa209cf9af733a480f4a8",
+    "report.json": "a33b96e69992e8be36beb18518b6c22a49c5528e0d48f23766947441f0260103",
+    "report.md": "5e09d2d9992fa938d31d4c6a70d468ab8f7355bd5ca3511ebd82712522004579"
+  },
+  "seeds": [
+    5500,
+    5501,
+    5502,
+    5503,
+    5504,
+    5505,
+    5506,
+    5507,
+    5508,
+    5509
+  ],
+  "conditions": [
+    "stable",
+    "partner_change",
+    "echo_change"
+  ],
+  "policies": [
+    "passive",
+    "random_probe",
+    "hypothesis_directed"
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "schema": "chuff.mcra-drift-report.v1",
+  "scope": "Observed-data diagnostic; no revised method or new evaluation claim",
+  "input_hashes": {
+    "published-evaluation/observations.jsonl.gz": "3ff2bd364b04b8bb340e570e1350391f434cd9b8030a44e9b948ce854b4ab8cb",
+    "published-provenance/admissions.json": "c50b7d0b3e2cc0a9a5e20a195c4246a0df6680763f317b55e32c716a50c49cfd",
+    "published-feature-dependence/probes.jsonl.gz": "20d4af7044c06c54662f730d2d5b2c04d948eb9b30638ce7e45d59522fc12f41",
+    "published-evaluation/input/protocol.json": "1658ef9621f13a155bce9d5078988a2d37a0f2df8290c2cb1afeabd186647c41"
+  },
+  "modes": {
+    "mcra128-f0-l3.5-b1.5": {
+      "episode_metrics": {
+        "windows": 12600,
+        "background_windows": 8600,
+        "background_attention": 5047,
+        "background_admissions": 314,
+        "background_with_room_tail": 800,
+        "room_tail_attention": 668,
+        "background_without_room_tail": 7800,
+        "no_room_tail_attention": 4379,
+        "episodes": 800,
+        "eligible_repeat_episodes": 400,
+        "detected_episodes": 772,
+        "correct_repeat_episodes": 49,
+        "source_dependent_repeat_episodes": 20,
+        "deletion_correct_repeat_episodes": 48,
+        "deletion_attention_episodes": 794,
+        "wrong_repeat_episodes": 326,
+        "wrong_only_repeat_episodes": 300,
+        "first_episode_novel_attention": 137,
+        "distinct_recordings": 200,
+        "admitted_recordings": 102,
+        "strict_episode_exclusion_hits": 18
+      },
+      "rates": {
+        "episode_detection": 0.965,
+        "repeat_identity": 0.1225,
+        "source_dependent_repeat": 0.05,
+        "deletion_repeat_identity": 0.12,
+        "deletion_attention": 0.9925,
+        "wrong_repeat_identity": 0.815,
+        "strict_episode_exclusion": 0.045,
+        "background_attention": 0.5868604651162791,
+        "first_episode_novel_attention": 0.685
+      },
+      "by_occurrence": {
+        "1": {
+          "windows": 1000,
+          "detected_windows": 485,
+          "episodes": 200,
+          "episodes_detected": 181
+        },
+        "2": {
+          "windows": 1000,
+          "detected_windows": 524,
+          "episodes": 200,
+          "episodes_detected": 194
+        },
+        "3": {
+          "windows": 1000,
+          "detected_windows": 557,
+          "episodes": 200,
+          "episodes_detected": 199
+        },
+        "4": {
+          "windows": 1000,
+          "detected_windows": 546,
+          "episodes": 200,
+          "episodes_detected": 198
+        }
+      },
+      "region_duration_s": {
+        "mean": 0.5181695767565302,
+        "median": 0.512,
+        "count": 7159
+      }
+    },
+    "mcra128-f1-l3.5-b1.5": {
+      "episode_metrics": {
+        "windows": 12600,
+        "background_windows": 8600,
+        "background_attention": 5047,
+        "background_admissions": 538,
+        "background_with_room_tail": 800,
+        "room_tail_attention": 668,
+        "background_without_room_tail": 7800,
+        "no_room_tail_attention": 4379,
+        "episodes": 800,
+        "eligible_repeat_episodes": 400,
+        "detected_episodes": 772,
+        "correct_repeat_episodes": 41,
+        "source_dependent_repeat_episodes": 12,
+        "deletion_correct_repeat_episodes": 42,
+        "deletion_attention_episodes": 794,
+        "wrong_repeat_episodes": 278,
+        "wrong_only_repeat_episodes": 256,
+        "first_episode_novel_attention": 164,
+        "distinct_recordings": 200,
+        "admitted_recordings": 121,
+        "strict_episode_exclusion_hits": 9
+      },
+      "rates": {
+        "episode_detection": 0.965,
+        "repeat_identity": 0.1025,
+        "source_dependent_repeat": 0.03,
+        "deletion_repeat_identity": 0.105,
+        "deletion_attention": 0.9925,
+        "wrong_repeat_identity": 0.695,
+        "strict_episode_exclusion": 0.0225,
+        "background_attention": 0.5868604651162791,
+        "first_episode_novel_attention": 0.82
+      },
+      "by_occurrence": {
+        "1": {
+          "windows": 1000,
+          "detected_windows": 485,
+          "episodes": 200,
+          "episodes_detected": 181
+        },
+        "2": {
+          "windows": 1000,
+          "detected_windows": 524,
+          "episodes": 200,
+          "episodes_detected": 194
+        },
+        "3": {
+          "windows": 1000,
+          "detected_windows": 557,
+          "episodes": 200,
+          "episodes_detected": 199
+        },
+        "4": {
+          "windows": 1000,
+          "detected_windows": 546,
+          "episodes": 200,
+          "episodes_detected": 198
+        }
+      },
+      "region_duration_s": {
+        "mean": 0.5181695767565302,
+        "median": 0.512,
+        "count": 7159
+      }
+    },
+    "quiet160-f0-l3.5-b1.5": {
+      "episode_metrics": {
+        "windows": 12600,
+        "background_windows": 8600,
+        "background_attention": 6577,
+        "background_admissions": 257,
+        "background_with_room_tail": 800,
+        "room_tail_attention": 619,
+        "background_without_room_tail": 7800,
+        "no_room_tail_attention": 5958,
+        "episodes": 800,
+        "eligible_repeat_episodes": 400,
+        "detected_episodes": 798,
+        "correct_repeat_episodes": 142,
+        "source_dependent_repeat_episodes": 95,
+        "deletion_correct_repeat_episodes": 58,
+        "deletion_attention_episodes": 796,
+        "wrong_repeat_episodes": 365,
+        "wrong_only_repeat_episodes": 244,
+        "first_episode_novel_attention": 177,
+        "distinct_recordings": 200,
+        "admitted_recordings": 143,
+        "strict_episode_exclusion_hits": 85
+      },
+      "rates": {
+        "episode_detection": 0.9975,
+        "repeat_identity": 0.355,
+        "source_dependent_repeat": 0.2375,
+        "deletion_repeat_identity": 0.145,
+        "deletion_attention": 0.995,
+        "wrong_repeat_identity": 0.9125,
+        "strict_episode_exclusion": 0.2125,
+        "background_attention": 0.7647674418604651,
+        "first_episode_novel_attention": 0.885
+      },
+      "by_occurrence": {
+        "1": {
+          "windows": 1000,
+          "detected_windows": 849,
+          "episodes": 200,
+          "episodes_detected": 200
+        },
+        "2": {
+          "windows": 1000,
+          "detected_windows": 872,
+          "episodes": 200,
+          "episodes_detected": 200
+        },
+        "3": {
+          "windows": 1000,
+          "detected_windows": 879,
+          "episodes": 200,
+          "episodes_detected": 200
+        },
+        "4": {
+          "windows": 1000,
+          "detected_windows": 858,
+          "episodes": 200,
+          "episodes_detected": 198
+        }
+      },
+      "region_duration_s": {
+        "mean": 0.4133203786746388,
+        "median": 0.412,
+        "count": 10035
+      }
+    }
+  },
+  "provenance": {
+    "mcra128-f0-l3.5-b1.5": {
+      "admissions": 454,
+      "transitions": {
+        "background_to_background": 269,
+        "same_recording": 31,
+        "background_to_foreground": 75,
+        "foreground_to_background": 45,
+        "different_recording": 34
+      },
+      "birth_contexts": {
+        "gap_no_tail": 323,
+        "recording": 110,
+        "gap_tail": 21
+      },
+      "admission_contexts": {
+        "gap_no_tail": 278,
+        "gap_tail": 36,
+        "recording": 140
+      },
+      "identity_feature_changed_birth_to_stored": 0,
+      "admission_feature_differs_from_stored": 454
+    },
+    "mcra128-f1-l3.5-b1.5": {
+      "admissions": 714,
+      "transitions": {
+        "background_to_background": 444,
+        "background_to_foreground": 97,
+        "foreground_to_background": 94,
+        "different_recording": 48,
+        "same_recording": 31
+      },
+      "birth_contexts": {
+        "gap_no_tail": 496,
+        "gap_tail": 45,
+        "recording": 173
+      },
+      "admission_contexts": {
+        "gap_no_tail": 487,
+        "recording": 176,
+        "gap_tail": 51
+      },
+      "identity_feature_changed_birth_to_stored": 0,
+      "admission_feature_differs_from_stored": 714
+    }
+  },
+  "feature_drift": {
+    "mcra128-f0-l3.5-b1.5": {
+      "stages": {
+        "birth": {
+          "windows": 1337,
+          "actual_matches": 1337,
+          "exact_actual_feature": 1337,
+          "distance_to_stored": {
+            "mean": 9.763214065677297e-09,
+            "median": 0.0,
+            "max": 1.1920928955078125e-07
+          },
+          "region_changed_after_removal": 380
+        },
+        "confirmation": {
+          "windows": 454,
+          "actual_matches": 454,
+          "exact_actual_feature": 454,
+          "distance_to_stored": {
+            "mean": 0.08867770197107928,
+            "median": 0.08573827147483826,
+            "max": 0.17994272708892822
+          },
+          "region_changed_after_removal": 65
+        },
+        "admission": {
+          "windows": 454,
+          "actual_matches": 454,
+          "exact_actual_feature": 454,
+          "distance_to_stored": {
+            "mean": 0.08867770197107928,
+            "median": 0.08573827147483826,
+            "max": 0.17994272708892822
+          },
+          "region_changed_after_removal": 65
+        },
+        "later": {
+          "windows": 110,
+          "actual_matches": 110,
+          "exact_actual_feature": 110,
+          "distance_to_stored": {
+            "mean": 0.1021546949039806,
+            "median": 0.08667659759521484,
+            "max": 0.17995434999465942
+          },
+          "region_changed_after_removal": 20
+        }
+      },
+      "contexts": {
+        "gap_no_tail": 1015,
+        "gap_tail": 110,
+        "recording": 776
+      },
+      "occurrences": {
+        "1": 256,
+        "2": 170,
+        "3": 168,
+        "4": 182
+      }
+    },
+    "mcra128-f1-l3.5-b1.5": {
+      "stages": {
+        "birth": {
+          "windows": 2679,
+          "actual_matches": 2679,
+          "exact_actual_feature": 2679,
+          "distance_to_stored": {
+            "mean": 8.143075769986177e-09,
+            "median": 0.0,
+            "max": 1.1920928955078125e-07
+          },
+          "region_changed_after_removal": 571
+        },
+        "confirmation": {
+          "windows": 714,
+          "actual_matches": 714,
+          "exact_actual_feature": 714,
+          "distance_to_stored": {
+            "mean": 0.10490324325254317,
+            "median": 0.11758497357368469,
+            "max": 0.1798134446144104
+          },
+          "region_changed_after_removal": 66
+        },
+        "admission": {
+          "windows": 714,
+          "actual_matches": 714,
+          "exact_actual_feature": 714,
+          "distance_to_stored": {
+            "mean": 0.10490324325254317,
+            "median": 0.11758497357368469,
+            "max": 0.1798134446144104
+          },
+          "region_changed_after_removal": 66
+        },
+        "later": {
+          "windows": 98,
+          "actual_matches": 98,
+          "exact_actual_feature": 98,
+          "distance_to_stored": {
+            "mean": 0.12992061522542214,
+            "median": 0.127634197473526,
+            "max": 0.1798287034034729
+          },
+          "region_changed_after_removal": 15
+        }
+      },
+      "contexts": {
+        "gap_no_tail": 1971,
+        "recording": 1213,
+        "gap_tail": 307
+      },
+      "occurrences": {
+        "1": 349,
+        "2": 300,
+        "3": 286,
+        "4": 278
+      }
+    }
+  },
+  "state_trace": {
+    "mcra128-f0-l3.5-b1.5": {
+      "all": {
+        "windows": 2520,
+        "detected": 1454,
+        "noise_mean_db": -82.14046775143831,
+        "noise_change_db": 3.7139129441510397,
+        "presence_mean": 0.4750573334834811,
+        "smooth_over_noise_mean_db": 3.66143586646487,
+        "feature_norm_mean": 0.9999999927851324,
+        "region_duration_s": 0.5049243466299862
+      },
+      "episode_occurrence_1": {
+        "windows": 200,
+        "detected": 95,
+        "noise_mean_db": -81.02577622938577,
+        "noise_change_db": 3.3577531086156727,
+        "presence_mean": 0.5447591918995768,
+        "smooth_over_noise_mean_db": 5.276098592797953,
+        "feature_norm_mean": 0.9999999918435749,
+        "region_duration_s": 0.4870736842105263
+      },
+      "episode_occurrence_2_plus": {
+        "windows": 600,
+        "detected": 323,
+        "noise_mean_db": -81.50893601819556,
+        "noise_change_db": 3.5253228574111093,
+        "presence_mean": 0.49478091020300574,
+        "smooth_over_noise_mean_db": 3.989447222682821,
+        "feature_norm_mean": 0.9999999944639649,
+        "region_duration_s": 0.5243591331269349
+      },
+      "background": {
+        "windows": 1720,
+        "detected": 1036,
+        "noise_mean_db": -82.49038481211049,
+        "noise_change_db": 3.821867287916279,
+        "presence_mean": 0.46007214876549635,
+        "smooth_over_noise_mean_db": 3.3592618205361564,
+        "feature_norm_mean": 0.9999999923480524,
+        "region_duration_s": 0.5005019305019305
+      },
+      "control": {
+        "windows": 840,
+        "detected": 488,
+        "noise_mean_db": -82.40651817709305,
+        "noise_change_db": 3.7440382798516243,
+        "presence_mean": 0.4732103483158074,
+        "smooth_over_noise_mean_db": 3.6505513465752744,
+        "feature_norm_mean": 0.9999999921829974,
+        "region_duration_s": 0.4998032786885246
+      }
+    },
+    "mcra128-f1-l3.5-b1.5": {
+      "all": {
+        "windows": 2520,
+        "detected": 1454,
+        "noise_mean_db": -82.14046775143831,
+        "noise_change_db": 3.7139129441510397,
+        "presence_mean": 0.4750573334834811,
+        "smooth_over_noise_mean_db": 3.66143586646487,
+        "feature_norm_mean": 0.9999999927031453,
+        "region_duration_s": 0.5049243466299862
+      },
+      "episode_occurrence_1": {
+        "windows": 200,
+        "detected": 95,
+        "noise_mean_db": -81.02577622938577,
+        "noise_change_db": 3.3577531086156727,
+        "presence_mean": 0.5447591918995768,
+        "smooth_over_noise_mean_db": 5.276098592797953,
+        "feature_norm_mean": 0.9999999956080788,
+        "region_duration_s": 0.4870736842105263
+      },
+      "episode_occurrence_2_plus": {
+        "windows": 600,
+        "detected": 323,
+        "noise_mean_db": -81.50893601819556,
+        "noise_change_db": 3.5253228574111093,
+        "presence_mean": 0.49478091020300574,
+        "smooth_over_noise_mean_db": 3.989447222682821,
+        "feature_norm_mean": 0.9999999915114128,
+        "region_duration_s": 0.5243591331269349
+      },
+      "background": {
+        "windows": 1720,
+        "detected": 1036,
+        "noise_mean_db": -82.49038481211049,
+        "noise_change_db": 3.821867287916279,
+        "presence_mean": 0.46007214876549635,
+        "smooth_over_noise_mean_db": 3.3592618205361564,
+        "feature_norm_mean": 0.9999999928083199,
+        "region_duration_s": 0.5005019305019305
+      },
+      "control": {
+        "windows": 840,
+        "detected": 488,
+        "noise_mean_db": -82.40651817709305,
+        "noise_change_db": 3.7440382798516243,
+        "presence_mean": 0.4732103483158074,
+        "smooth_over_noise_mean_db": 3.6505513465752744,
+        "feature_norm_mean": 0.9999999931601228,
+        "region_duration_s": 0.4998032786885246
+      }
+    }
+  },
+  "trace_seeds": [
+    2900,
+    2901
+  ],
+  "trace_suites": [
+    "recorded/0/positive",
+    "recorded/-6/positive",
+    "modulated/0/positive",
+    "modulated/-6/positive",
+    "recorded/0/control",
+    "modulated/0/control"
+  ],
+  "trace_rows": 5040
+}

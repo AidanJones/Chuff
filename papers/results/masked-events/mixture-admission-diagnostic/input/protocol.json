@@ -1,0 +1,33 @@
+{
+  "schema": "chuff.admission-evidence-diagnostic.v1",
+  "task": "ch-6w4.10.9",
+  "inputs": {
+    "evaluation": "published-evaluation/observations.jsonl.gz",
+    "probes": "published-feature-dependence/probes.jsonl.gz",
+    "vectors": "published-feature-dependence/vectors/"
+  },
+  "scope": "Observed-data diagnostic only; mixture-only features from learner-owned observations and stored vectors; evaluator bed probes/labels never enter features",
+  "feature_definition": {
+    "salience": "learner observation salience",
+    "novelty": "learner observation novelty",
+    "region_duration_s": "detected region stop minus start",
+    "band_entropy": "mean normalized entropy of three-segment actual band profile",
+    "peak_band_fraction": "mean top-4 band energy fraction of actual profile",
+    "temporal_cosine": "cosine between first and third actual temporal segments",
+    "distance_to_stored": "learner-owned distance to candidate stored vector",
+    "candidate_gap_ticks": "ticks since previous candidate observation",
+    "hits_before": "candidate hit count before observation",
+    "attention_rate_prev10": "own prior-10-window detected-status rate",
+    "admission_rate_prev10": "own prior-10-window learned-status rate",
+    "recent_embedding_similarity": "max cosine to previous 20 own actual candidate embeddings"
+  },
+  "evaluation_label": "evaluator-only bed probe feature matches stored vector conditional on actual feature matching stored vector",
+  "uncertainty": "Descriptive observed-data counts and deterministic feature AUC/mann-whitney differences; no causal or field claim",
+  "limitations": [
+    "Observed fold4 recordings already inspected in papers 08-10",
+    "No new source-disjoint policy evaluation; no admission rule selected",
+    "Some recordings/regions contain other real sound energy",
+    "One-off/broadband recordings are counterexample categories, not semantic labels"
+  ],
+  "decision": "No policy threshold proposed before a fresh source-disjoint evaluation"
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "chuff.temporal-action-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/temporal_action_prediction.py": "f22e2bc5193bed830d058be608521279417022877a52b7ebef65a454ea0636f8",
+    "python/src/chuff_mpu/dream.py": "2056951966e7a9b94e5686f7f2c36fd87bd922bc9ea82b0ef5738261ea87d3de",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "e184640c411d0d4edcb8371a518ddd8c314e7c7111aae8e7a13243a7e674fe1a"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "f3e8c7cf499d970eca44cbcdf6cc869a3281b028c504399d2a4e070973229e9e",
+    "summary.json": "c6ac6b568155c83dc725cc0d4418db18045a4069703fb9df773ebfc7e89588bd",
+    "report.json": "b40e9616e6b9032cfee21c6aa3abc806a25211952fe76271965c7103dc378ddb",
+    "report.md": "58a8d03b40bad867c7ef18abf12037167bf2edfbabb469504295a991ffc8dd07"
+  },
+  "seeds": [
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209
+  ],
+  "conditions": [
+    "stable",
+    "response_change",
+    "nuisance"
+  ],
+  "predictors": [
+    "dream_interpolation",
+    "temporal_passive",
+    "temporal_action"
+  ],
+  "memory_budget_records": {
+    "dream_interpolation": "up to 32 stored 3-vector one-hot observations",
+    "temporal_passive": "exogenous 3x3 transition table = 9 cells plus last token",
+    "temporal_action": "exogenous 3x3 + response 3x3 tables = 18 cells plus delay-2 action history"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "chuff.aligned-learner-protocol.v1",
+  "task": "ch-6w4.10.10",
+  "development_seeds": [
+    5900,
+    5901
+  ],
+  "evaluation_seeds": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004
+  ],
+  "frozen_before_evaluation": true,
+  "suites": [
+    "reference/input",
+    "reference/post_residual",
+    "pitch/input",
+    "pitch/post_residual",
+    "duration/input",
+    "duration/post_residual",
+    "pitch_duration/input",
+    "pitch_duration/post_residual",
+    "background/input"
+  ],
+  "strategies": [
+    "cosine",
+    "aligned",
+    "multi",
+    "aligned_multi"
+  ],
+  "aligned_settings": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "hop": 160,
+    "bands": 32,
+    "warmup_clips": 3,
+    "background_rate": 0.15,
+    "subtraction": 2.0,
+    "min_excess_ratio": 0.8,
+    "min_duration_s": 0.08,
+    "max_duration_s": 0.95,
+    "max_flatness": 0.35,
+    "match_distance": 0.18,
+    "confirmations": 2,
+    "candidate_ttl": 40,
+    "capacity": 32,
+    "local_threshold": 3.5,
+    "broad_threshold": 1.5,
+    "smoothing_frames": 5,
+    "feature_mode": 0,
+    "noise_mode": 1,
+    "strategy": "cosine",
+    "alignment_min_scale": 0.9,
+    "alignment_max_scale": 1.1,
+    "alignment_scale_count": 21,
+    "exemplar_bank_max": 4
+  },
+  "strategy_definitions": {
+    "cosine": "fixed cosine matching (existing learner rule)",
+    "aligned": "bounded mel-band frequency alignment scale 0.9-1.1, 21 log steps, single stored vector",
+    "multi": "bounded causal exemplar bank up to4 vectors, cosine matching",
+    "aligned_multi": "bounded alignment plus multi-exemplar bank up to4 vectors"
+  },
+  "memory_schema": "chuff.foreground.aligned-band.v1; npz snapshot persists primary embedding, identifiers, hits, bank counts and bank vectors (up to4 per prototype); stored-vector bank size reported",
+  "rounds": 120,
+  "snr_db": -6.0,
+  "event_probability": 0.35,
+  "localization_threshold": 0.25,
+  "metrics": [
+    "Detection/confirmation",
+    "Repeat and localized repeat identity IoU>=.25",
+    "Wrong identity/merging",
+    "Background attention/admissions",
+    "Source-deletion probes",
+    "Stored-vector bank size/memory footprint"
+  ],
+  "controls": "Pure-background suite and source-deletion probes; zero-misclassification unit controls",
+  "scope": "Procedural source transforms on fresh seeds; recorded speech source-variant follow-up archived separately (aligned-learner-recorded-evaluation) using extended-catalog evaluation speech clips",
+  "limitations": [
+    "Procedural sources and pitch/time artifacts",
+    "Multi-exemplar strategies use larger per-prototype memory than cosine/aligned",
+    "No field or semantic-relevance claim",
+    "Recorded follow-up covers extended-catalog speech only; footsteps/alarms exceed one-second event margin"
+  ]
+}

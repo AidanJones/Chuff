@@ -1,0 +1,17 @@
+{
+  "schema": "chuff.admission-evidence-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/admission_evidence.py": "ceb7c39aa06fec1b00c3352ccc35fdc53679537b141d51e4369daf10ccdcc514",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "published-feature-dependence/probes.jsonl.gz": "20d4af7044c06c54662f730d2d5b2c04d948eb9b30638ce7e45d59522fc12f41",
+    "published-evaluation/observations.jsonl.gz": "3ff2bd364b04b8bb340e570e1350391f434cd9b8030a44e9b948ce854b4ab8cb",
+    "input/protocol.json": "89921f5712273df4b24fb5fc235513ce92b51d6a87d161357db39b7f87169568"
+  },
+  "output_sha256": {
+    "report.json": "e14a3d0c449bd72d083f150bb1e5ba5377585fd4d69dd9cc1e00c5af9c4464ec",
+    "report.md": "77184d28b4f9290458e95086a489512dd4aa3b01689d0ec6109b69dd9104ee13"
+  }
+}

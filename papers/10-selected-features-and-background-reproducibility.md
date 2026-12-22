@@ -141,16 +141,70 @@ negative controls for the instrument and direct evidence of commitments to
 the experimental background role, not a foreground-deletion success rate.
 A recorded bed can itself contain meaningful sounds.
 
+## Mixture-only admission evidence diagnostic
+
+Beads `ch-6w4.10.9` followed the selected-feature replay with an
+observed-data diagnostic that uses only mixture-accessible learner
+observations and stored vectors to score candidate admissions against the
+evaluator-only bed-reproducibility label. Features are salience, novelty,
+region duration, band entropy, top-band fraction, temporal-segment cosine,
+distance to stored, candidate gap/hits, own prior-10 attention/admission rates
+and recent embedding similarity; removal probes, clean stems and labels never
+enter the feature computation. The report covers all ten frozen
+configurations, with target-window changed-audio birth counts e.g. Quiet160
+152/853, selected PCEN 531/1434, MCRA raw 165/535 and adaptive-gain 109/950,
+and higher conditional admission rates (Quiet160 348/478, MCRA raw 412/454).
+Several mixture-only features rank reproducibly above chance (for Quiet160
+admissions salience AUC .21 and temporal cosine .63), but separation is
+imperfect and broadband/one-off recordings remain explicit counterexamples.
+No admission threshold or policy is proposed; any policy must be frozen
+before a fresh source-disjoint evaluation. Evidence is in
+`results/masked-events/mixture-admission-diagnostic/`.
+
+## Fixed-region versus full-reselection attribution (ch-6w4.10.8.3)
+
+A follow-up evaluator-only probe separated feature change at the actual region
+mask from detector reselection. For the four primary recorded configurations,
+all 50,400 actual decisions and 11,628 archived candidate-observation windows
+were replayed with an additional matched-region extraction on the intervention
+waveform; original full-reselection records and endpoints were retained. The
+matched-region branch clones the prior learner state, keeps the actual
+observation's region mask, bypasses region detection and never calls
+`_remember`; masks, hashes, vectors, absence/zero flags and the explicit state
+boundary are stored per window.
+
+Target-window changed-audio births where the bed still matches the stored
+vector (actual feature must first match):
+
+| Mode | Full reselection | Fixed actual region | Both | Full only | Fixed only |
+|---|---:|---:|---:|---:|---:|
+| Quiet160 raw | 152/853 | 193/853 | 140 | 12 | 53 |
+| PCEN selected raw | 531/1434 | 592/1434 | 512 | 19 | 80 |
+| MCRA raw diagnostic | 165/535 | 184/535 | 158 | 7 | 26 |
+| Adaptive-gain anchor | 109/950 | 221/950 | 108 | 1 | 113 |
+
+Fixed-region matches exceed full-reselection matches for all four modes, with
+the largest gap for adaptive gain, showing that detector reselection explains
+part but not all of the feature dependence; both views exclude windows whose
+actual feature does not match its stored vector, and absent/zero features are
+counted separately (no absent features; detected zero features only in PCEN
+60/1434 and Quiet160 6/853). Gap-without-tail and pure-control windows have
+identical full and fixed results. Replay retained the archived rows/endpoints;
+397 waveform hashes, 34 probe metadata rows and 92 actual numeric decisions differed
+slightly, and fixed packets were recomputed against the archived original
+vectors so both views share the same feature frame. These are observed-data
+diagnostics, not semantic relevance or a deployable admission rule. Evidence is
+in `results/masked-events/fixed-region-feature-dependence/`.
+
 ## Next experiments and limits
 
-Beads ch-6w4.10.8.2 records this completed replay. Fixed-region extraction
-alongside reselection is tracked in ch-6w4.10.8.3. It should preserve original
-state boundaries and absent/zero controls before interpreting feature changes.
+Beads ch-6w4.10.8.2 records the completed replay and ch-6w4.10.8.3 adds the
+fixed-region extension with preserved original state boundaries and absent/zero
+controls. Both views remain without a new learner policy.
 
-The next learner investigation, ch-6w4.10.9, should measure whether a
-mixture-only background predictor or feature-compatibility signal identifies
-these ambiguous candidates. It must receive no clean stems or evaluator
-labels. Learning progress is a hypothesis worth comparing with prediction
+The mixture-only admission diagnostic reported above (ch-6w4.10.9) measured
+whether mixture-accessible features identify these ambiguous candidates
+without clean stems or evaluator labels. Learning progress is a hypothesis worth comparing with prediction
 error [1]; predictable alarms and unique important sounds remain necessary
 counterexamples. A post-hoc oracle that rejects every bed-reproducible
 candidate would not be a deployable result.
@@ -160,10 +214,11 @@ context-inference and temporal-model-mismatch programme. Its first pilot uses
 observed symbols to isolate inference from perception; it is not evidence
 that waveform-only background admission has been solved.
 
-Active-support calibration remains ch-6w4.1.4: the no-op subset here explains
-why scheduled windows need a physical-support audit, but does not define
-that support. Continuous STFT framing, broader source groups and the MCRA
-state investigation from paper 08 remain separate. Any changed admission
+Active-support calibration was completed under ch-6w4.1.4 (paper 07): the
+no-op subset here explains why scheduled windows need a physical-support audit,
+but does not define that support. Continuous STFT framing, broader source
+groups and the MCRA state investigation from paper 08 were subsequently
+completed under ch-6w4.7. Any changed admission
 policy or representation needs a fresh frozen source evaluation. These
 observed recordings cannot become held-out evidence again by choosing new
 simulation seeds. Hardware dependencies remain in `HUMAN_TODO.md`; this

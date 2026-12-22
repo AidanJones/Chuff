@@ -1,0 +1,60 @@
+{
+  "schema": "chuff.unresolved-state-policy-protocol.v1",
+  "task": "ch-6w4.3.1.4",
+  "cases": [
+    "unchanged",
+    "transient_surprise",
+    "sustained_mismatch",
+    "irreducible_noise",
+    "useful_one_off"
+  ],
+  "policies": [
+    "two_sighting",
+    "bounded_unresolved"
+  ],
+  "development_seeds": [
+    5600,
+    5601
+  ],
+  "evaluation_seeds": [
+    5700,
+    5701,
+    5702,
+    5703,
+    5704,
+    5705,
+    5706,
+    5707,
+    5708,
+    5709
+  ],
+  "steps": 96,
+  "change_start": 32,
+  "change_stop": 64,
+  "novel_token": 3,
+  "known_tokens": [
+    0,
+    1,
+    2
+  ],
+  "budgets": {
+    "permanent_prototypes": 4,
+    "pending_entries": 8,
+    "pending_ttl_steps": 8
+  },
+  "learning_progress": {
+    "sightings": 3,
+    "min_nll_improvement": 0.25,
+    "density_window": 8,
+    "min_window_density": 0.75,
+    "predictor": "online_order1 continuation trained on A/B prototype tables"
+  },
+  "feedback": "Useful one-off has an explicit external feedback bit at step49; feedback triggers immediate response only and never bypasses recurrence/learning for permanent admission",
+  "scope": "Token simulation only; no audio, semantic relevance or deployed learner changes",
+  "limitations": [
+    "Token/discrete events and synthetic schedules",
+    "Equal budgets are explicit prototype/pending slots, not total RAM",
+    "Importance exists only through the declared feedback signal for useful_one_off",
+    "Panel noise is IID uniform over four tokens; no field robustness claim"
+  ]
+}

@@ -64,7 +64,7 @@ is eligible for repeat recognition. A matching prototype must have been
 admitted before the current episode; learning in its first window and
 recognizing in its later windows earns no repeat credit. Admission-time
 recording labels retain the convention and candidate-origin ambiguity
-tracked in ch-6w4.10.7.
+subsequently addressed in ch-6w4.10.7 (papers 09–10).
 
 The prespecified source-conditioned score requires at least one correct
 recognition window whose matching source-removed probe does not recognize
@@ -156,15 +156,43 @@ Ch-6w4.1.4 tracks active-support calibration without cropping full episodes;
 masks/annotations must be independently justified, not favorable patches
 selected from held-out waveforms.
 
+## Active-support calibration on a fresh source split
+
+`ch-6w4.1.4` adds a source-disjoint fold-3 ESC-10 calibration study (ten new
+5-second recordings, source IDs disjoint from all observed folds) with an
+explicit evaluator-only active-support mask. The mask marks 10 ms frames whose
+RMS is at least -20 dB re the peak frame RMS of the isolated clean recording;
+it is energy-based and not an annotation of event purity or field foreground.
+Full 5-second episodes are retained for both schemes: `whole` preserves the
+existing -6 dB full-episode post-channel current/residual calibration;
+`active` scales the same episode so active-support post-channel SNR is -6 dB.
+Quiet-band and adaptive-gain frontends are scored episode-aware with
+source-deletion probes and matched no-target controls on seeds 4500–4502.
+
+Active-support occupancy averaged .432 (range .114–.866). Whole-calibration
+gave active-support ratios mean -0.64 dB (std 4.82, range -5.90 to +11.08);
+active-calibration gave whole-episode ratios mean -11.36 dB (std 4.82, range
+-23.08 to -6.10). One-second ratios remained variable (whole mean -9.90,
+std 17.60, range -69.94 to +8.77, 10.7% undefined; active mean -15.17, std
+19.51, range -81.19 to +7.70, 10.7% undefined). Quiet-band strict repeat
+identity fell from .433 to .133 and adaptive from .133 to .033 under active
+calibration, with identical no-target controls. Calibration choice therefore
+materially changes expressed SNR and recognition; the archived full-episode
+protocol is preserved and no live default changes. Evidence is in
+`results/masked-events/active-support-calibration/`; mask provenance and
+field-event limitations are explicit.
+
 ## Next work, evidence and limits
 
-Ch-6w4.7 compares carefully configured published PCEN/adaptive-noise
-baselines with the same memory budget. Current gain compensation is not
-PCEN. Source-disjoint inputs and source-removal controls now make that
+Ch-6w4.7 compared carefully configured published PCEN/adaptive-noise
+baselines with the same memory budget (paper 08). Current gain compensation is
+not PCEN. Source-disjoint inputs and source-removal controls made that
 comparison practical. Speech, footsteps, sustained alarms and more source
-recordings remain ch-6w4.1.3; relevance/one-off importance learning remains
-ch-6w4.3. Physical capture/cue-echo work still needs the bench access in
-`HUMAN_TODO.md`. The broad recorded benchmark parent remains open.
+recordings were subsequently added under ch-6w4.1.3; relevance/one-off
+importance learning was evaluated under ch-6w4.3 (paper 15) and integrated
+matching under ch-6w4.10.6/.10.10 (paper 05). Physical capture/cue-echo work
+still needs the bench access in `HUMAN_TODO.md`; the broad recorded-benchmark
+software children are complete.
 
 [Paper 08](08-published-frontends-and-recorded-novelty.md) now records the
 completed PCEN/MCRA adapter comparison. It uses new fold-2/fold-4

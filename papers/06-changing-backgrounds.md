@@ -184,8 +184,9 @@ these ambiguous no-target-window admissions. In mixed streams, the stored
 candidate vector can originate before its admission window, potentially in
 a foreground episode; admission-time labels alone do not establish that
 vector's origin. Pure no-target controls have no injected foreground and
-give stronger evidence of ambient learning. Ch-6w4.10.7 tracks this
-provenance distinction without replacing the historical scoring convention.
+give stronger evidence of ambient learning. Ch-6w4.10.7 subsequently
+addressed this provenance distinction without replacing the historical scoring
+convention.
 The policy improves attention and identity without solving safe admission
 during environment uncertainty.
 
@@ -199,7 +200,8 @@ the previous-tail caveat and do not establish source separation.
 Ch-6w4.10.4.2.2.3 evaluates admission uncertainty handling in the follow-up
 below. Reducing switch delay alone could react to foregrounds or erase
 meaningful novelty, so the new policy retains the original mode selector.
-The broader adaptation task remains open.
+The broader adaptation software children were subsequently completed; only the
+hardware bench task ch-6w4.5 remains open.
 
 ## Conditional corroboration before admitting new memories
 
@@ -272,6 +274,99 @@ an event. These are distinct unresolved mechanisms, tracked as
 ch-6w4.10.4.2.2.4 and ch-6w4.10.4.2.4. Tightening thresholds uniformly would
 not resolve the demonstrated broadband learning cost.
 
+## First changed-window and broadband provisional guard
+
+`ch-6w4.10.4.2.2.4` followed the two residual failure modes without
+changing the guarded-v2 archive. The provisional v3 actor keeps conditional
+shadow support but makes a raw gain-CV excursion at or above .30 activate
+uncertainty immediately, and when ordinary 2/3 moderate uncertainty first
+activates it defers that activation window only for broadband candidates
+(normalized band entropy at least .75). The broadband exception protects
+recurring rustle bursts from being rejected by their own CV rise; other
+candidates must wait for shadow support. A frozen evaluation on new seeds
+4200–4209 covered stationary, stationary→fast, stationary→slow, shallow slow
+and spectral-change-fast positives and matched no-target controls (100
+streams, 12,000 windows, 36,000 actual decisions across adaptive, guarded-v2
+and v3).
+
+On stationary→fast positives, provisional v3 reduced first-changed-window
+admissions and total after-change false admissions from .10 to 0 per stream
+(paired difference −.10 [−.30, 0.00]) while localized repeat identity
+changed by +.005 [0.00, +.015] and low-rustle stream coverage rose from 4/10
+to 5/10 (high-rustle 7/10 unchanged). Stationary positive recall was equal
+(.507), high/low rustle coverage was 7/10 and 6/10, and all 37 pre-change
+admitted IDs were retained with nondecreasing memory size in every stream.
+Stationary→slow and shallow positives were equal to guarded v2; slow and
+fast pure no-target controls had zero false admissions for both guarded
+actors (adaptive admitted .6 per slow control). Spectral-change-fast
+positives had no false admissions, and source-deletion repeat identity was
+zero in every guarded/provisional condition, with .5% adaptive prevalence in
+stationary→slow and 10.0% deletion attention in stationary→fast equal across
+actors. First-window true-event admissions in spectral_fast are retained in
+the diagnostic counts; no label, stem or probe enters an actor.
+
+This remains a procedural, fixed-source diagnostic. High-rustle coverage
+still depends on the shadow/entropy boundary, and the evaluation does not
+replace contaminated-startup/overlap task `ch-6w4.10.4.2.3` or rare
+compensated-background task `ch-6w4.10.4.2.4`. Evidence is preserved in
+`results/masked-events/provisional-transition-evaluation/`.
+
+## Contaminated startup and independent masker overlap
+
+`ch-6w4.10.4.2.3` adds a factorial stress scene with independently scheduled
+target and masker factories, separate continuous stems and deliberately
+target-contaminated first three calibration windows. Target active-interval
+amplitude is calibrated after the channel so its current contribution has
+exact −6 dB residual SNR against a residual containing background, prior
+tails and any simultaneous masker; `without_current_source_audio` removes only
+the current target and can therefore still contain the masker. Fresh seeds
+4300–4304 crossed stationary/fast backgrounds, clean/contaminated startup and
+single/overlap settings with matched no-target controls (70 streams, 8,400
+windows, 25,200 decisions across adaptive, guarded-v2 and provisional-v3).
+
+Independent maskers produced ~97–99% masker-only attention and 3.2–4.0
+masker-only admissions per positive stream (6.0 per overlap control), so
+overlap/false-attention results are interference stress diagnostics rather
+than target-only recall. Startup contamination reduced stationary single
+localized repeat identity from .457 to .438 (−1.9 pp) and left stationary
+overlap identity unchanged (.137 both); stationary→fast clean single dropped
+to .350 with .111 false attention versus .457/0 stationary clean single.
+Overlap reduced repeat identity to .119–.137. In fast overlap positives and
+controls provisional v3 removed .2 after-change false admissions per stream
+relative to guarded v2 (paired −.2 [−.6, 0]); all 12.8 overlap target windows
+per positive stream retained masker in the current-source residual. Source-
+deletion identity remained zero in guarded/provisional conditions. Evidence
+is in `results/masked-events/startup-overlap-evaluation/`.
+
+## Rare compensated-background admission diagnosis
+
+`ch-6w4.10.4.2.4` reproduced the single observed no-target prototype in
+frozen transition evaluation seed 2409 `spectral_fast/control` at window 62:
+compensation was already enabled, gain CV was .60, and the guarded shadow
+also reported a candidate so the guard passed it. Quiet-band had candidate
+attention but did not admit; fixed spectral-gain, adaptive and guarded all
+admitted the same background prototype. A short replay trace records a fixed
+spectral-template mismatch of ~2.6–3.2 dB around the event. This is an
+observed single-seed diagnosis, not a tuning input.
+
+A fresh frozen check on seeds 4400–4404 crossed stationary, stationary→fast
+and spectral-change-fast positives/controls with quiet-band (unnormalized
+shared-noise), fixed spectral-gain, adaptive-gain and provisional-v3 actors
+(30 streams, 14,400 decisions). No compensated actor admitted a
+spectral-change control prototype on these five seeds (zero observed rare
+events); stationary controls had zero false admissions for spectral/adaptive/
+provisional (quiet-band attention only). Spectral-change positives had .542
+localized repeat identity for every compensated actor with zero source-
+deletion identity, versus .033 for quiet-band. Stationary positive identity
+was .659 for quiet-band/adaptive/provisional and .445 for fixed-spectral;
+stationary→fast positive identity was .507 fixed-spectral, .508 adaptive,
+.527 provisional and .244 quiet-band (quiet-band deletion identity .160).
+Adaptive had .2 background admissions per stationary→fast positive versus 0
+for provisional/fixed/quiet. Evidence is archived in
+`results/masked-events/compensated-spectral-evaluation/`; the observed seed
+does not establish a general rare-event rate or absence of compensated
+errors.
+
 ## Single-episode novelty check
 
 An additional experiment inserts exactly one source episode at window 66
@@ -298,22 +393,20 @@ attention should be assessed separately from basic detection.
 The guard preserves the detected source boundaries and features, but fails
 to detect many single episodes under both policies. Withholding persistent
 memory is compatible with reporting candidate novelty; deciding whether an
-important one-off deserves persistent memory remains ch-6w4.3.
+important one-off deserved persistent memory was subsequently evaluated
+under ch-6w4.3 (paper 15).
 
 ## Remaining scope
 
-Beads ch-6w4.10.4.2.3 tracks deliberately foreground-contaminated startup and
-independently scheduled overlapping sources. Initial calibration in this
-benchmark is target-free; after silent startup, late usable-profile fitting
-can encounter ordinary scheduled targets, but this does not isolate a
-controlled contamination effect. Ch-6w4.1 tracks recorded, source-disjoint
-audio. A [pinned ESC-10 input catalog](data/esc10-pilot/README.md) now verifies
-20 clips, attribution, checksums and disjoint original sources. Paper
-[07](07-recorded-replay-and-source-exclusion.md) adds the first full-duration
-recorded-replay evaluation and source-exclusion scores. Its many background
-admissions limit transfer of the procedural results above. Missing
-speech/footstep/alarm coverage remains ch-6w4.1.3. Ch-6w4.10.6 tracks pitch-tolerant identity with matched masking and
-source-deletion controls. Physical capture/cue-echo measurements remain
+Beads ch-6w4.10.4.2.3 and `.2.4` subsequently completed the deliberately
+foreground-contaminated startup/overlap and spectral-change diagnostics in this
+paper; initial calibration in this benchmark is target-free. Ch-6w4.1
+completed recorded source-disjoint audio: the pinned ESC-10 catalog
+(20 clips), and later papers 07–10 extend to active-support calibration and
+the extended speech/footsteps/alarms catalog (ch-6w4.1.3). Paper 07 adds the
+first full-duration recorded-replay evaluation. Missing-category coverage and
+pitch-tolerant identity matching were completed under ch-6w4.1.3 and
+ch-6w4.10.6/.10.10 (paper 05). Physical capture/cue-echo measurements remain
 ch-6w4.5 and require bench access.
 
 This is a common-level normalization and foreground-admission experiment,
@@ -346,7 +439,7 @@ are retained under `guarded-transition-*` and `guarded-one-off-*`. Probe
 isolation tests check that the shadow frontend is not modified by discarded
 branches. All 98 project tests pass; the original grader remains 1.0.
 No microphone/speaker hardware is exercised. Seeds 1900–1901, 2000–2009,
-2200–2209 and 2400–2409 are now observed evidence;
+2200–2209, 2400–2409 and 4200–4209 are now observed evidence;
 future policy tuning requires another frozen evaluation split.
 
 Codex assisted with implementation, execution, auditing and drafting. Aidan

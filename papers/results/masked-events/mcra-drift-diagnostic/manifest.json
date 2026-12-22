@@ -1,0 +1,26 @@
+{
+  "schema": "chuff.mcra-drift-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/published_attention.py": "d2d6b5c9329e876373c5e7ac5d7d9d132032072c3eab47991d7983a4670b98a2",
+    "python/src/chuff_mpu/band_attention.py": "cf999d4f5c6b595a81d72b330cd49792c2f74c563e4dd221024c7a94a00a6a0d",
+    "python/src/chuff_mpu/sim/mcra_drift.py": "f307be2ebde0d3141812f4a6a6f56a8edde0be375416e307ccf4a0795180e2f0",
+    "python/src/chuff_mpu/sim/published_protocol.py": "269a82ae21ece2add40e28f2455cb8d41449956cfbd3c25a4c40d0c51d6e50e1",
+    "python/src/chuff_mpu/sim/recorded_scene.py": "06883ce009a57a61e12ca90e0c2be02c9bbc27ba6bd28422a2bd6bdabdf35aff",
+    "python/src/chuff_mpu/sim/recorded_experiment.py": "8765721ec3230644c0ac57ebdc1e207aa4b31c4a826ac2be7310a849917bbd42",
+    "python/src/chuff_mpu/sim/recorded_metrics.py": "a1f67d0bb47b0463bcf314351fd64cb71f7b3ac8d2036098340273cfa252691b",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "published-evaluation/observations.jsonl.gz": "3ff2bd364b04b8bb340e570e1350391f434cd9b8030a44e9b948ce854b4ab8cb",
+    "published-provenance/admissions.json": "c50b7d0b3e2cc0a9a5e20a195c4246a0df6680763f317b55e32c716a50c49cfd",
+    "published-feature-dependence/probes.jsonl.gz": "20d4af7044c06c54662f730d2d5b2c04d948eb9b30638ce7e45d59522fc12f41",
+    "published-evaluation/input/protocol.json": "1658ef9621f13a155bce9d5078988a2d37a0f2df8290c2cb1afeabd186647c41",
+    "input/protocol.json": "1658ef9621f13a155bce9d5078988a2d37a0f2df8290c2cb1afeabd186647c41",
+    "input/diagnostic-plan.json": "15792d530124a1b1b8e57a3caa5f2dcd64f63936a2f3f19a3677d701cb049463"
+  },
+  "output_sha256": {
+    "state-trace.jsonl.gz": "74a115db778892042579ee6c33183ebf4016261b5ff294f149dfa8b22d37d1d3",
+    "report.json": "ea3410a5d8b80708f087b083d1a56822b57cc3ac2b98f33e65a75b01805e8019"
+  }
+}

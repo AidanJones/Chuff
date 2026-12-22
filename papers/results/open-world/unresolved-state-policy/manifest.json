@@ -1,0 +1,42 @@
+{
+  "schema": "chuff.unresolved-state-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/unresolved_state_policy.py": "7f11d038386269e389cb5dcc086ff0d828d449f9bde9002894602d6e187a8e69",
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/context_replication.py": "ced6efce8f3037e65bc591b6552a46702045f535858ddc975e454258031e6c1c",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "09eb5c309eecf147ebb8562d403ef03484353378db707ea1f2cddda7c7438fe0"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "61f16e991bded052ec4c70138ddd32f5b96d460aab64d2ae76cb3b525e867d4f",
+    "summary.json": "316d5622865d9317f72b49b1ae74e3e8bd42bd311c8a3b027970f0a1e1558133",
+    "report.json": "52f153f72e8b6c1f289dcee4074dd5ea14d94e07407ceb871a14bd5ebc224154",
+    "report.md": "7c9d08d53a1069bab76b5fd4d85aa2c75726a4788a9690622e74165c22403122"
+  },
+  "seeds": [
+    5700,
+    5701,
+    5702,
+    5703,
+    5704,
+    5705,
+    5706,
+    5707,
+    5708,
+    5709
+  ],
+  "cases": [
+    "unchanged",
+    "transient_surprise",
+    "sustained_mismatch",
+    "irreducible_noise",
+    "useful_one_off"
+  ],
+  "policies": [
+    "two_sighting",
+    "bounded_unresolved"
+  ]
+}

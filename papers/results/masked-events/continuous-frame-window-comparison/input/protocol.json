@@ -1,0 +1,25 @@
+{
+  "schema": "chuff.continuous-frame-comparison-protocol.v1",
+  "task": "ch-6w4.7.3",
+  "catalog": "papers/data/esc10-active-support-evaluation/catalog.json",
+  "seeds": [
+    4500,
+    4501
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "quiet_band",
+    "adaptive_gain"
+  ],
+  "chunk_sizes": [
+    16000,
+    137
+  ],
+  "scope": "Exact behavior/latency comparison of adapter-fed frozen clip learners against direct clip API on the same source-disjoint fold3 mixtures",
+  "limitations": [
+    "Adapter delegates unchanged complete windows to clip observe(); it does not alter clip learners or claim better identity"
+  ]
+}

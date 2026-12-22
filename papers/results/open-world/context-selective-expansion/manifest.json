@@ -1,0 +1,109 @@
+{
+  "schema": "chuff.context-expansion-archive.v1",
+  "phase": "frozen development and reserved-seed expansion evaluation",
+  "source_sha256": {
+    "python/src/chuff_mpu/context_expansion.py": "1d9238710429039adfdd5e0630b40561b14a69f15a081389bc63da9bc7ea2573",
+    "python/src/chuff_mpu/context_prediction.py": "5b2d796fe2b2146093b76ef2664283cf292857ff1edd6fa011fcf336871fa576",
+    "python/src/chuff_mpu/context_replication.py": "ced6efce8f3037e65bc591b6552a46702045f535858ddc975e454258031e6c1c",
+    "python/src/chuff_mpu/sim/context_expansion_experiment.py": "cfe07eff6d491ab124e369921d8d8fc5ae72db887e34dd42508edaf4a91ff7e6",
+    "python/src/chuff_mpu/sim/context_replication_experiment.py": "9a56b7e874ba6c92743a52901d380df037beb9041f6a2134e22c58e1cade54d3",
+    "python/src/chuff_mpu/sim/audit_context_expansion.py": "f694033e33d88805fd9fa6d1f28fbd322398c474648a0313c64962d0a0d2b31b",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "a2f49e94acd6517bd8d0a489acf62a757161a0147a2c6a4bed6e689a8aee0b8b"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "83f4768b2dee366317a507daa75eb37d524a9132a1668af5deee0c8697532919",
+    "summary.json": "81cf64917469c9b78058b7f97e8bdedc5b37d4dae84852ba15e2ffe392b397ae",
+    "report.json": "5dbcd7dc3e42319bccda2815dae0aee3244269b8054cb3ae93122539cdf65061",
+    "report.md": "30062abc91ca51ce25a2a2e2312449a460a309094015ec9b6d33e2b24658d789",
+    "sensitivity.json": "bc3eea6881cc97986141f72c38efcee50e72a3435cf7d6fab8bd33219d056ad2"
+  },
+  "dependencies": {
+    "python": "3.11.16",
+    "numpy": "2.4.6"
+  },
+  "streams": 440,
+  "observations": 126720,
+  "predictions": 1393920,
+  "modes": [
+    "frozen",
+    "online_order1",
+    "online_order2",
+    "frozen_order2",
+    "mixed_order1",
+    "mixed_order2",
+    "bank2",
+    "bank3",
+    "iid_seen",
+    "switch_bank",
+    "selective"
+  ],
+  "predictor_resources": {
+    "frozen": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order1": {
+      "probability_cells": 16,
+      "training_observations": 6000
+    },
+    "online_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "frozen_order2": {
+      "probability_cells": 64,
+      "training_observations": 6000
+    },
+    "mixed_order1": {
+      "probability_cells": 16,
+      "training_observations": 12000
+    },
+    "mixed_order2": {
+      "probability_cells": 64,
+      "training_observations": 12000
+    },
+    "bank2": {
+      "probability_cells": 32,
+      "training_observations": 12000
+    },
+    "bank3": {
+      "probability_cells": 48,
+      "training_observations": 12000
+    },
+    "iid_seen": {
+      "probability_cells": 4,
+      "training_observations": 0
+    },
+    "switch_bank": {
+      "probability_cells": 48,
+      "training_observations": 12000,
+      "state": "three component beliefs plus fixed switching matrix",
+      "context_window_loglikelihood_cells": 0
+    },
+    "selective": {
+      "probability_cells": 132,
+      "training_observations": 12000,
+      "incremental_order1_cells": 16,
+      "incremental_order2_cells": 64,
+      "shared_pretrained_cells": 48,
+      "null_cells": 4,
+      "context_window_loglikelihood_cells": 24,
+      "state": "banks + switch + null + order1 + order2; all experts updated online",
+      "note": "Total cells count unique tables if shared; not total RAM or compute"
+    }
+  },
+  "expansion": {
+    "selection_window": 32,
+    "complexity_penalty_per_cell": 0.06,
+    "switch_margin": 1.5,
+    "sustained_steps": 12
+  },
+  "context_window_loglikelihood_cells": {
+    "bank2": 16,
+    "bank3": 24
+  }
+}

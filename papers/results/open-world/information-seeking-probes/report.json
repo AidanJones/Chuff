@@ -1,0 +1,1008 @@
+{
+  "schema": "chuff.information-seeking-report.v1",
+  "uncertainty": "Paired seed bootstrap over10 evaluation seeds; adaptation censoring reported explicitly",
+  "conditions": {
+    "stable": {
+      "passive": {
+        "nll": {
+          "mean": 1.0986122886681096,
+          "bootstrap_95": [
+            1.0986122886681096,
+            1.0986122886681096
+          ]
+        },
+        "task_cost": {
+          "mean": 105.4667797121385,
+          "bootstrap_95": [
+            105.4667797121385,
+            105.4667797121385
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "information_gain_total": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pre_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "final_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "calls": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "applicable": false
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "random_probe": {
+        "nll": {
+          "mean": 0.9796188679437456,
+          "bootstrap_95": [
+            0.9772841460678355,
+            0.9840948443826272
+          ]
+        },
+        "task_cost": {
+          "mean": 94.63341132259957,
+          "bootstrap_95": [
+            94.4192780225122,
+            95.04310506073222
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.900912987699403,
+          "bootstrap_95": [
+            1.83673158299057,
+            1.9466819353798779
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.8410299991610628,
+          "bootstrap_95": [
+            1.7647401161760576,
+            1.9005365920912978
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.09908701230059705,
+          "bootstrap_95": [
+            0.05331806462012184,
+            0.16326841700942996
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.15897000083893714,
+          "bootstrap_95": [
+            0.09946340790870224,
+            0.23525988382394242
+          ]
+        },
+        "calls": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "applicable": false
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        }
+      },
+      "hypothesis_directed": {
+        "nll": {
+          "mean": 1.0025281230360077,
+          "bootstrap_95": [
+            0.9955607560481273,
+            1.008258114846721
+          ]
+        },
+        "task_cost": {
+          "mean": 96.73269981145674,
+          "bootstrap_95": [
+            96.09395758062023,
+            97.2577790252852
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.831575874373796,
+          "bootstrap_95": [
+            1.6410825540987748,
+            1.93435800964381
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.8996712952686798,
+          "bootstrap_95": [
+            1.8578105360472335,
+            1.9322404499463222
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.168424125626204,
+          "bootstrap_95": [
+            0.06564199035619003,
+            0.3589174459012251
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.10032870473131963,
+          "bootstrap_95": [
+            0.06775955005367806,
+            0.14218946395276658
+          ]
+        },
+        "calls": {
+          "mean": 9.8,
+          "bootstrap_95": [
+            9.3,
+            10.402499999999964
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "applicable": false
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 9.8,
+          "bootstrap_95": [
+            9.3,
+            10.402499999999964
+          ]
+        }
+      },
+      "contrasts": {
+        "hypothesis_directed_minus_passive": {
+          "nll": {
+            "mean": -0.0960841656321018,
+            "bootstrap_95": [
+              -0.10305153261998205,
+              -0.09035417382138868
+            ]
+          },
+          "task_cost": {
+            "mean": -8.734079900681769,
+            "bootstrap_95": [
+              -9.372822131518273,
+              -8.209000686853308
+            ]
+          },
+          "information_gain_pre": {
+            "mean": 1.831575874373796,
+            "bootstrap_95": [
+              1.6410825540987748,
+              1.93435800964381
+            ]
+          },
+          "information_gain_total": {
+            "mean": 1.8996712952686798,
+            "bootstrap_95": [
+              1.8578105360472335,
+              1.9322404499463222
+            ]
+          },
+          "calls": {
+            "mean": 9.8,
+            "bootstrap_95": [
+              9.3,
+              10.402499999999964
+            ]
+          }
+        },
+        "hypothesis_directed_minus_random_probe": {
+          "nll": {
+            "mean": 0.022909255092262038,
+            "bootstrap_95": [
+              0.010606928777684368,
+              0.03112060105720271
+            ]
+          },
+          "task_cost": {
+            "mean": 2.099288488857167,
+            "bootstrap_95": [
+              0.9732651626577069,
+              2.852577701491474
+            ]
+          },
+          "information_gain_pre": {
+            "mean": -0.06933711332560696,
+            "bootstrap_95": [
+              -0.26001027962215223,
+              0.06372156751309152
+            ]
+          },
+          "information_gain_total": {
+            "mean": 0.05864129610761752,
+            "bootstrap_95": [
+              0.012434386214350925,
+              0.10900692354243205
+            ]
+          },
+          "calls": {
+            "mean": -2.0,
+            "bootstrap_95": [
+              -2.7,
+              -0.9
+            ]
+          }
+        }
+      }
+    },
+    "partner_change": {
+      "passive": {
+        "nll": {
+          "mean": 1.0986122886681096,
+          "bootstrap_95": [
+            1.0986122886681096,
+            1.0986122886681096
+          ]
+        },
+        "task_cost": {
+          "mean": 105.4667797121385,
+          "bootstrap_95": [
+            105.4667797121385,
+            105.4667797121385
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "information_gain_total": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pre_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "final_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "calls": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "random_probe": {
+        "nll": {
+          "mean": 1.0396322636707447,
+          "bootstrap_95": [
+            1.0369031984929828,
+            1.042984759641027
+          ]
+        },
+        "task_cost": {
+          "mean": 100.3946973123915,
+          "bootstrap_95": [
+            100.14270705532635,
+            100.69886418090861
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.900912987699403,
+          "bootstrap_95": [
+            1.83673158299057,
+            1.9466819353798779
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.6673093588918093,
+          "bootstrap_95": [
+            1.3833834704400656,
+            1.8868772889523313
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.09908701230059705,
+          "bootstrap_95": [
+            0.05331806462012184,
+            0.16326841700942996
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.3326906411081908,
+          "bootstrap_95": [
+            0.11312271104766859,
+            0.6166165295599345
+          ]
+        },
+        "calls": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            23,
+            12,
+            15,
+            14,
+            9,
+            null,
+            18,
+            15,
+            21
+          ],
+          "resolved": 8,
+          "total": 10,
+          "median": 15.0,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        }
+      },
+      "hypothesis_directed": {
+        "nll": {
+          "mean": 1.037732852849432,
+          "bootstrap_95": [
+            1.0271163963989451,
+            1.04536027285955
+          ]
+        },
+        "task_cost": {
+          "mean": 100.20235387354545,
+          "bootstrap_95": [
+            99.18817405429871,
+            100.92458619451679
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.831575874373796,
+          "bootstrap_95": [
+            1.6410825540987748,
+            1.93435800964381
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.7888180462265715,
+          "bootstrap_95": [
+            1.5792276960843896,
+            1.911518453030091
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.168424125626204,
+          "bootstrap_95": [
+            0.06564199035619003,
+            0.3589174459012251
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.21118195377342847,
+          "bootstrap_95": [
+            0.08848154696990856,
+            0.4207723039156104
+          ]
+        },
+        "calls": {
+          "mean": 11.6,
+          "bootstrap_95": [
+            11.3,
+            11.9
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            8,
+            9,
+            9,
+            8,
+            9,
+            8,
+            null,
+            8,
+            8,
+            null
+          ],
+          "resolved": 8,
+          "total": 10,
+          "median": 8.0,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 11.6,
+          "bootstrap_95": [
+            11.3,
+            11.9
+          ]
+        }
+      },
+      "contrasts": {
+        "hypothesis_directed_minus_passive": {
+          "nll": {
+            "mean": -0.06087943581867764,
+            "bootstrap_95": [
+              -0.07149589226916443,
+              -0.053252015808559754
+            ]
+          },
+          "task_cost": {
+            "mean": -5.264425838593057,
+            "bootstrap_95": [
+              -6.278605657839789,
+              -4.542193517621736
+            ]
+          },
+          "information_gain_pre": {
+            "mean": 1.831575874373796,
+            "bootstrap_95": [
+              1.6410825540987748,
+              1.93435800964381
+            ]
+          },
+          "information_gain_total": {
+            "mean": 1.7888180462265715,
+            "bootstrap_95": [
+              1.5792276960843896,
+              1.911518453030091
+            ]
+          },
+          "calls": {
+            "mean": 11.6,
+            "bootstrap_95": [
+              11.3,
+              11.9
+            ]
+          }
+        },
+        "hypothesis_directed_minus_random_probe": {
+          "nll": {
+            "mean": -0.0018994108213128747,
+            "bootstrap_95": [
+              -0.015668515861281526,
+              0.00833978387796528
+            ]
+          },
+          "task_cost": {
+            "mean": -0.19234343884603505,
+            "bootstrap_95": [
+              -1.4879535744342347,
+              0.7628602646610475
+            ]
+          },
+          "information_gain_pre": {
+            "mean": -0.06933711332560696,
+            "bootstrap_95": [
+              -0.26001027962215223,
+              0.06372156751309152
+            ]
+          },
+          "information_gain_total": {
+            "mean": 0.1215086873347623,
+            "bootstrap_95": [
+              -0.20784177536497697,
+              0.45813358210678556
+            ]
+          },
+          "calls": {
+            "mean": -0.2,
+            "bootstrap_95": [
+              -0.7,
+              0.4
+            ]
+          }
+        }
+      }
+    },
+    "echo_change": {
+      "passive": {
+        "nll": {
+          "mean": 1.0986122886681096,
+          "bootstrap_95": [
+            1.0986122886681096,
+            1.0986122886681096
+          ]
+        },
+        "task_cost": {
+          "mean": 105.4667797121385,
+          "bootstrap_95": [
+            105.4667797121385,
+            105.4667797121385
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "information_gain_total": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pre_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "final_entropy": {
+          "mean": 2.0,
+          "bootstrap_95": [
+            2.0,
+            2.0
+          ]
+        },
+        "calls": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "resolved": 0,
+          "total": 10,
+          "median": null,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "echo_mode_correct": null,
+        "response_events": {
+          "mean": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "random_probe": {
+        "nll": {
+          "mean": 0.963846512182332,
+          "bootstrap_95": [
+            0.9580815098256744,
+            0.9700717238636425
+          ]
+        },
+        "task_cost": {
+          "mean": 93.11926516950386,
+          "bootstrap_95": [
+            92.57493069644694,
+            93.70843776538287
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.900912987699403,
+          "bootstrap_95": [
+            1.83673158299057,
+            1.9466819353798779
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.383728615337201,
+          "bootstrap_95": [
+            1.2589084096200636,
+            1.4993255708681876
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.09908701230059705,
+          "bootstrap_95": [
+            0.05331806462012184,
+            0.16326841700942996
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.616271384662799,
+          "bootstrap_95": [
+            0.5006744291318125,
+            0.7410915903799362
+          ]
+        },
+        "calls": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            30,
+            null,
+            null,
+            39,
+            null
+          ],
+          "resolved": 2,
+          "total": 10,
+          "median": 34.5,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 5.2,
+          "bootstrap_95": [
+            4.0,
+            6.3
+          ]
+        },
+        "echo_mode_correct": {
+          "mean": 0.2861904761904762,
+          "bootstrap_95": [
+            0.18,
+            0.38285714285714284
+          ]
+        },
+        "response_events": {
+          "mean": 11.8,
+          "bootstrap_95": [
+            11.4,
+            12.0
+          ]
+        }
+      },
+      "hypothesis_directed": {
+        "nll": {
+          "mean": 0.9531091383475854,
+          "bootstrap_95": [
+            0.9468395464036554,
+            0.9588468030008566
+          ]
+        },
+        "task_cost": {
+          "mean": 92.0984772813682,
+          "bootstrap_95": [
+            91.49659645475091,
+            92.64929308808222
+          ]
+        },
+        "information_gain_pre": {
+          "mean": 1.831575874373796,
+          "bootstrap_95": [
+            1.6410825540987748,
+            1.93435800964381
+          ]
+        },
+        "information_gain_total": {
+          "mean": 1.3981008891144358,
+          "bootstrap_95": [
+            1.2527907367637001,
+            1.5287545004848522
+          ]
+        },
+        "pre_entropy": {
+          "mean": 0.168424125626204,
+          "bootstrap_95": [
+            0.06564199035619003,
+            0.3589174459012251
+          ]
+        },
+        "final_entropy": {
+          "mean": 0.6018991108855642,
+          "bootstrap_95": [
+            0.47124549951514777,
+            0.7472092632362999
+          ]
+        },
+        "calls": {
+          "mean": 12.0,
+          "bootstrap_95": [
+            12.0,
+            12.0
+          ]
+        },
+        "adaptation": {
+          "per_seed": [
+            18,
+            null,
+            30,
+            null,
+            null,
+            null,
+            9,
+            null,
+            null,
+            null
+          ],
+          "resolved": 3,
+          "total": 10,
+          "median": 18.0,
+          "applicable": true
+        },
+        "echo_events": {
+          "mean": 6.4,
+          "bootstrap_95": [
+            5.7,
+            7.0
+          ]
+        },
+        "echo_mode_correct": {
+          "mean": 0.37619047619047613,
+          "bootstrap_95": [
+            0.23809523809523805,
+            0.5428571428571429
+          ]
+        },
+        "response_events": {
+          "mean": 12.0,
+          "bootstrap_95": [
+            12.0,
+            12.0
+          ]
+        }
+      },
+      "contrasts": {
+        "hypothesis_directed_minus_passive": {
+          "nll": {
+            "mean": -0.14550315032052402,
+            "bootstrap_95": [
+              -0.15177274226445409,
+              -0.13976548566725308
+            ]
+          },
+          "task_cost": {
+            "mean": -13.368302430770308,
+            "bootstrap_95": [
+              -13.9701832573876,
+              -12.817486624056297
+            ]
+          },
+          "information_gain_pre": {
+            "mean": 1.831575874373796,
+            "bootstrap_95": [
+              1.6410825540987748,
+              1.93435800964381
+            ]
+          },
+          "information_gain_total": {
+            "mean": 1.3981008891144358,
+            "bootstrap_95": [
+              1.2527907367637001,
+              1.5287545004848522
+            ]
+          },
+          "calls": {
+            "mean": 12.0,
+            "bootstrap_95": [
+              12.0,
+              12.0
+            ]
+          }
+        },
+        "hypothesis_directed_minus_random_probe": {
+          "nll": {
+            "mean": -0.010737373834746444,
+            "bootstrap_95": [
+              -0.022661915760044355,
+              -3.0271605433502423e-05
+            ]
+          },
+          "task_cost": {
+            "mean": -1.0207878881356578,
+            "bootstrap_95": [
+              -2.1485391613285585,
+              -0.0010818798296213573
+            ]
+          },
+          "information_gain_pre": {
+            "mean": -0.06933711332560696,
+            "bootstrap_95": [
+              -0.26001027962215223,
+              0.06372156751309152
+            ]
+          },
+          "information_gain_total": {
+            "mean": 0.014372273777234712,
+            "bootstrap_95": [
+              -0.16808576945716702,
+              0.18783707836395772
+            ]
+          },
+          "calls": {
+            "mean": 0.2,
+            "bootstrap_95": [
+              0.0,
+              0.6
+            ]
+          }
+        }
+      }
+    }
+  }
+}

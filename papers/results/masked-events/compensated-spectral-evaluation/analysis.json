@@ -1,0 +1,2106 @@
+{
+  "schema": "chuff.compensated-spectral-analysis.v1",
+  "entries": [
+    {
+      "suite": "spectral_fast/control",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.95,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.95,
+                0.95
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.006666666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.013333333333333332
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.006666666666666666,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.013333333333333332
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "suite": "spectral_fast/positive",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.04,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.12000000000000002
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.8981934001670844,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.8265664160401002,
+                0.9462301587301587
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.926674544967228,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.9238273921200753,
+                0.9295216978143808
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.03333333333333333,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.1
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.9204858299595141,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.8635506072874494,
+                0.9694736842105263
+              ]
+            },
+            "after.false_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.03333333333333333,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.1
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 1,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.47393939393939394,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.35333333333333333,
+                0.5945454545454545
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.723172514619883,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6222222222222221,
+                0.8319353070175376
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5424320605435156,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4617647058823529,
+                0.6479532163742691
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6701529464687359,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6251012145748988,
+                0.7207602339181287
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.47393939393939394,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.35333333333333333,
+                0.5945454545454545
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7336988304093567,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6222222222222221,
+                0.8611842105263158
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0047619047619047615,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.014285714285714285
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.009523809523809523,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02857142857142857
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5424320605435156,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4617647058823529,
+                0.6479532163742691
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6701529464687359,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6251012145748988,
+                0.7207602339181287
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.47393939393939394,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.35333333333333333,
+                0.5945454545454545
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7336988304093567,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6222222222222221,
+                0.8611842105263158
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0047619047619047615,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.014285714285714285
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.009523809523809523,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.02857142857142857
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5424320605435156,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.4617647058823529,
+                0.6479532163742691
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6701529464687359,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6251012145748988,
+                0.7207602339181287
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary/control",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary/positive",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.6590987272101823,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5696594427244581,
+                0.775438596491228
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.7434367971210076,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.631812865497076,
+                0.8738461538461539
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 3,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.5622727272727273,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.45,
+                0.6822727272727273
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6006996658312447,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.48621553884711777,
+                0.7725250626566416
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.4444960440316478,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.2913312693498452,
+                0.6675438596491228
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5394376968061179,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3994017094017094,
+                0.7725146198830408
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 1,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 3,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.6590987272101823,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5696594427244581,
+                0.775438596491228
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.7434367971210076,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.631812865497076,
+                0.8738461538461539
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 3,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.6590987272101823,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5696594427244581,
+                0.775438596491228
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.7434367971210076,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.631812865497076,
+                0.8738461538461539
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 3,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast/control",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 0,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "suite": "stationary_fast/positive",
+      "n_seeds": 5,
+      "modes": {
+        "quiet_band": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.24443584451324388,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.11416408668730652,
+                0.44035087719298244
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.9204858299595141,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.8635506072874494,
+                0.9694736842105263
+              ]
+            },
+            "after.false_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 1.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                1.0,
+                1.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.16007911936704505,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.056862745098039215,
+                0.28042913656690693
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            }
+          }
+        },
+        "spectral_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.5622727272727273,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.45,
+                0.6822727272727273
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6006996658312447,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.48621553884711777,
+                0.7725250626566416
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5069831441348469,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3684210526315789,
+                0.7011506707946334
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6739226270805219,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.5717004048582996,
+                0.8417004048582996
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 2,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 1,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            }
+          }
+        },
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5078689370485037,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.38021155830753356,
+                0.6758513931888546
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.7180521817363923,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6029059829059829,
+                0.8485380116959064
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.08595716335314614,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.07283972125435541,
+                0.10510350481656076
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.6
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.17837156995051734,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.1383715699505173,
+                0.21309941520467834
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.022291021671826623,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.045820433436532505
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 5
+            }
+          }
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.6537878787878787,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.475,
+                0.8363636363636363
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.7348370927318296,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6330827067669172,
+                0.8761904761904763
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.5267285861713107,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.3885448916408669,
+                0.6863777089783283
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.7180521817363923,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.6029059829059829,
+                0.8485380116959064
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.08595716335314614,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.07283972125435541,
+                0.10510350481656076
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.17837156995051734,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.1383715699505173,
+                0.21309941520467834
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.010526315789473684,
+              "paired_seeds": 5,
+              "bootstrap_95": [
+                0.0,
+                0.031578947368421054
+              ]
+            }
+          },
+          "class_coverage": {
+            "high_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 5
+            }
+          }
+        }
+      }
+    }
+  ],
+  "uncertainty": "10000 powered paired seed-bootstrap draws RNG731"
+}

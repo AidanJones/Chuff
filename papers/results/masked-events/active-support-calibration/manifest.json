@@ -1,0 +1,115 @@
+{
+  "schema": "chuff.active-support-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/active_support_calibration.py": "bc32ffa9ee6ffd0be7839b51188e00087ce26f9913e8df115bf4989632090731",
+    "python/src/chuff_mpu/sim/recorded_scene.py": "06883ce009a57a61e12ca90e0c2be02c9bbc27ba6bd28422a2bd6bdabdf35aff",
+    "python/src/chuff_mpu/sim/recorded_metrics.py": "a1f67d0bb47b0463bcf314351fd64cb71f7b3ac8d2036098340273cfa252691b",
+    "python/src/chuff_mpu/sim/varied_scene.py": "7b071a9c6b41910455e737b8f50baede88d79e9ed9505cd2f3a6b26fe33cbcf5",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "c04b1c5f84de9fd828c50ebeec64de22fbeb6e76e675060773cc38f2ad7bc354",
+    "input/catalog.json": "0cc39969e52a118be3ea1e28d8f92a35ff0de12f63f0c4e24b65d9d986e55e8b",
+    "input/LICENSE": "f6aec3a3283a2efdcbb1feff334adad7ab17c097bdec0cbb4eebdb9e16886074"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "58b81ae8c25af358a2f5f05d04f1f9fee78b97b6dbf62458b4f3ac0a76ae013a",
+    "summary.json": "c8f904489f6f9ecdd30f15b4890bc6eaf4e4b403f3ef70e67db22e10063fc3c9",
+    "analysis.json": "f3f41f2ab6a4b06e17fce7a80a1459d748239459805f58070ed3bd0406d77627"
+  },
+  "seeds": [
+    4500,
+    4501,
+    4502
+  ],
+  "calibrations": [
+    "whole",
+    "active"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "quiet_band",
+    "adaptive_gain"
+  ],
+  "foregrounds": [
+    "3-136288-A-0.wav",
+    "3-107219-A-1.wav",
+    "3-151080-A-20.wav",
+    "3-141684-A-21.wav",
+    "3-142593-A-38.wav"
+  ],
+  "backgrounds": [
+    "3-132852-A-10.wav",
+    "3-144827-A-11.wav",
+    "3-104632-A-12.wav",
+    "3-150979-A-40.wav",
+    "3-118656-A-41.wav"
+  ],
+  "mask": {
+    "frame_ms": 10,
+    "threshold_db": -20.0,
+    "provenance": "Frame RMS of full clean source recording; active if frame RMS >= peak frame RMS * 10^(threshold_db/20); sample mask repeats 10ms frame mask; evaluator-only, not field event purity"
+  },
+  "settings": {
+    "quiet_band": {
+      "sample_rate": 16000,
+      "n_fft": 512,
+      "hop": 160,
+      "bands": 32,
+      "warmup_clips": 3,
+      "background_rate": 0.15,
+      "subtraction": 2.0,
+      "min_excess_ratio": 0.8,
+      "min_duration_s": 0.08,
+      "max_duration_s": 0.95,
+      "max_flatness": 0.35,
+      "match_distance": 0.18,
+      "confirmations": 2,
+      "candidate_ttl": 40,
+      "capacity": 32,
+      "local_threshold": 3.5,
+      "broad_threshold": 1.5,
+      "smoothing_frames": 5,
+      "feature_mode": 0,
+      "noise_mode": 1
+    },
+    "adaptive_gain": {
+      "sample_rate": 16000,
+      "n_fft": 512,
+      "hop": 160,
+      "bands": 32,
+      "warmup_clips": 3,
+      "background_rate": 0.15,
+      "subtraction": 2.0,
+      "min_excess_ratio": 0.8,
+      "min_duration_s": 0.08,
+      "max_duration_s": 0.95,
+      "max_flatness": 0.35,
+      "match_distance": 0.18,
+      "confirmations": 2,
+      "candidate_ttl": 40,
+      "capacity": 32,
+      "local_threshold": 3.5,
+      "broad_threshold": 1.5,
+      "smoothing_frames": 5,
+      "feature_mode": 0,
+      "noise_mode": 1,
+      "gain_time_s": 0.02,
+      "gain_cv_threshold": 0.12,
+      "history_windows": 9,
+      "required_votes": 7,
+      "gain_cv_off": 0.09
+    }
+  },
+  "active_mask_sha256": {
+    "3-136288-A-0.wav": "293707ddf4b99f4b53c23f506f494609374eeada7f7b1c5766846881b7c74da0",
+    "3-107219-A-1.wav": "661473c060694d1b8497f082a9300631a9c1ab007a6143554d75d5f5b4ec8b0a",
+    "3-151080-A-20.wav": "51cb332b25c30e01652bcbd080c6fd04afef693161cd0632c51ad3ca1373af38",
+    "3-141684-A-21.wav": "5eca432c71a4f359ded6c38a533b89fc73e20687806fc1ef2c8ffb5a5e62d19a",
+    "3-142593-A-38.wav": "09a09915d982839df78d82b5748f15f812be9f82406302144faccce369217683"
+  }
+}

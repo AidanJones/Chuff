@@ -1,0 +1,74 @@
+{
+  "schema": "chuff.provisional-transition-protocol.v1",
+  "task": "ch-6w4.10.4.2.2.4",
+  "development_seeds_observed": [
+    2400,
+    2401,
+    2402,
+    2403,
+    2404,
+    2405,
+    2406,
+    2407,
+    2408,
+    2409
+  ],
+  "evaluation_seeds": [
+    4200,
+    4201,
+    4202,
+    4203,
+    4204,
+    4205,
+    4206,
+    4207,
+    4208,
+    4209
+  ],
+  "frozen_before_evaluation": true,
+  "cases": [
+    "stationary",
+    "stationary_fast",
+    "stationary_slow",
+    "shallow",
+    "spectral_fast"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "adaptive_gain",
+    "guarded_gain",
+    "provisional_gain"
+  ],
+  "policy": {
+    "abrupt_cv_threshold": 0.3,
+    "broadband_entropy_threshold": 0.75,
+    "moderate_activation": "defer only on the activation window and only for broadband candidates (band entropy >=.75); otherwise require shadow support",
+    "abrupt_activation": "a single raw gain_cv >=.30 immediately sets uncertainty and requires shadow support on that same window",
+    "recovery": "existing guarded/adaptive three-window recovery and mode-switch pending reset unchanged"
+  },
+  "rounds": 120,
+  "snr_db": -6.0,
+  "snr_reference": "post_residual",
+  "information_boundary": "Only mixture audio reaches all actors; truth, phases, SNR targets and stems are evaluator-only",
+  "primary": [
+    "After-change background admissions and first-changed-window admissions",
+    "Localized repeat identity IoU>=.25 preserving occurrence history",
+    "Per-class broadband (high/low rustle) coverage and matched/censored admission delays"
+  ],
+  "secondary": [
+    "False attention",
+    "Source-deletion attention/identity",
+    "Established prototype retention",
+    "Mode/detection parity with guarded/adaptive"
+  ],
+  "uncertainty": "10000 paired seed-bootstrap draws RNG731; descriptions conditional on fixed synthetic sources",
+  "limitations": [
+    "Procedural sources",
+    "No independent overlap masker or contaminated startup (tracked ch-6w4.10.4.2.3)",
+    "One-off first-novel attention follows unchanged candidate path",
+    "Not a validated live default"
+  ]
+}

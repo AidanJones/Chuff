@@ -1,0 +1,56 @@
+{
+  "schema": "chuff.startup-overlap-protocol.v1",
+  "task": "ch-6w4.10.4.2.3",
+  "development_observation": "observed seeds 4200-4209 provisional transition study",
+  "evaluation_seeds": [
+    4300,
+    4301,
+    4302,
+    4303,
+    4304
+  ],
+  "frozen_before_evaluation": true,
+  "cases": [
+    "stationary_clean_single",
+    "stationary_contaminated_single",
+    "stationary_clean_overlap",
+    "stationary_contaminated_overlap",
+    "stationary_fast_clean_single",
+    "stationary_fast_clean_overlap",
+    "stationary_fast_contaminated_overlap"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "adaptive_gain",
+    "guarded_gain",
+    "provisional_gain"
+  ],
+  "rounds": 120,
+  "warmup": 6,
+  "snr_db": -6.0,
+  "snr_reference": "target current source versus residual after channel",
+  "masker_probability": 0.3,
+  "masker_snr_db": 0.0,
+  "contaminated_warmup_windows": 3,
+  "information_boundary": "Only mixture audio reaches actors; truth, phases, SNR targets, stems, masker schedule and contamination flags are evaluator-only",
+  "primary": [
+    "Target localized repeat identity/localization",
+    "False attention/admissions split by masker-only versus empty background",
+    "Startup contamination, background transition and overlap effects separated by factorial cases"
+  ],
+  "secondary": [
+    "Source-deletion attention/identity (current target removed; residual may contain masker)",
+    "Established memory retention",
+    "Overlap residual count",
+    "Matched no-target controls"
+  ],
+  "uncertainty": "10000 paired seed-bootstrap draws RNG731; conditional on fixed procedural sources",
+  "limitations": [
+    "Masker is another procedural factory and is not a clean target; residual contains overlapping masker",
+    "Single masker SNR 0dB input",
+    "No field/recorded-audio or semantic claim"
+  ]
+}

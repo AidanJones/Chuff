@@ -1,0 +1,610 @@
+{
+  "schema": "chuff.active-support-analysis.v1",
+  "entries": [
+    {
+      "suite": "active/control",
+      "seeds": 3,
+      "episodes": 0,
+      "whole_episode_snr": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "active_support_snr": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "active_fraction": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "window_ratios": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p10": null,
+        "p90": null,
+        "undefined_fraction": {
+          "mean": 0.0,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "modes": {
+        "quiet_band": {
+          "episode_detection": null,
+          "first_episode_novel_attention": null,
+          "repeat_identity": null,
+          "source_dependent_repeat": null,
+          "strict_episode_exclusion": null,
+          "deletion_repeat_identity": null,
+          "background_attention": {
+            "mean": 0.5603174603174602,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.5047619047619047,
+              0.6
+            ]
+          },
+          "background_admissions": {
+            "mean": 12.333333333333334,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              12.0,
+              13.0
+            ]
+          }
+        },
+        "adaptive_gain": {
+          "episode_detection": null,
+          "first_episode_novel_attention": null,
+          "repeat_identity": null,
+          "source_dependent_repeat": null,
+          "strict_episode_exclusion": null,
+          "deletion_repeat_identity": null,
+          "background_attention": {
+            "mean": 0.5031746031746032,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.4857142857142857,
+              0.5333333333333333
+            ]
+          },
+          "background_admissions": {
+            "mean": 12.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              9.0,
+              14.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "active/positive",
+      "seeds": 3,
+      "episodes": 60,
+      "whole_episode_snr": {
+        "mean": -11.357665868620762,
+        "std": 4.815599078983248,
+        "min": -23.080243289949824,
+        "max": -6.095910989406258
+      },
+      "active_support_snr": {
+        "mean": -6.00000000028794,
+        "std": 3.751216946686353e-09,
+        "min": -6.000000011265989,
+        "max": -5.999999988101999
+      },
+      "active_fraction": {
+        "mean": 0.43200000000000005,
+        "min": 0.114,
+        "max": 0.866
+      },
+      "window_ratios": {
+        "mean": {
+          "mean": -15.17342846032396,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -17.67618106652263,
+            -13.219046594488937
+          ]
+        },
+        "std": {
+          "mean": 19.51152116312515,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            15.860573119156369,
+            25.301629151202178
+          ]
+        },
+        "min": {
+          "mean": -81.18898755447134,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -105.1986889938753,
+            -64.11601508860986
+          ]
+        },
+        "max": {
+          "mean": 7.7047941755644365,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            6.537715613223594,
+            8.450359075977085
+          ]
+        },
+        "p10": {
+          "mean": -40.43788211426371,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -66.32712798557462,
+            -24.923965017285354
+          ]
+        },
+        "p90": {
+          "mean": -1.8009452676526756,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -2.9269674014107436,
+            -1.185978238206015
+          ]
+        },
+        "undefined_fraction": {
+          "mean": 0.10666666666666667,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            0.08,
+            0.12
+          ]
+        }
+      },
+      "modes": {
+        "quiet_band": {
+          "episode_detection": {
+            "mean": 0.9499999999999998,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.9,
+              1.0
+            ]
+          },
+          "first_episode_novel_attention": {
+            "mean": 1.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "repeat_identity": {
+            "mean": 0.3,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.20000000000000004,
+              0.4000000000000001
+            ]
+          },
+          "source_dependent_repeat": {
+            "mean": 0.19999999999999998,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.10000000000000002,
+              0.3
+            ]
+          },
+          "strict_episode_exclusion": {
+            "mean": 0.13333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.10000000000000002,
+              0.20000000000000004
+            ]
+          },
+          "deletion_repeat_identity": {
+            "mean": 0.16666666666666666,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.10000000000000002,
+              0.20000000000000004
+            ]
+          },
+          "background_attention": {
+            "mean": 0.5242424242424243,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.48181818181818176,
+              0.5545454545454546
+            ]
+          },
+          "background_admissions": {
+            "mean": 4.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              3.0,
+              6.0
+            ]
+          }
+        },
+        "adaptive_gain": {
+          "episode_detection": {
+            "mean": 0.9166666666666666,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.85,
+              0.9499999999999998
+            ]
+          },
+          "first_episode_novel_attention": {
+            "mean": 0.8666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.6,
+              1.0
+            ]
+          },
+          "repeat_identity": {
+            "mean": 0.06666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.10000000000000002
+            ]
+          },
+          "source_dependent_repeat": {
+            "mean": 0.06666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.10000000000000002
+            ]
+          },
+          "strict_episode_exclusion": {
+            "mean": 0.03333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.10000000000000002
+            ]
+          },
+          "deletion_repeat_identity": {
+            "mean": 0.03333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.10000000000000002
+            ]
+          },
+          "background_attention": {
+            "mean": 0.5121212121212121,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.4909090909090909,
+              0.5454545454545454
+            ]
+          },
+          "background_admissions": {
+            "mean": 4.666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              3.0,
+              6.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "whole/control",
+      "seeds": 3,
+      "episodes": 0,
+      "whole_episode_snr": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "active_support_snr": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "active_fraction": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "window_ratios": {
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p10": null,
+        "p90": null,
+        "undefined_fraction": {
+          "mean": 0.0,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "modes": {
+        "quiet_band": {
+          "episode_detection": null,
+          "first_episode_novel_attention": null,
+          "repeat_identity": null,
+          "source_dependent_repeat": null,
+          "strict_episode_exclusion": null,
+          "deletion_repeat_identity": null,
+          "background_attention": {
+            "mean": 0.5603174603174602,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.5047619047619047,
+              0.6
+            ]
+          },
+          "background_admissions": {
+            "mean": 12.333333333333334,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              12.0,
+              13.0
+            ]
+          }
+        },
+        "adaptive_gain": {
+          "episode_detection": null,
+          "first_episode_novel_attention": null,
+          "repeat_identity": null,
+          "source_dependent_repeat": null,
+          "strict_episode_exclusion": null,
+          "deletion_repeat_identity": null,
+          "background_attention": {
+            "mean": 0.5031746031746032,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.4857142857142857,
+              0.5333333333333333
+            ]
+          },
+          "background_admissions": {
+            "mean": 12.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              9.0,
+              14.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "suite": "whole/positive",
+      "seeds": 3,
+      "episodes": 60,
+      "whole_episode_snr": {
+        "mean": -6.000000002122195,
+        "std": 3.175428781803439e-08,
+        "min": -6.0000001534687195,
+        "max": -5.999999914150544
+      },
+      "active_support_snr": {
+        "mean": -0.6423341338334668,
+        "std": 4.81559908432813,
+        "min": -5.904089022000539,
+        "max": 11.080243291530184
+      },
+      "active_fraction": {
+        "mean": 0.43200000000000005,
+        "min": 0.114,
+        "max": 0.866
+      },
+      "window_ratios": {
+        "mean": {
+          "mean": -9.896575412914377,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -12.076760553844588,
+            -8.069111837805234
+          ]
+        },
+        "std": {
+          "mean": 17.59599415211395,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            14.184713112348357,
+            23.356788556666444
+          ]
+        },
+        "min": {
+          "mean": -69.94375953423594,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -95.92712049980001,
+            -56.30891068547257
+          ]
+        },
+        "max": {
+          "mean": 8.768360787364296,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            8.473729452886774,
+            9.11271003681618
+          ]
+        },
+        "p10": {
+          "mean": -30.837426495306314,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            -57.011890941348696,
+            -17.58508530561772
+          ]
+        },
+        "p90": {
+          "mean": 3.388774157951476,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            1.2790025181524245,
+            4.866405802814754
+          ]
+        },
+        "undefined_fraction": {
+          "mean": 0.10666666666666667,
+          "paired_seeds": 3,
+          "bootstrap_95": [
+            0.08,
+            0.12
+          ]
+        }
+      },
+      "modes": {
+        "quiet_band": {
+          "episode_detection": {
+            "mean": 0.9833333333333334,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.9499999999999998,
+              1.0
+            ]
+          },
+          "first_episode_novel_attention": {
+            "mean": 1.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "repeat_identity": {
+            "mean": 0.5666666666666668,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.4000000000000001,
+              0.8000000000000002
+            ]
+          },
+          "source_dependent_repeat": {
+            "mean": 0.5,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.3,
+              0.8000000000000002
+            ]
+          },
+          "strict_episode_exclusion": {
+            "mean": 0.4333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.3,
+              0.6
+            ]
+          },
+          "deletion_repeat_identity": {
+            "mean": 0.13333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.20000000000000004
+            ]
+          },
+          "background_attention": {
+            "mean": 0.5181818181818182,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.4727272727272727,
+              0.5454545454545454
+            ]
+          },
+          "background_admissions": {
+            "mean": 4.666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              3.0,
+              6.0
+            ]
+          }
+        },
+        "adaptive_gain": {
+          "episode_detection": {
+            "mean": 1.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "first_episode_novel_attention": {
+            "mean": 0.9333333333333332,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.8000000000000002,
+              1.0
+            ]
+          },
+          "repeat_identity": {
+            "mean": 0.16666666666666666,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.10000000000000002,
+              0.3
+            ]
+          },
+          "source_dependent_repeat": {
+            "mean": 0.16666666666666666,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.10000000000000002,
+              0.3
+            ]
+          },
+          "strict_episode_exclusion": {
+            "mean": 0.13333333333333333,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "deletion_repeat_identity": {
+            "mean": 0.06666666666666667,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.0,
+              0.10000000000000002
+            ]
+          },
+          "background_attention": {
+            "mean": 0.5212121212121212,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              0.5,
+              0.5545454545454546
+            ]
+          },
+          "background_admissions": {
+            "mean": 5.0,
+            "paired_seeds": 3,
+            "bootstrap_95": [
+              4.0,
+              6.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "uncertainty": "Equal-seed paired bootstrap within calibration/kind; descriptive conditional on five fixed fold3 foregrounds"
+}

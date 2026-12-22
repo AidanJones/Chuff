@@ -8,8 +8,10 @@ research sequence. Its initial development results are in
 reserved-seed replication and unseen rule families are in
 [paper 12](../papers/12-frozen-context-inference-replication.md); the matched
 context-change audio bridge is in
-[paper 13](../papers/13-matched-context-change-audio.md); task status and
-dependencies live in Beads under `ch-6w4.3.1`.
+[paper 13](../papers/13-matched-context-change-audio.md), and selective
+temporal-model expansion with complexity/null controls is in
+[paper 14](../papers/14-selective-temporal-model-expansion.md); task status
+and dependencies live in Beads under `ch-6w4.3.1`.
 
 Nine open-ended investigative tracks behind Chuff's design choices,
 organised into three themes. Each item below carries: the original
@@ -20,6 +22,21 @@ it isn't.
 
 Two of the nine (1.3 and 3.2) now have a first computational answer,
 not just a citation — see `python/src/chuff_mpu/sim/two_unit_demo.py`.
+
+
+> **Audio-learning programme update (22 December 2026):** the `ch-6w4*`
+> software programme is complete across papers 01–15 and the archived
+> development/evaluation result directories under `papers/results/`
+> (`masked-events/` and `open-world/`), including extended recorded catalog,
+> active-support calibration, published-frontend/continuous-STFT/MCRA drift
+> studies, fixed-region attribution, mixture-only admission diagnostic,
+> integrated aligned matching (procedural and recorded-speech follow-ups),
+> sustained tracking, and token context/action/unresolved/information-seeking/
+> selective-expansion/importance policy studies. The only open task in the
+> tree is the physical bench measurement `ch-6w4.5` listed in
+> `HUMAN_TODO.md`; it requires real microphone/speaker/MCU hardware. See
+> `shared/audio_learning_plan.md` and papers 01–15 for details.
+
 
 ## Theme 1 — Ethology & Bio-Acoustics of Mimicry
 

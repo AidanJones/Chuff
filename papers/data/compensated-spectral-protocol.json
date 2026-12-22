@@ -1,0 +1,53 @@
+{
+  "schema": "chuff.compensated-spectral-protocol.v1",
+  "task": "ch-6w4.10.4.2.4",
+  "observed_anomaly": {
+    "seed": 2409,
+    "case": "spectral_fast",
+    "kind": "control",
+    "observed_step": 62,
+    "archive": "papers/results/masked-events/guarded-transition-evaluation"
+  },
+  "evaluation_seeds": [
+    4400,
+    4401,
+    4402,
+    4403,
+    4404
+  ],
+  "frozen_before_evaluation": true,
+  "cases": [
+    "stationary",
+    "stationary_fast",
+    "spectral_fast"
+  ],
+  "kinds": [
+    "positive",
+    "control"
+  ],
+  "modes": [
+    "quiet_band",
+    "spectral_gain",
+    "adaptive_gain",
+    "provisional_gain"
+  ],
+  "rounds": 120,
+  "snr_db": -6.0,
+  "snr_reference": "post_channel_residual",
+  "adaptive_baselines": [
+    "quiet-band shared-noise unnormalized",
+    "fixed spectral-gain template",
+    "adaptive mode selector",
+    "provisional guarded guard"
+  ],
+  "primary": [
+    "Observed seed2409 false prototype timing/evidence reproduction",
+    "Fresh spectral_fast matched positive/control admissions, source deletion, class coverage and stationary controls"
+  ],
+  "uncertainty": "10000 paired seed-bootstrap draws RNG731; conditional on fixed procedural sources",
+  "limitations": [
+    "Observed anomaly is a single seed; no tuning on seed2409",
+    "Fixed spectral template mismatch under spectrum transition; not field robustness",
+    "Procedural sources and one mixer seed per stream"
+  ]
+}

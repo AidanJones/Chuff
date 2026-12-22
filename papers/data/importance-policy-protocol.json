@@ -1,0 +1,86 @@
+{
+  "schema": "chuff.importance-policy-protocol.v1",
+  "task": "ch-6w4.3",
+  "conditions": [
+    "unchanged",
+    "recurring_useful",
+    "recurring_nuisance",
+    "random_distractors",
+    "one_off_foreground"
+  ],
+  "policies": [
+    "recurrence",
+    "learning_progress",
+    "learning_progress_importance"
+  ],
+  "development_seeds": [
+    7400,
+    7401
+  ],
+  "evaluation_seeds": [
+    7500,
+    7501,
+    7502,
+    7503,
+    7504,
+    7505,
+    7506,
+    7507,
+    7508,
+    7509
+  ],
+  "frozen_before_evaluation": true,
+  "steps": 128,
+  "known_tokens": [
+    0,
+    1,
+    2
+  ],
+  "novel_token": 3,
+  "event_slots": [
+    20,
+    32,
+    44,
+    56,
+    68,
+    80,
+    92,
+    104
+  ],
+  "event_block_length": 4,
+  "random_change_start": 48,
+  "random_change_stop": 80,
+  "scenario_namespace": 911,
+  "budgets": {
+    "permanent_prototypes": 4,
+    "pending_entries": 8,
+    "pending_ttl_steps": 16,
+    "response_buffer_entries": 4,
+    "response_ttl_steps": 3
+  },
+  "learning_progress": {
+    "sightings": 3,
+    "density_window": 8,
+    "min_window_density": 0.45,
+    "min_nll_improvement": 0.25,
+    "max_recent_nll": 0.6,
+    "predictor": "online_order1 continuation trained on A/B prototype tables"
+  },
+  "importance": "Explicit external feedback bit supplied one step after declared important-event onsets: recurring_useful slots+1 and one_off_foreground step49. Only learning_progress_importance reads it; recurrence and learning_progress ignore it. Feedback triggers bounded short-term immediate response (TTL3, capacity4) and never bypasses permanent-admission requirements. No tonality or prediction error is assumed to equal human value.",
+  "memory": "Permanent prototypes, pending entries and one-off response entries are equal explicit slots, not total RAM; feedback is the only supplied relevance signal.",
+  "metrics": [
+    "Permanent novel admissions",
+    "False admissions",
+    "Repeat recognition after admission",
+    "Unresolved coverage",
+    "Immediate attention and feedback response latency",
+    "Separate immediate response versus permanent memory"
+  ],
+  "scope": "Synthetic token/event policy comparison; no audio, semantic-relevance or deployed learner change",
+  "limitations": [
+    "Single reserved novel symbol (alphabet 4)",
+    "Operational recurring nuisance is stochastic/unpredictable recurring symbols, not semantic nuisance annotation",
+    "Recurring useful and one-off importance events use supplied external feedback; mixture-only baselines do not receive it",
+    "Random distractors are IID uniform over four tokens in the declared middle phase"
+  ]
+}

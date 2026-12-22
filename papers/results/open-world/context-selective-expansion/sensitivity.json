@@ -1,0 +1,1221 @@
+{
+  "schema": "chuff.context-expansion-sensitivity.v1",
+  "primary": {
+    "selection_window": 32,
+    "complexity_penalty_per_cell": 0.06,
+    "switch_margin": 1.5,
+    "sustained_steps": 12
+  },
+  "entries": [
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10554514549261468,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5042819001188993,
+      "return_nll": 0.12012127758893734,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.335103927075845,
+      "return_nll": 0.3236591157853435,
+      "expansion_mid_seed_fraction": 0.16666666666666666,
+      "mean_mid_proposals": 0.16666666666666666
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5065805066416069,
+      "return_nll": 0.13726905494948186,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9498931469821877,
+      "return_nll": 0.30977484114308973,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7746916785582585,
+      "return_nll": 0.1450912994578674,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 2.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.02,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12519689005227605,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5042819001188993,
+      "return_nll": 0.1190617847668052,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3329268349650265,
+      "return_nll": 0.3227134735564966,
+      "expansion_mid_seed_fraction": 0.06666666666666667,
+      "mean_mid_proposals": 0.06666666666666667
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5259882492159657,
+      "return_nll": 0.1358978155031229,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.30977484114308973,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7914814456627854,
+      "return_nll": 0.14386584577650602,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 2.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.04,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12519689005227605,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5088347947906741,
+      "return_nll": 0.1190617847668052,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.332057980249059,
+      "return_nll": 0.32625139904796213,
+      "expansion_mid_seed_fraction": 0.03333333333333333,
+      "mean_mid_proposals": 0.03333333333333333
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5591059487169924,
+      "return_nll": 0.13604359609926847,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.3095711209887496,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7980898794057161,
+      "return_nll": 0.16498918983355154,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.06,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.522787959738329,
+      "return_nll": 0.11772838803030256,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3282448802842908,
+      "return_nll": 0.32203584998833734,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.14685719492633764,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.6163007164507566,
+      "return_nll": 0.1361270677410404,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.3088587327960595,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7980898794057161,
+      "return_nll": 0.16498918983355154,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.08,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5396076098676147,
+      "return_nll": 0.11606189671583479,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3280847147912909,
+      "return_nll": 0.31309372045623857,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.14685719492633764,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.6723611664889714,
+      "return_nll": 0.1346100681537731,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9940333663344632,
+      "return_nll": 0.3082580778187342,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.81232389817576,
+      "return_nll": 0.16507262099468376,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "complexity_penalty_per_cell",
+      "value": 0.12,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5384249661081278,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.03333333333333333,
+      "mean_mid_proposals": 0.03333333333333333
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.4758881436427493,
+      "return_nll": 0.11606189671583479,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3076625202435828,
+      "return_nll": 0.24335292124711483,
+      "expansion_mid_seed_fraction": 0.16666666666666666,
+      "mean_mid_proposals": 0.16666666666666666
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.32119292564740387,
+      "return_nll": 0.144149532787161,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5070809189844357,
+      "return_nll": 0.13282132805410493,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9063257627082841,
+      "return_nll": 0.302238850167686,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7608940798045438,
+      "return_nll": 0.1602751107275141,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 6,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.4644878777034689,
+      "return_nll": 0.12244861493722757,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5088347947906741,
+      "return_nll": 0.1190617847668052,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.332057980249059,
+      "return_nll": 0.32625139904796213,
+      "expansion_mid_seed_fraction": 0.03333333333333333,
+      "mean_mid_proposals": 0.03333333333333333
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5591059487169924,
+      "return_nll": 0.13604359609926847,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.3095711209887496,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7980898794057161,
+      "return_nll": 0.16498918983355154,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 12,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5441605024171045,
+      "return_nll": 0.12095438349132366,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3502805657323453,
+      "return_nll": 0.39085317303582806,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.4476833715818792,
+      "return_nll": 0.14841043892671718,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.6154842026660142,
+      "return_nll": 0.13808699140663658,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 1.0281711718358462,
+      "return_nll": 0.31338910044818064,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.8530863366788568,
+      "return_nll": 0.16708710752243938,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "sustained_steps",
+      "value": 18,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5268044138934057,
+      "return_nll": 0.1250912727575732,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5042819001188993,
+      "return_nll": 0.11772838803030256,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3292140217503403,
+      "return_nll": 0.320807609138825,
+      "expansion_mid_seed_fraction": 0.03333333333333333,
+      "mean_mid_proposals": 0.03333333333333333
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.14685719492633764,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5591059487169924,
+      "return_nll": 0.13604359609926847,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.3095711209887496,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7818474595490461,
+      "return_nll": 0.14886733874248362,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.0,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.5088347947906741,
+      "return_nll": 0.1190617847668052,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.332057980249059,
+      "return_nll": 0.32625139904796213,
+      "expansion_mid_seed_fraction": 0.03333333333333333,
+      "mean_mid_proposals": 0.03333333333333333
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5591059487169924,
+      "return_nll": 0.13604359609926847,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9646437536018226,
+      "return_nll": 0.3095711209887496,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7980898794057161,
+      "return_nll": 0.16498918983355154,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 1.5,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12411431804574387,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unchanged",
+      "family": "observed",
+      "middle_nll": 0.03046504146970508,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "known_context",
+      "family": "observed",
+      "middle_nll": 0.17978021902950278,
+      "return_nll": 0.17896901233929513,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "rapid_known_switch",
+      "family": "observed",
+      "middle_nll": 0.5358008320579631,
+      "return_nll": 0.10573485376653334,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unsupported_rule",
+      "family": "observed",
+      "middle_nll": 0.522787959738329,
+      "return_nll": 0.1190617847668052,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "stochastic",
+      "family": "observed",
+      "middle_nll": 1.3320977495294855,
+      "return_nll": 0.32852393041187755,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "new_symbol",
+      "family": "observed",
+      "middle_nll": 0.3792920816507802,
+      "return_nll": 0.1467737629855965,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "one_off",
+      "family": "observed",
+      "middle_nll": 0.11215098234241339,
+      "return_nll": 0.03046504146970508,
+      "expansion_mid_seed_fraction": 0.0,
+      "mean_mid_proposals": 0.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unseen_period4",
+      "family": "unseen",
+      "middle_nll": 0.5591059487169924,
+      "return_nll": 0.1358978155031229,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unseen_balanced_order2",
+      "family": "unseen",
+      "middle_nll": 0.9676370066870231,
+      "return_nll": 0.30977484114308973,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unseen_order3",
+      "family": "unseen",
+      "middle_nll": 0.7980898794057161,
+      "return_nll": 0.16498918983355154,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    },
+    {
+      "parameter": "switch_margin",
+      "value": 2.0,
+      "case": "unseen_period5",
+      "family": "unseen",
+      "middle_nll": 0.5056482429659663,
+      "return_nll": 0.12519689005227605,
+      "expansion_mid_seed_fraction": 1.0,
+      "mean_mid_proposals": 1.0
+    }
+  ]
+}

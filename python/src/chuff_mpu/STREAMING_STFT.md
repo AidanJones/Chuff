@@ -43,13 +43,15 @@ A unit impulse at sample 15,999 is omitted by separate unpadded one-second
 clips, but appears in the continuous frame emitted after the next push.
 This establishes framing behavior, not improved event identity or relevance.
 
-Beads ch-6w4.7.3.1 tracks this primitive. Learner integration must explicitly
-define decision ownership, floor estimation, smoothing, latency and schema
-before using these frames with PCEN/MCRA. Repartitioning frames alone does
-not guarantee chunk-invariant learner decisions: the current detector's
-within-window statistics and candidate tick timing depend on clip boundaries.
-That integration and a separately frozen behavior comparison remain under
-ch-6w4.7.3.2 and its parent.
+Beads ch-6w4.7.3.1 delivered this primitive. Learner integration
+(`ch-6w4.7.3.2`, section below) explicitly defines decision ownership, floor
+estimation, smoothing, latency and schema before using these frames with
+PCEN/MCRA. Repartitioning frames alone does not guarantee chunk-invariant
+learner decisions: the detector's within-window statistics and candidate tick
+timing depended on clip boundaries. That integration and the separately frozen
+behavior comparison are archived under
+`papers/results/masked-events/continuous-frame-window-comparison/` and
+documented in paper 08; parent ch-6w4.7 is closed.
 
 ## Continuous frame window adapter (ch-6w4.7.3.2)
 
@@ -91,3 +93,16 @@ ownership rule, window slicing, tail handling, an event crossing a
 window boundary being split at the boundary, no-op chunk
 repartitioning (identical windows/observations), frame-consumption
 accounting, and one end-to-end run with `attention.ForegroundLearner`.
+
+## Frozen clip-API comparison (ch-6w4.7.3)
+
+`sim.continuous_frame_comparison` pushed source-disjoint fold-3 recorded
+streams (seeds 4500–4501, positive/no-target, 210 windows each) through the
+adapter in 16,000-sample and 137-sample chunks for quiet-band and adaptive-gain
+learners. Every observation (status, salience, novelty, prototype ID, region
+timing, embedding, memory size) exactly matched direct frozen clip-API calls;
+counts and background/identity behavior are identical. Decision latency was
+0 samples for aligned 16,000-sample pushes and at most 136 samples (mean 67.4)
+for 137-sample chunks, with no padded tail. Evidence is archived in
+`papers/results/masked-events/continuous-frame-window-comparison/`; existing
+clip learners and archived comparisons are unchanged.

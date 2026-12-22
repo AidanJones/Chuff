@@ -1,0 +1,5051 @@
+{
+  "schema": "chuff.admission-evidence-report.v1",
+  "protocol": {
+    "schema": "chuff.admission-evidence-diagnostic.v1",
+    "task": "ch-6w4.10.9",
+    "inputs": {
+      "evaluation": "published-evaluation/observations.jsonl.gz",
+      "probes": "published-feature-dependence/probes.jsonl.gz",
+      "vectors": "published-feature-dependence/vectors/"
+    },
+    "scope": "Observed-data diagnostic only; mixture-only features from learner-owned observations and stored vectors; evaluator bed probes/labels never enter features",
+    "feature_definition": {
+      "salience": "learner observation salience",
+      "novelty": "learner observation novelty",
+      "region_duration_s": "detected region stop minus start",
+      "band_entropy": "mean normalized entropy of three-segment actual band profile",
+      "peak_band_fraction": "mean top-4 band energy fraction of actual profile",
+      "temporal_cosine": "cosine between first and third actual temporal segments",
+      "distance_to_stored": "learner-owned distance to candidate stored vector",
+      "candidate_gap_ticks": "ticks since previous candidate observation",
+      "hits_before": "candidate hit count before observation",
+      "attention_rate_prev10": "own prior-10-window detected-status rate",
+      "admission_rate_prev10": "own prior-10-window learned-status rate",
+      "recent_embedding_similarity": "max cosine to previous 20 own actual candidate embeddings"
+    },
+    "evaluation_label": "evaluator-only bed probe feature matches stored vector conditional on actual feature matching stored vector",
+    "uncertainty": "Descriptive observed-data counts and deterministic feature AUC/mann-whitney differences; no causal or field claim",
+    "limitations": [
+      "Observed fold4 recordings already inspected in papers 08-10",
+      "No new source-disjoint policy evaluation; no admission rule selected",
+      "Some recordings/regions contain other real sound energy",
+      "One-off/broadband recordings are counterexample categories, not semantic labels"
+    ],
+    "decision": "No policy threshold proposed before a fresh source-disjoint evaluation"
+  },
+  "modes": {
+    "adaptive_gain": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 2315,
+          "actual_matches": 2315,
+          "bed_matches": 1238,
+          "conditional_bed_rate": 0.5347732181425486,
+          "without_current_matches": 1240,
+          "contexts": {
+            "gap_without_tail": 480,
+            "recording": 1343,
+            "gap_with_tail": 59,
+            "control": 433
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2315,
+              "auc": 0.32801880410342255,
+              "positive_mean": 6.828145627220171,
+              "negative_mean": 12.20053057648832
+            },
+            "novelty": {
+              "n": 2315,
+              "auc": 0.42614296878632835,
+              "positive_mean": 0.48511607600722056,
+              "negative_mean": 0.4809424513561812
+            },
+            "region_duration_s": {
+              "n": 2315,
+              "auc": 0.42589284241063324,
+              "positive_mean": 0.2550210016155089,
+              "negative_mean": 0.29109006499535744
+            },
+            "band_entropy": {
+              "n": 2315,
+              "auc": 0.5140363271997996,
+              "positive_mean": 0.5209853712461701,
+              "negative_mean": 0.5136729078611448
+            },
+            "peak_band_fraction": {
+              "n": 2315,
+              "auc": 0.493984216913193,
+              "positive_mean": 0.7823690783803111,
+              "negative_mean": 0.7893209352129814
+            },
+            "temporal_cosine": {
+              "n": 2315,
+              "auc": 0.6410750259126425,
+              "positive_mean": 0.8158797389052274,
+              "negative_mean": 0.708463215666697
+            },
+            "distance_to_stored": {
+              "n": 2315,
+              "auc": 0.5906638736513051,
+              "positive_mean": 0.036573869680161394,
+              "negative_mean": 0.021188428865750716
+            },
+            "candidate_gap_ticks": {
+              "n": 742,
+              "auc": 0.3571656385077007,
+              "positive_mean": 9.954635108481263,
+              "negative_mean": 19.838297872340426
+            },
+            "hits_before": {
+              "n": 2315,
+              "auc": 0.5956664011652064,
+              "positive_mean": 0.4095315024232633,
+              "negative_mean": 0.2181987000928505
+            },
+            "attention_rate_prev10": {
+              "n": 2315,
+              "auc": 0.41802454913502024,
+              "positive_mean": 0.502816562812524,
+              "negative_mean": 0.5749303621169917
+            },
+            "admission_rate_prev10": {
+              "n": 2315,
+              "auc": 0.4956511010810559,
+              "positive_mean": 0.047892145549657664,
+              "negative_mean": 0.04958217270194987
+            },
+            "recent_embedding_similarity": {
+              "n": 2255,
+              "auc": 0.6293830091447506,
+              "positive_mean": 0.8382054008666145,
+              "negative_mean": 0.7781952664612115
+            }
+          }
+        },
+        "birth": {
+          "windows": 1573,
+          "actual_matches": 1573,
+          "bed_matches": 731,
+          "conditional_bed_rate": 0.46471710108073744,
+          "without_current_matches": 732,
+          "contexts": {
+            "gap_without_tail": 275,
+            "recording": 1015,
+            "gap_with_tail": 33,
+            "control": 250
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1573,
+              "auc": 0.328912010034086,
+              "positive_mean": 6.645752520964073,
+              "negative_mean": 11.819410739092925
+            },
+            "novelty": {
+              "n": 1573,
+              "auc": 0.39362260398828924,
+              "positive_mean": 0.4620535445441626,
+              "negative_mean": 0.4808730273518596
+            },
+            "region_duration_s": {
+              "n": 1573,
+              "auc": 0.42779308596885146,
+              "positive_mean": 0.2466238030095759,
+              "negative_mean": 0.27757007125890737
+            },
+            "band_entropy": {
+              "n": 1573,
+              "auc": 0.5381802171235837,
+              "positive_mean": 0.5415883911001385,
+              "negative_mean": 0.5246027897202284
+            },
+            "peak_band_fraction": {
+              "n": 1573,
+              "auc": 0.4671097738106456,
+              "positive_mean": 0.763516744364281,
+              "negative_mean": 0.7815836109715268
+            },
+            "temporal_cosine": {
+              "n": 1573,
+              "auc": 0.6352164574607394,
+              "positive_mean": 0.7938728720113529,
+              "negative_mean": 0.6877632819840124
+            },
+            "distance_to_stored": {
+              "n": 1573,
+              "auc": 0.49853859126371647,
+              "positive_mean": 5.452410907326434e-09,
+              "negative_mean": 5.944320199964202e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1573,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1573,
+              "auc": 0.38682002657992987,
+              "positive_mean": 0.4657416454954075,
+              "negative_mean": 0.567458432304038
+            },
+            "admission_rate_prev10": {
+              "n": 1573,
+              "auc": 0.48913163564050155,
+              "positive_mean": 0.043912448700410396,
+              "negative_mean": 0.04655581947743468
+            },
+            "recent_embedding_similarity": {
+              "n": 1513,
+              "auc": 0.5895090463059001,
+              "positive_mean": 0.7744936671976794,
+              "negative_mean": 0.741169932720035
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 512,
+          "actual_matches": 512,
+          "bed_matches": 345,
+          "conditional_bed_rate": 0.673828125,
+          "without_current_matches": 346,
+          "contexts": {
+            "gap_with_tail": 19,
+            "gap_without_tail": 131,
+            "recording": 238,
+            "control": 124
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 512,
+              "auc": 0.30700338453527726,
+              "positive_mean": 8.598460177340327,
+              "negative_mean": 16.31523908993411
+            },
+            "novelty": {
+              "n": 512,
+              "auc": 0.3985680812288466,
+              "positive_mean": 0.4250568339790123,
+              "negative_mean": 0.44545873838984323
+            },
+            "region_duration_s": {
+              "n": 512,
+              "auc": 0.3540223900026035,
+              "positive_mean": 0.2588405797101449,
+              "negative_mean": 0.3226586826347305
+            },
+            "band_entropy": {
+              "n": 512,
+              "auc": 0.47973617981428446,
+              "positive_mean": 0.4859410269551236,
+              "negative_mean": 0.4948362545800669
+            },
+            "peak_band_fraction": {
+              "n": 512,
+              "auc": 0.527501518701727,
+              "positive_mean": 0.8115621033160119,
+              "negative_mean": 0.8052630052765184
+            },
+            "temporal_cosine": {
+              "n": 512,
+              "auc": 0.6143365443026989,
+              "positive_mean": 0.8309267960360465,
+              "negative_mean": 0.7703749440486501
+            },
+            "distance_to_stored": {
+              "n": 512,
+              "auc": 0.4346958257398247,
+              "positive_mean": 0.08203128459964805,
+              "negative_mean": 0.09388841815711517
+            },
+            "candidate_gap_ticks": {
+              "n": 512,
+              "auc": 0.23581532586999912,
+              "positive_mean": 14.159420289855072,
+              "negative_mean": 27.508982035928145
+            },
+            "hits_before": {
+              "n": 512,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 512,
+              "auc": 0.44916254447626486,
+              "positive_mean": 0.5585127674258108,
+              "negative_mean": 0.5916167664670658
+            },
+            "admission_rate_prev10": {
+              "n": 512,
+              "auc": 0.4747027683762909,
+              "positive_mean": 0.0529192546583851,
+              "negative_mean": 0.06646706586826347
+            },
+            "recent_embedding_similarity": {
+              "n": 512,
+              "auc": 0.584014579536579,
+              "positive_mean": 0.929957099582018,
+              "negative_mean": 0.9129517338596698
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 230,
+          "actual_matches": 230,
+          "bed_matches": 162,
+          "conditional_bed_rate": 0.7043478260869566,
+          "without_current_matches": 162,
+          "contexts": {
+            "recording": 90,
+            "gap_without_tail": 74,
+            "gap_with_tail": 7,
+            "control": 59
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 230,
+              "auc": 0.2822258533042847,
+              "positive_mean": 3.8810520524161776,
+              "negative_mean": 6.814450890333582
+            },
+            "novelty": {
+              "n": 230,
+              "auc": 0.6169662309368191,
+              "positive_mean": 0.7170861315580062,
+              "negative_mean": 0.56894590837114
+            },
+            "region_duration_s": {
+              "n": 230,
+              "auc": 0.3624727668845316,
+              "positive_mean": 0.2847777777777778,
+              "negative_mean": 0.38097058823529406
+            },
+            "band_entropy": {
+              "n": 230,
+              "auc": 0.6579520697167756,
+              "positive_mean": 0.5026488975866644,
+              "negative_mean": 0.42459585745808387
+            },
+            "peak_band_fraction": {
+              "n": 230,
+              "auc": 0.38507625272331153,
+              "positive_mean": 0.805266995435257,
+              "negative_mean": 0.8459753662526011
+            },
+            "temporal_cosine": {
+              "n": 230,
+              "auc": 0.503721859114016,
+              "positive_mean": 0.8831376709378788,
+              "negative_mean": 0.8127291792113179
+            },
+            "distance_to_stored": {
+              "n": 230,
+              "auc": 0.4974582425562818,
+              "positive_mean": 0.10480033019412871,
+              "negative_mean": 0.10500833898614233
+            },
+            "candidate_gap_ticks": {
+              "n": 230,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 230,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 230,
+              "auc": 0.41898148148148145,
+              "positive_mean": 0.5514991181657848,
+              "negative_mean": 0.6264705882352941
+            },
+            "admission_rate_prev10": {
+              "n": 230,
+              "auc": 0.5095315904139434,
+              "positive_mean": 0.0551440329218107,
+              "negative_mean": 0.04558823529411765
+            },
+            "recent_embedding_similarity": {
+              "n": 230,
+              "auc": 0.5029956427015251,
+              "positive_mean": 0.9067006924409446,
+              "negative_mean": 0.905709986380743
+            }
+          }
+        },
+        "admission": {
+          "windows": 512,
+          "actual_matches": 512,
+          "bed_matches": 345,
+          "conditional_bed_rate": 0.673828125,
+          "without_current_matches": 346,
+          "contexts": {
+            "gap_with_tail": 19,
+            "gap_without_tail": 131,
+            "recording": 238,
+            "control": 124
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 512,
+              "auc": 0.30700338453527726,
+              "positive_mean": 8.598460177340327,
+              "negative_mean": 16.31523908993411
+            },
+            "novelty": {
+              "n": 512,
+              "auc": 0.3985680812288466,
+              "positive_mean": 0.4250568339790123,
+              "negative_mean": 0.44545873838984323
+            },
+            "region_duration_s": {
+              "n": 512,
+              "auc": 0.3540223900026035,
+              "positive_mean": 0.2588405797101449,
+              "negative_mean": 0.3226586826347305
+            },
+            "band_entropy": {
+              "n": 512,
+              "auc": 0.47973617981428446,
+              "positive_mean": 0.4859410269551236,
+              "negative_mean": 0.4948362545800669
+            },
+            "peak_band_fraction": {
+              "n": 512,
+              "auc": 0.527501518701727,
+              "positive_mean": 0.8115621033160119,
+              "negative_mean": 0.8052630052765184
+            },
+            "temporal_cosine": {
+              "n": 512,
+              "auc": 0.6143365443026989,
+              "positive_mean": 0.8309267960360465,
+              "negative_mean": 0.7703749440486501
+            },
+            "distance_to_stored": {
+              "n": 512,
+              "auc": 0.4346958257398247,
+              "positive_mean": 0.08203128459964805,
+              "negative_mean": 0.09388841815711517
+            },
+            "candidate_gap_ticks": {
+              "n": 512,
+              "auc": 0.23581532586999912,
+              "positive_mean": 14.159420289855072,
+              "negative_mean": 27.508982035928145
+            },
+            "hits_before": {
+              "n": 512,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 512,
+              "auc": 0.44916254447626486,
+              "positive_mean": 0.5585127674258108,
+              "negative_mean": 0.5916167664670658
+            },
+            "admission_rate_prev10": {
+              "n": 512,
+              "auc": 0.4747027683762909,
+              "positive_mean": 0.0529192546583851,
+              "negative_mean": 0.06646706586826347
+            },
+            "recent_embedding_similarity": {
+              "n": 512,
+              "auc": 0.584014579536579,
+              "positive_mean": 0.929957099582018,
+              "negative_mean": 0.9129517338596698
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "birth_windows": 227,
+          "birth_actual_matches": 227,
+          "birth_bed_matches": 32,
+          "admission_windows": 27,
+          "admission_actual_matches": 27,
+          "admission_bed_matches": 8,
+          "other_windows": 21,
+          "other_actual_matches": 21,
+          "other_bed_matches": 7
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 96,
+          "birth_actual_matches": 96,
+          "birth_bed_matches": 42,
+          "other_windows": 4,
+          "other_actual_matches": 4,
+          "other_bed_matches": 4,
+          "admission_windows": 34,
+          "admission_actual_matches": 34,
+          "admission_bed_matches": 21
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 109,
+          "birth_actual_matches": 109,
+          "birth_bed_matches": 46,
+          "admission_windows": 52,
+          "admission_actual_matches": 52,
+          "admission_bed_matches": 29,
+          "other_windows": 10,
+          "other_actual_matches": 10,
+          "other_bed_matches": 4
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 236,
+          "birth_actual_matches": 236,
+          "birth_bed_matches": 38,
+          "admission_windows": 56,
+          "admission_actual_matches": 56,
+          "admission_bed_matches": 7,
+          "other_windows": 4,
+          "other_actual_matches": 4,
+          "other_bed_matches": 1
+        },
+        "4-164021-A-1.wav": {
+          "birth_windows": 347,
+          "birth_actual_matches": 347,
+          "birth_bed_matches": 16,
+          "admission_windows": 69,
+          "admission_actual_matches": 69,
+          "admission_bed_matches": 7,
+          "other_windows": 51,
+          "other_actual_matches": 51,
+          "other_bed_matches": 6
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 950,
+        "actual_matches": 950,
+        "bed_matches": 109
+      }
+    },
+    "mcra128-f0-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 1901,
+          "actual_matches": 1901,
+          "bed_matches": 1468,
+          "conditional_bed_rate": 0.7722251446607049,
+          "without_current_matches": 1468,
+          "contexts": {
+            "gap_without_tail": 508,
+            "recording": 776,
+            "gap_with_tail": 110,
+            "control": 507
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1901,
+              "auc": 0.3187255759513187,
+              "positive_mean": 98.10333248734011,
+              "negative_mean": 357.0027852516077
+            },
+            "novelty": {
+              "n": 1901,
+              "auc": 0.6015930300608516,
+              "positive_mean": 0.42082481147158046,
+              "negative_mean": 0.2849412731155237
+            },
+            "region_duration_s": {
+              "n": 1901,
+              "auc": 0.5410276821617132,
+              "positive_mean": 0.46697547683923707,
+              "negative_mean": 0.43375519630484993
+            },
+            "band_entropy": {
+              "n": 1901,
+              "auc": 0.5550638407662151,
+              "positive_mean": 0.6559024394388515,
+              "negative_mean": 0.6394365588395047
+            },
+            "peak_band_fraction": {
+              "n": 1901,
+              "auc": 0.4472440548483113,
+              "positive_mean": 0.6429867092443484,
+              "negative_mean": 0.6735241765648112
+            },
+            "temporal_cosine": {
+              "n": 1901,
+              "auc": 0.5692872110804161,
+              "positive_mean": 0.7755695681921385,
+              "negative_mean": 0.727043053458706
+            },
+            "distance_to_stored": {
+              "n": 1901,
+              "auc": 0.5935680978661011,
+              "positive_mean": 0.03041702681853665,
+              "negative_mean": 0.01580716710972185
+            },
+            "candidate_gap_ticks": {
+              "n": 564,
+              "auc": 0.48650318410797455,
+              "positive_mean": 12.784431137724551,
+              "negative_mean": 15.968253968253968
+            },
+            "hits_before": {
+              "n": 1901,
+              "auc": 0.5978920590770934,
+              "positive_mean": 0.3412806539509537,
+              "negative_mean": 0.14549653579676675
+            },
+            "attention_rate_prev10": {
+              "n": 1901,
+              "auc": 0.4141390463844542,
+              "positive_mean": 0.509739522512002,
+              "negative_mean": 0.5706697459584296
+            },
+            "admission_rate_prev10": {
+              "n": 1901,
+              "auc": 0.5240158012975816,
+              "positive_mean": 0.043519689892305695,
+              "negative_mean": 0.03810623556581986
+            },
+            "recent_embedding_similarity": {
+              "n": 1841,
+              "auc": 0.6228693181818182,
+              "positive_mean": 0.8389322385959578,
+              "negative_mean": 0.8038765293337188
+            }
+          }
+        },
+        "birth": {
+          "windows": 1337,
+          "actual_matches": 1337,
+          "bed_matches": 967,
+          "conditional_bed_rate": 0.7232610321615557,
+          "without_current_matches": 967,
+          "contexts": {
+            "gap_without_tail": 331,
+            "recording": 603,
+            "gap_with_tail": 74,
+            "control": 329
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1337,
+              "auc": 0.32052880181111826,
+              "positive_mean": 116.47190981030882,
+              "negative_mean": 349.4395997582565
+            },
+            "novelty": {
+              "n": 1337,
+              "auc": 0.5593406746974482,
+              "positive_mean": 0.39833961783175387,
+              "negative_mean": 0.282636776324865
+            },
+            "region_duration_s": {
+              "n": 1337,
+              "auc": 0.5108695044579222,
+              "positive_mean": 0.44452533609100314,
+              "negative_mean": 0.435545945945946
+            },
+            "band_entropy": {
+              "n": 1337,
+              "auc": 0.5518264903993962,
+              "positive_mean": 0.6515295892752482,
+              "negative_mean": 0.636620813405327
+            },
+            "peak_band_fraction": {
+              "n": 1337,
+              "auc": 0.4490511193716985,
+              "positive_mean": 0.6492608112650939,
+              "negative_mean": 0.6763105284212466
+            },
+            "temporal_cosine": {
+              "n": 1337,
+              "auc": 0.5577098297884234,
+              "positive_mean": 0.7535856593227156,
+              "negative_mean": 0.7076057459536939
+            },
+            "distance_to_stored": {
+              "n": 1337,
+              "auc": 0.5014785209200928,
+              "positive_mean": 5.065897687780775e-09,
+              "negative_mean": 5.153133822958204e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1337,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1337,
+              "auc": 0.405905698873641,
+              "positive_mean": 0.5015056384497956,
+              "negative_mean": 0.5716216216216217
+            },
+            "admission_rate_prev10": {
+              "n": 1337,
+              "auc": 0.5336146901813913,
+              "positive_mean": 0.04449327817993795,
+              "negative_mean": 0.03567567567567567
+            },
+            "recent_embedding_similarity": {
+              "n": 1277,
+              "auc": 0.5531750052146965,
+              "positive_mean": 0.7941654904579556,
+              "negative_mean": 0.7866848538254322
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 454,
+          "actual_matches": 454,
+          "bed_matches": 412,
+          "conditional_bed_rate": 0.9074889867841409,
+          "without_current_matches": 412,
+          "contexts": {
+            "recording": 140,
+            "gap_without_tail": 130,
+            "gap_with_tail": 36,
+            "control": 148
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 454,
+              "auc": 0.3069810448451225,
+              "positive_mean": 69.05753060953869,
+              "negative_mean": 586.6277450491219
+            },
+            "novelty": {
+              "n": 454,
+              "auc": 0.6461511789181692,
+              "positive_mean": 0.41183809964980894,
+              "negative_mean": 0.29767438485508874
+            },
+            "region_duration_s": {
+              "n": 454,
+              "auc": 0.5906148867313916,
+              "positive_mean": 0.4882135922330097,
+              "negative_mean": 0.40838095238095234
+            },
+            "band_entropy": {
+              "n": 454,
+              "auc": 0.570157189089228,
+              "positive_mean": 0.6574132942373331,
+              "negative_mean": 0.641753846849959
+            },
+            "peak_band_fraction": {
+              "n": 454,
+              "auc": 0.4300161812297735,
+              "positive_mean": 0.6380607820571699,
+              "negative_mean": 0.6778955028470823
+            },
+            "temporal_cosine": {
+              "n": 454,
+              "auc": 0.5008090614886731,
+              "positive_mean": 0.7997780587792862,
+              "negative_mean": 0.818572475110123
+            },
+            "distance_to_stored": {
+              "n": 454,
+              "auc": 0.43683541377716134,
+              "positive_mean": 0.08754124506797678,
+              "negative_mean": 0.09982576723002543
+            },
+            "candidate_gap_ticks": {
+              "n": 454,
+              "auc": 0.33339112343966715,
+              "positive_mean": 15.330097087378642,
+              "negative_mean": 23.452380952380953
+            },
+            "hits_before": {
+              "n": 454,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 454,
+              "auc": 0.5235205732778548,
+              "positive_mean": 0.538170365233472,
+              "negative_mean": 0.5285714285714286
+            },
+            "admission_rate_prev10": {
+              "n": 454,
+              "auc": 0.5092464170134073,
+              "positive_mean": 0.041343042071197406,
+              "negative_mean": 0.04285714285714286
+            },
+            "recent_embedding_similarity": {
+              "n": 454,
+              "auc": 0.5386615811373093,
+              "positive_mean": 0.9216597666038097,
+              "negative_mean": 0.9124755113442298
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 110,
+          "actual_matches": 110,
+          "bed_matches": 89,
+          "conditional_bed_rate": 0.8090909090909091,
+          "without_current_matches": 89,
+          "contexts": {
+            "gap_without_tail": 47,
+            "recording": 33,
+            "control": 30
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 110,
+              "auc": 0.28785446762974853,
+              "positive_mean": 32.98486172715381,
+              "negative_mean": 31.00899101562319
+            },
+            "novelty": {
+              "n": 110,
+              "auc": 0.8461744248261103,
+              "positive_mean": 0.7067316375421674,
+              "negative_mean": 0.3000780883289519
+            },
+            "region_duration_s": {
+              "n": 110,
+              "auc": 0.671482075976458,
+              "positive_mean": 0.6125842696629213,
+              "negative_mean": 0.452952380952381
+            },
+            "band_entropy": {
+              "n": 110,
+              "auc": 0.5066880684858213,
+              "positive_mean": 0.696420124059414,
+              "negative_mean": 0.6844127357064894
+            },
+            "peak_band_fraction": {
+              "n": 110,
+              "auc": 0.507223113964687,
+              "positive_mean": 0.597620701907908,
+              "negative_mean": 0.6156886579583105
+            },
+            "temporal_cosine": {
+              "n": 110,
+              "auc": 0.6286784376672017,
+              "positive_mean": 0.9023621721789596,
+              "negative_mean": 0.8864510566727497
+            },
+            "distance_to_stored": {
+              "n": 110,
+              "auc": 0.30711610486891383,
+              "positive_mean": 0.09646289329081248,
+              "negative_mean": 0.12627710610423706
+            },
+            "candidate_gap_ticks": {
+              "n": 110,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 110,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 110,
+              "auc": 0.22739432851792402,
+              "positive_mean": 0.46758962011771,
+              "negative_mean": 0.6380952380952379
+            },
+            "admission_rate_prev10": {
+              "n": 110,
+              "auc": 0.39753879079721777,
+              "positive_mean": 0.04301765650080257,
+              "negative_mean": 0.07142857142857142
+            },
+            "recent_embedding_similarity": {
+              "n": 110,
+              "auc": 0.6629213483146067,
+              "positive_mean": 0.9121872837862176,
+              "negative_mean": 0.8895795147444134
+            }
+          }
+        },
+        "admission": {
+          "windows": 454,
+          "actual_matches": 454,
+          "bed_matches": 412,
+          "conditional_bed_rate": 0.9074889867841409,
+          "without_current_matches": 412,
+          "contexts": {
+            "recording": 140,
+            "gap_without_tail": 130,
+            "gap_with_tail": 36,
+            "control": 148
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 454,
+              "auc": 0.3069810448451225,
+              "positive_mean": 69.05753060953869,
+              "negative_mean": 586.6277450491219
+            },
+            "novelty": {
+              "n": 454,
+              "auc": 0.6461511789181692,
+              "positive_mean": 0.41183809964980894,
+              "negative_mean": 0.29767438485508874
+            },
+            "region_duration_s": {
+              "n": 454,
+              "auc": 0.5906148867313916,
+              "positive_mean": 0.4882135922330097,
+              "negative_mean": 0.40838095238095234
+            },
+            "band_entropy": {
+              "n": 454,
+              "auc": 0.570157189089228,
+              "positive_mean": 0.6574132942373331,
+              "negative_mean": 0.641753846849959
+            },
+            "peak_band_fraction": {
+              "n": 454,
+              "auc": 0.4300161812297735,
+              "positive_mean": 0.6380607820571699,
+              "negative_mean": 0.6778955028470823
+            },
+            "temporal_cosine": {
+              "n": 454,
+              "auc": 0.5008090614886731,
+              "positive_mean": 0.7997780587792862,
+              "negative_mean": 0.818572475110123
+            },
+            "distance_to_stored": {
+              "n": 454,
+              "auc": 0.43683541377716134,
+              "positive_mean": 0.08754124506797678,
+              "negative_mean": 0.09982576723002543
+            },
+            "candidate_gap_ticks": {
+              "n": 454,
+              "auc": 0.33339112343966715,
+              "positive_mean": 15.330097087378642,
+              "negative_mean": 23.452380952380953
+            },
+            "hits_before": {
+              "n": 454,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 454,
+              "auc": 0.5235205732778548,
+              "positive_mean": 0.538170365233472,
+              "negative_mean": 0.5285714285714286
+            },
+            "admission_rate_prev10": {
+              "n": 454,
+              "auc": 0.5092464170134073,
+              "positive_mean": 0.041343042071197406,
+              "negative_mean": 0.04285714285714286
+            },
+            "recent_embedding_similarity": {
+              "n": 454,
+              "auc": 0.5386615811373093,
+              "positive_mean": 0.9216597666038097,
+              "negative_mean": 0.9124755113442298
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "admission_windows": 36,
+          "admission_actual_matches": 36,
+          "admission_bed_matches": 22,
+          "other_windows": 20,
+          "other_actual_matches": 20,
+          "other_bed_matches": 4,
+          "birth_windows": 144,
+          "birth_actual_matches": 144,
+          "birth_bed_matches": 32
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 101,
+          "birth_actual_matches": 101,
+          "birth_bed_matches": 54,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1,
+          "admission_windows": 42,
+          "admission_actual_matches": 42,
+          "admission_bed_matches": 35
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 120,
+          "birth_actual_matches": 120,
+          "birth_bed_matches": 47,
+          "admission_windows": 15,
+          "admission_actual_matches": 15,
+          "admission_bed_matches": 11,
+          "other_windows": 2,
+          "other_actual_matches": 2,
+          "other_bed_matches": 0
+        },
+        "4-164021-A-1.wav": {
+          "birth_windows": 122,
+          "birth_actual_matches": 122,
+          "birth_bed_matches": 32,
+          "admission_windows": 17,
+          "admission_actual_matches": 17,
+          "admission_bed_matches": 10,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 116,
+          "birth_actual_matches": 116,
+          "birth_bed_matches": 68,
+          "admission_windows": 30,
+          "admission_actual_matches": 30,
+          "admission_bed_matches": 20,
+          "other_windows": 9,
+          "other_actual_matches": 9,
+          "other_bed_matches": 6
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 535,
+        "actual_matches": 535,
+        "bed_matches": 165
+      }
+    },
+    "mcra128-f1-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 3491,
+          "actual_matches": 3491,
+          "bed_matches": 2941,
+          "conditional_bed_rate": 0.8424520194786594,
+          "without_current_matches": 2941,
+          "contexts": {
+            "gap_without_tail": 948,
+            "recording": 1213,
+            "gap_with_tail": 307,
+            "control": 1023
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 3491,
+              "auc": 0.2822886464096937,
+              "positive_mean": 99.856918011278,
+              "negative_mean": 242.8705818743155
+            },
+            "novelty": {
+              "n": 3491,
+              "auc": 0.46223857067787705,
+              "positive_mean": 0.3757096747483011,
+              "negative_mean": 0.336125730601224
+            },
+            "region_duration_s": {
+              "n": 3491,
+              "auc": 0.5727971314642515,
+              "positive_mean": 0.4886501190071404,
+              "negative_mean": 0.4293236363636364
+            },
+            "band_entropy": {
+              "n": 3491,
+              "auc": 0.5655157491267658,
+              "positive_mean": 0.6798997080585851,
+              "negative_mean": 0.6651203905774415
+            },
+            "peak_band_fraction": {
+              "n": 3491,
+              "auc": 0.42327037804086426,
+              "positive_mean": 0.6030301970806001,
+              "negative_mean": 0.6380534192445668
+            },
+            "temporal_cosine": {
+              "n": 3491,
+              "auc": 0.5961262403016908,
+              "positive_mean": 0.7593747301159004,
+              "negative_mean": 0.6898219946217207
+            },
+            "distance_to_stored": {
+              "n": 3491,
+              "auc": 0.5664121665481747,
+              "positive_mean": 0.027140742029829242,
+              "negative_mean": 0.014204049813655141
+            },
+            "candidate_gap_ticks": {
+              "n": 812,
+              "auc": 0.6042448131900735,
+              "positive_mean": 16.84512683578104,
+              "negative_mean": 13.095238095238095
+            },
+            "hits_before": {
+              "n": 3491,
+              "auc": 0.5700649129856882,
+              "positive_mean": 0.254675280516831,
+              "negative_mean": 0.11454545454545455
+            },
+            "attention_rate_prev10": {
+              "n": 3491,
+              "auc": 0.44162035176656056,
+              "positive_mean": 0.5287738216673953,
+              "negative_mean": 0.5654545454545454
+            },
+            "admission_rate_prev10": {
+              "n": 3491,
+              "auc": 0.5307115699669253,
+              "positive_mean": 0.05639035961205291,
+              "negative_mean": 0.049272727272727274
+            },
+            "recent_embedding_similarity": {
+              "n": 3431,
+              "auc": 0.6626423905840775,
+              "positive_mean": 0.7981562461223753,
+              "negative_mean": 0.7426844030742469
+            }
+          }
+        },
+        "birth": {
+          "windows": 2679,
+          "actual_matches": 2679,
+          "bed_matches": 2192,
+          "conditional_bed_rate": 0.8182157521463232,
+          "without_current_matches": 2192,
+          "contexts": {
+            "gap_without_tail": 681,
+            "recording": 1009,
+            "gap_with_tail": 251,
+            "control": 738
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2679,
+              "auc": 0.2720430087381406,
+              "positive_mean": 94.34379128759393,
+              "negative_mean": 254.68684197983626
+            },
+            "novelty": {
+              "n": 2679,
+              "auc": 0.4577331794541285,
+              "positive_mean": 0.3757636857076283,
+              "negative_mean": 0.33510636867194205
+            },
+            "region_duration_s": {
+              "n": 2679,
+              "auc": 0.565238631424332,
+              "positive_mean": 0.47255839416058393,
+              "negative_mean": 0.4208295687885011
+            },
+            "band_entropy": {
+              "n": 2679,
+              "auc": 0.5773561504219188,
+              "positive_mean": 0.6720810815534428,
+              "negative_mean": 0.6534649215860009
+            },
+            "peak_band_fraction": {
+              "n": 2679,
+              "auc": 0.40952633432755287,
+              "positive_mean": 0.6111647906079624,
+              "negative_mean": 0.6519625768098662
+            },
+            "temporal_cosine": {
+              "n": 2679,
+              "auc": 0.5957326623600474,
+              "positive_mean": 0.7409303250923214,
+              "negative_mean": 0.6683518336789517
+            },
+            "distance_to_stored": {
+              "n": 2679,
+              "auc": 0.4988103089075076,
+              "positive_mean": 4.650991519633835e-09,
+              "negative_mean": 4.648571520870876e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 2679,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 2679,
+              "auc": 0.4428849915316477,
+              "positive_mean": 0.5214758211678833,
+              "negative_mean": 0.5589322381930184
+            },
+            "admission_rate_prev10": {
+              "n": 2679,
+              "auc": 0.52981909201277,
+              "positive_mean": 0.054034693256864795,
+              "negative_mean": 0.04784394250513347
+            },
+            "recent_embedding_similarity": {
+              "n": 2619,
+              "auc": 0.6363181942512839,
+              "positive_mean": 0.7626118727888179,
+              "negative_mean": 0.7245856809711155
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 714,
+          "actual_matches": 714,
+          "bed_matches": 668,
+          "conditional_bed_rate": 0.9355742296918768,
+          "without_current_matches": 668,
+          "contexts": {
+            "recording": 176,
+            "gap_with_tail": 51,
+            "gap_without_tail": 231,
+            "control": 256
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 714,
+              "auc": 0.3626008851861494,
+              "positive_mean": 125.85134671865016,
+              "negative_mean": 190.2794808824008
+            },
+            "novelty": {
+              "n": 714,
+              "auc": 0.49344246290028637,
+              "positive_mean": 0.34776933187853076,
+              "negative_mean": 0.33673705484556116
+            },
+            "region_duration_s": {
+              "n": 714,
+              "auc": 0.5308513407966675,
+              "positive_mean": 0.5213892215568863,
+              "negative_mean": 0.4881739130434782
+            },
+            "band_entropy": {
+              "n": 714,
+              "auc": 0.4318536839364749,
+              "positive_mean": 0.6941152643732198,
+              "negative_mean": 0.7388626566886052
+            },
+            "peak_band_fraction": {
+              "n": 714,
+              "auc": 0.5568048685238219,
+              "positive_mean": 0.5880025954418303,
+              "negative_mean": 0.5469128173595927
+            },
+            "temporal_cosine": {
+              "n": 714,
+              "auc": 0.48271934392085397,
+              "positive_mean": 0.8036099118072638,
+              "negative_mean": 0.8417353521550092
+            },
+            "distance_to_stored": {
+              "n": 714,
+              "auc": 0.40607914605571466,
+              "positive_mean": 0.10386603211672883,
+              "negative_mean": 0.1199653632161435
+            },
+            "candidate_gap_ticks": {
+              "n": 714,
+              "auc": 0.5359281437125748,
+              "positive_mean": 18.766467065868262,
+              "negative_mean": 17.565217391304348
+            },
+            "hits_before": {
+              "n": 714,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 714,
+              "auc": 0.4119858109867222,
+              "positive_mean": 0.5559399059024808,
+              "negative_mean": 0.6043478260869566
+            },
+            "admission_rate_prev10": {
+              "n": 714,
+              "auc": 0.5103488674824265,
+              "positive_mean": 0.068562874251497,
+              "negative_mean": 0.06956521739130436
+            },
+            "recent_embedding_similarity": {
+              "n": 714,
+              "auc": 0.5718237438167144,
+              "positive_mean": 0.9012093325899675,
+              "negative_mean": 0.8882987553249136
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 98,
+          "actual_matches": 98,
+          "bed_matches": 81,
+          "conditional_bed_rate": 0.826530612244898,
+          "without_current_matches": 81,
+          "contexts": {
+            "gap_without_tail": 36,
+            "recording": 28,
+            "control": 29,
+            "gap_with_tail": 5
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 98,
+              "auc": 0.1437908496732026,
+              "positive_mean": 34.67784889758485,
+              "negative_mean": 46.67481565310642
+            },
+            "novelty": {
+              "n": 98,
+              "auc": 0.7178649237472767,
+              "positive_mean": 0.6046696378860945,
+              "negative_mean": 0.36367328026715445
+            },
+            "region_duration_s": {
+              "n": 98,
+              "auc": 0.696078431372549,
+              "positive_mean": 0.6541234567901235,
+              "negative_mean": 0.5134117647058825
+            },
+            "band_entropy": {
+              "n": 98,
+              "auc": 0.5461147421931736,
+              "positive_mean": 0.7742507905412488,
+              "negative_mean": 0.7994773998549722
+            },
+            "peak_band_fraction": {
+              "n": 98,
+              "auc": 0.4684095860566449,
+              "positive_mean": 0.5068253684722053,
+              "negative_mean": 0.4862127105626848
+            },
+            "temporal_cosine": {
+              "n": 98,
+              "auc": 0.5679012345679012,
+              "positive_mean": 0.8937084886573149,
+              "negative_mean": 0.8938192847745006
+            },
+            "distance_to_stored": {
+              "n": 98,
+              "auc": 0.4364560639070443,
+              "positive_mean": 0.12886916865159928,
+              "negative_mean": 0.1349304956301997
+            },
+            "candidate_gap_ticks": {
+              "n": 98,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 98,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 98,
+              "auc": 0.26761074800290485,
+              "positive_mean": 0.5022339800117578,
+              "negative_mean": 0.6470588235294118
+            },
+            "admission_rate_prev10": {
+              "n": 98,
+              "auc": 0.41830065359477125,
+              "positive_mean": 0.019753086419753086,
+              "negative_mean": 0.03529411764705882
+            },
+            "recent_embedding_similarity": {
+              "n": 98,
+              "auc": 0.6194625998547567,
+              "positive_mean": 0.8838493595395737,
+              "negative_mean": 0.8671442537033235
+            }
+          }
+        },
+        "admission": {
+          "windows": 714,
+          "actual_matches": 714,
+          "bed_matches": 668,
+          "conditional_bed_rate": 0.9355742296918768,
+          "without_current_matches": 668,
+          "contexts": {
+            "recording": 176,
+            "gap_with_tail": 51,
+            "gap_without_tail": 231,
+            "control": 256
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 714,
+              "auc": 0.3626008851861494,
+              "positive_mean": 125.85134671865016,
+              "negative_mean": 190.2794808824008
+            },
+            "novelty": {
+              "n": 714,
+              "auc": 0.49344246290028637,
+              "positive_mean": 0.34776933187853076,
+              "negative_mean": 0.33673705484556116
+            },
+            "region_duration_s": {
+              "n": 714,
+              "auc": 0.5308513407966675,
+              "positive_mean": 0.5213892215568863,
+              "negative_mean": 0.4881739130434782
+            },
+            "band_entropy": {
+              "n": 714,
+              "auc": 0.4318536839364749,
+              "positive_mean": 0.6941152643732198,
+              "negative_mean": 0.7388626566886052
+            },
+            "peak_band_fraction": {
+              "n": 714,
+              "auc": 0.5568048685238219,
+              "positive_mean": 0.5880025954418303,
+              "negative_mean": 0.5469128173595927
+            },
+            "temporal_cosine": {
+              "n": 714,
+              "auc": 0.48271934392085397,
+              "positive_mean": 0.8036099118072638,
+              "negative_mean": 0.8417353521550092
+            },
+            "distance_to_stored": {
+              "n": 714,
+              "auc": 0.40607914605571466,
+              "positive_mean": 0.10386603211672883,
+              "negative_mean": 0.1199653632161435
+            },
+            "candidate_gap_ticks": {
+              "n": 714,
+              "auc": 0.5359281437125748,
+              "positive_mean": 18.766467065868262,
+              "negative_mean": 17.565217391304348
+            },
+            "hits_before": {
+              "n": 714,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 714,
+              "auc": 0.4119858109867222,
+              "positive_mean": 0.5559399059024808,
+              "negative_mean": 0.6043478260869566
+            },
+            "admission_rate_prev10": {
+              "n": 714,
+              "auc": 0.5103488674824265,
+              "positive_mean": 0.068562874251497,
+              "negative_mean": 0.06956521739130436
+            },
+            "recent_embedding_similarity": {
+              "n": 714,
+              "auc": 0.5718237438167144,
+              "positive_mean": 0.9012093325899675,
+              "negative_mean": 0.8882987553249136
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "birth_windows": 242,
+          "birth_actual_matches": 242,
+          "birth_bed_matches": 87,
+          "other_windows": 17,
+          "other_actual_matches": 17,
+          "other_bed_matches": 2,
+          "admission_windows": 39,
+          "admission_actual_matches": 39,
+          "admission_bed_matches": 14
+        },
+        "4-156843-A-21.wav": {
+          "admission_windows": 57,
+          "admission_actual_matches": 57,
+          "admission_bed_matches": 55,
+          "birth_windows": 174,
+          "birth_actual_matches": 174,
+          "birth_bed_matches": 134,
+          "other_windows": 5,
+          "other_actual_matches": 5,
+          "other_bed_matches": 4
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 219,
+          "birth_actual_matches": 219,
+          "birth_bed_matches": 134,
+          "admission_windows": 29,
+          "admission_actual_matches": 29,
+          "admission_bed_matches": 25,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 204,
+          "birth_actual_matches": 204,
+          "birth_bed_matches": 108,
+          "admission_windows": 24,
+          "admission_actual_matches": 24,
+          "admission_bed_matches": 19,
+          "other_windows": 5,
+          "other_actual_matches": 5,
+          "other_bed_matches": 4
+        },
+        "4-164021-A-1.wav": {
+          "birth_windows": 170,
+          "birth_actual_matches": 170,
+          "birth_bed_matches": 59,
+          "admission_windows": 27,
+          "admission_actual_matches": 27,
+          "admission_bed_matches": 17
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 858,
+        "actual_matches": 858,
+        "bed_matches": 371
+      }
+    },
+    "pcen160-f0-l2.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 1882,
+          "actual_matches": 1882,
+          "bed_matches": 1219,
+          "conditional_bed_rate": 0.6477151965993624,
+          "without_current_matches": 1221,
+          "contexts": {
+            "gap_without_tail": 435,
+            "recording": 923,
+            "gap_with_tail": 107,
+            "control": 417
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1882,
+              "auc": 0.29216639012517986,
+              "positive_mean": 1.7489889773822525,
+              "negative_mean": 2.3798905345130175
+            },
+            "novelty": {
+              "n": 1882,
+              "auc": 0.5250805187349123,
+              "positive_mean": 0.5423363715141303,
+              "negative_mean": 0.49772224697771833
+            },
+            "region_duration_s": {
+              "n": 1882,
+              "auc": 0.582291198804252,
+              "positive_mean": 0.27193437243642327,
+              "negative_mean": 0.24822926093514328
+            },
+            "band_entropy": {
+              "n": 1882,
+              "auc": 0.40471691926597103,
+              "positive_mean": 0.532191377934278,
+              "negative_mean": 0.587707080400218
+            },
+            "peak_band_fraction": {
+              "n": 1882,
+              "auc": 0.5574717550300237,
+              "positive_mean": 0.7394035366286249,
+              "negative_mean": 0.7313263293610455
+            },
+            "temporal_cosine": {
+              "n": 1882,
+              "auc": 0.5768927625319075,
+              "positive_mean": 0.7342028271926856,
+              "negative_mean": 0.7357410192260023
+            },
+            "distance_to_stored": {
+              "n": 1882,
+              "auc": 0.6149230942455861,
+              "positive_mean": 0.03001769036537859,
+              "negative_mean": 0.011101878005077814
+            },
+            "candidate_gap_ticks": {
+              "n": 527,
+              "auc": 0.14269233996140615,
+              "positive_mean": 9.97080291970803,
+              "negative_mean": 29.49137931034483
+            },
+            "hits_before": {
+              "n": 1882,
+              "auc": 0.5810996576329781,
+              "positive_mean": 0.33716160787530763,
+              "negative_mean": 0.17496229260935142
+            },
+            "attention_rate_prev10": {
+              "n": 1882,
+              "auc": 0.5759796188305574,
+              "positive_mean": 0.6482704402515724,
+              "negative_mean": 0.5199095022624434
+            },
+            "admission_rate_prev10": {
+              "n": 1882,
+              "auc": 0.5243529733468449,
+              "positive_mean": 0.037786632290323835,
+              "negative_mean": 0.03137254901960784
+            },
+            "recent_embedding_similarity": {
+              "n": 1822,
+              "auc": 0.4851729396789868,
+              "positive_mean": 0.7761853783843877,
+              "negative_mean": 0.7897347808631772
+            }
+          }
+        },
+        "birth": {
+          "windows": 1355,
+          "actual_matches": 1355,
+          "bed_matches": 808,
+          "conditional_bed_rate": 0.596309963099631,
+          "without_current_matches": 810,
+          "contexts": {
+            "gap_without_tail": 268,
+            "recording": 712,
+            "gap_with_tail": 89,
+            "control": 286
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1355,
+              "auc": 0.31682489546943726,
+              "positive_mean": 1.8000225829100347,
+              "negative_mean": 2.367329920588244
+            },
+            "novelty": {
+              "n": 1355,
+              "auc": 0.4916635744927326,
+              "positive_mean": 0.521891064351738,
+              "negative_mean": 0.509289645952542
+            },
+            "region_duration_s": {
+              "n": 1355,
+              "auc": 0.5516996397994461,
+              "positive_mean": 0.2579653465346535,
+              "negative_mean": 0.24474223034734918
+            },
+            "band_entropy": {
+              "n": 1355,
+              "auc": 0.35658271037341394,
+              "positive_mean": 0.4976024632527743,
+              "negative_mean": 0.5834137168771225
+            },
+            "peak_band_fraction": {
+              "n": 1355,
+              "auc": 0.5921384871576737,
+              "positive_mean": 0.7653976279235025,
+              "negative_mean": 0.7343873945399835
+            },
+            "temporal_cosine": {
+              "n": 1355,
+              "auc": 0.49035694245841405,
+              "positive_mean": 0.6746838678213611,
+              "negative_mean": 0.7286989343402167
+            },
+            "distance_to_stored": {
+              "n": 1355,
+              "auc": 0.5453916049740257,
+              "positive_mean": 7.147123257771403e-09,
+              "negative_mean": 4.8846013772448155e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1355,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1355,
+              "auc": 0.5519519159411371,
+              "positive_mean": 0.6216893564356436,
+              "negative_mean": 0.5243144424131627
+            },
+            "admission_rate_prev10": {
+              "n": 1355,
+              "auc": 0.5221437363114739,
+              "positive_mean": 0.038071664309288065,
+              "negative_mean": 0.03162705667276052
+            },
+            "recent_embedding_similarity": {
+              "n": 1295,
+              "auc": 0.4274497348244227,
+              "positive_mean": 0.6975558140921195,
+              "negative_mean": 0.7558026579160614
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 366,
+          "actual_matches": 366,
+          "bed_matches": 255,
+          "conditional_bed_rate": 0.6967213114754098,
+          "without_current_matches": 255,
+          "contexts": {
+            "recording": 183,
+            "gap_without_tail": 85,
+            "gap_with_tail": 16,
+            "control": 82
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 366,
+              "auc": 0.28101042218689276,
+              "positive_mean": 1.7472029964513418,
+              "negative_mean": 2.478619939777004
+            },
+            "novelty": {
+              "n": 366,
+              "auc": 0.5329270446917506,
+              "positive_mean": 0.499499613163518,
+              "negative_mean": 0.4456380004281396
+            },
+            "region_duration_s": {
+              "n": 366,
+              "auc": 0.5885885885885885,
+              "positive_mean": 0.29501960784313724,
+              "negative_mean": 0.26254054054054055
+            },
+            "band_entropy": {
+              "n": 366,
+              "auc": 0.40169581346051936,
+              "positive_mean": 0.5632102032879822,
+              "negative_mean": 0.605166474167957
+            },
+            "peak_band_fraction": {
+              "n": 366,
+              "auc": 0.5783430489312842,
+              "positive_mean": 0.7347198041549068,
+              "negative_mean": 0.7199005115668582
+            },
+            "temporal_cosine": {
+              "n": 366,
+              "auc": 0.6537007595831126,
+              "positive_mean": 0.805406794763073,
+              "negative_mean": 0.7643777964031149
+            },
+            "distance_to_stored": {
+              "n": 366,
+              "auc": 0.656138491432609,
+              "positive_mean": 0.08641588762314677,
+              "negative_mean": 0.060114055589568685
+            },
+            "candidate_gap_ticks": {
+              "n": 366,
+              "auc": 0.181522699169758,
+              "positive_mean": 15.458823529411765,
+              "negative_mean": 30.774774774774773
+            },
+            "hits_before": {
+              "n": 366,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 366,
+              "auc": 0.6687687687687688,
+              "positive_mean": 0.7284967320261438,
+              "negative_mean": 0.4891891891891893
+            },
+            "admission_rate_prev10": {
+              "n": 366,
+              "auc": 0.542978272390037,
+              "positive_mean": 0.0403921568627451,
+              "negative_mean": 0.02972972972972973
+            },
+            "recent_embedding_similarity": {
+              "n": 366,
+              "auc": 0.32955308249425896,
+              "positive_mean": 0.9241725470804606,
+              "negative_mean": 0.9493958412672602
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 161,
+          "actual_matches": 161,
+          "bed_matches": 156,
+          "conditional_bed_rate": 0.968944099378882,
+          "without_current_matches": 156,
+          "contexts": {
+            "gap_without_tail": 82,
+            "recording": 28,
+            "gap_with_tail": 2,
+            "control": 49
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 161,
+              "auc": 0.4128205128205128,
+              "positive_mean": 1.4875804637343955,
+              "negative_mean": 1.5622289010227495
+            },
+            "novelty": {
+              "n": 161,
+              "auc": 0.8096153846153846,
+              "positive_mean": 0.7182542020693804,
+              "negative_mean": 0.38851907253265383
+            },
+            "region_duration_s": {
+              "n": 161,
+              "auc": 0.5307692307692308,
+              "positive_mean": 0.30655128205128207,
+              "negative_mean": 0.312
+            },
+            "band_entropy": {
+              "n": 161,
+              "auc": 0.49743589743589745,
+              "positive_mean": 0.6606403689436399,
+              "negative_mean": 0.6698025081830588
+            },
+            "peak_band_fraction": {
+              "n": 161,
+              "auc": 0.4717948717948718,
+              "positive_mean": 0.6124235751833492,
+              "negative_mean": 0.6500989538161891
+            },
+            "temporal_cosine": {
+              "n": 161,
+              "auc": 0.6371794871794871,
+              "positive_mean": 0.9260894133566688,
+              "negative_mean": 0.8704086523990456
+            },
+            "distance_to_stored": {
+              "n": 161,
+              "auc": 0.21666666666666667,
+              "positive_mean": 0.09330453485011848,
+              "negative_mean": 0.13757645500950302
+            },
+            "candidate_gap_ticks": {
+              "n": 161,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 161,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 161,
+              "auc": 0.4115384615384615,
+              "positive_mean": 0.6548076923076922,
+              "negative_mean": 0.72
+            },
+            "admission_rate_prev10": {
+              "n": 161,
+              "auc": 0.4544871794871795,
+              "positive_mean": 0.03205128205128205,
+              "negative_mean": 0.04
+            },
+            "recent_embedding_similarity": {
+              "n": 161,
+              "auc": 0.8512820512820513,
+              "positive_mean": 0.9183584551357328,
+              "negative_mean": 0.8624235460550496
+            }
+          }
+        },
+        "admission": {
+          "windows": 366,
+          "actual_matches": 366,
+          "bed_matches": 255,
+          "conditional_bed_rate": 0.6967213114754098,
+          "without_current_matches": 255,
+          "contexts": {
+            "recording": 183,
+            "gap_without_tail": 85,
+            "gap_with_tail": 16,
+            "control": 82
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 366,
+              "auc": 0.28101042218689276,
+              "positive_mean": 1.7472029964513418,
+              "negative_mean": 2.478619939777004
+            },
+            "novelty": {
+              "n": 366,
+              "auc": 0.5329270446917506,
+              "positive_mean": 0.499499613163518,
+              "negative_mean": 0.4456380004281396
+            },
+            "region_duration_s": {
+              "n": 366,
+              "auc": 0.5885885885885885,
+              "positive_mean": 0.29501960784313724,
+              "negative_mean": 0.26254054054054055
+            },
+            "band_entropy": {
+              "n": 366,
+              "auc": 0.40169581346051936,
+              "positive_mean": 0.5632102032879822,
+              "negative_mean": 0.605166474167957
+            },
+            "peak_band_fraction": {
+              "n": 366,
+              "auc": 0.5783430489312842,
+              "positive_mean": 0.7347198041549068,
+              "negative_mean": 0.7199005115668582
+            },
+            "temporal_cosine": {
+              "n": 366,
+              "auc": 0.6537007595831126,
+              "positive_mean": 0.805406794763073,
+              "negative_mean": 0.7643777964031149
+            },
+            "distance_to_stored": {
+              "n": 366,
+              "auc": 0.656138491432609,
+              "positive_mean": 0.08641588762314677,
+              "negative_mean": 0.060114055589568685
+            },
+            "candidate_gap_ticks": {
+              "n": 366,
+              "auc": 0.181522699169758,
+              "positive_mean": 15.458823529411765,
+              "negative_mean": 30.774774774774773
+            },
+            "hits_before": {
+              "n": 366,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 366,
+              "auc": 0.6687687687687688,
+              "positive_mean": 0.7284967320261438,
+              "negative_mean": 0.4891891891891893
+            },
+            "admission_rate_prev10": {
+              "n": 366,
+              "auc": 0.542978272390037,
+              "positive_mean": 0.0403921568627451,
+              "negative_mean": 0.02972972972972973
+            },
+            "recent_embedding_similarity": {
+              "n": 366,
+              "auc": 0.32955308249425896,
+              "positive_mean": 0.9241725470804606,
+              "negative_mean": 0.9493958412672602
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "admission_windows": 18,
+          "admission_actual_matches": 18,
+          "admission_bed_matches": 12,
+          "other_windows": 7,
+          "other_actual_matches": 7,
+          "other_bed_matches": 5,
+          "birth_windows": 107,
+          "birth_actual_matches": 107,
+          "birth_bed_matches": 20
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 132,
+          "birth_actual_matches": 132,
+          "birth_bed_matches": 49,
+          "admission_windows": 53,
+          "admission_actual_matches": 53,
+          "admission_bed_matches": 24,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 130,
+          "birth_actual_matches": 130,
+          "birth_bed_matches": 51,
+          "admission_windows": 35,
+          "admission_actual_matches": 35,
+          "admission_bed_matches": 17,
+          "other_windows": 4,
+          "other_actual_matches": 4,
+          "other_bed_matches": 4
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 169,
+          "birth_actual_matches": 169,
+          "birth_bed_matches": 20,
+          "admission_windows": 40,
+          "admission_actual_matches": 40,
+          "admission_bed_matches": 9,
+          "other_windows": 8,
+          "other_actual_matches": 8,
+          "other_bed_matches": 6
+        },
+        "4-164021-A-1.wav": {
+          "other_windows": 8,
+          "other_actual_matches": 8,
+          "other_bed_matches": 7,
+          "birth_windows": 174,
+          "birth_actual_matches": 174,
+          "birth_bed_matches": 27,
+          "admission_windows": 37,
+          "admission_actual_matches": 37,
+          "admission_bed_matches": 10
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 630,
+        "actual_matches": 630,
+        "bed_matches": 85
+      }
+    },
+    "pcen160-f0-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 1501,
+          "actual_matches": 1501,
+          "bed_matches": 1034,
+          "conditional_bed_rate": 0.6888740839440373,
+          "without_current_matches": 1036,
+          "contexts": {
+            "gap_without_tail": 374,
+            "recording": 698,
+            "gap_with_tail": 77,
+            "control": 352
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1501,
+              "auc": 0.2932107074664822,
+              "positive_mean": 1.5518893882002867,
+              "negative_mean": 2.1389556557654945
+            },
+            "novelty": {
+              "n": 1501,
+              "auc": 0.5149851515289576,
+              "positive_mean": 0.5401863856403233,
+              "negative_mean": 0.507530544758864
+            },
+            "region_duration_s": {
+              "n": 1501,
+              "auc": 0.6236668475267044,
+              "positive_mean": 0.2786441005802707,
+              "negative_mean": 0.2408222698072805
+            },
+            "band_entropy": {
+              "n": 1501,
+              "auc": 0.4186316212376625,
+              "positive_mean": 0.5541245455340563,
+              "negative_mean": 0.6090063471218005
+            },
+            "peak_band_fraction": {
+              "n": 1501,
+              "auc": 0.5433018277908706,
+              "positive_mean": 0.716944938045192,
+              "negative_mean": 0.710220356452827
+            },
+            "temporal_cosine": {
+              "n": 1501,
+              "auc": 0.5779513665977741,
+              "positive_mean": 0.7468281742368983,
+              "negative_mean": 0.7533899869990591
+            },
+            "distance_to_stored": {
+              "n": 1501,
+              "auc": 0.6057875902401849,
+              "positive_mean": 0.03138689394681395,
+              "negative_mean": 0.011287796951052122
+            },
+            "candidate_gap_ticks": {
+              "n": 434,
+              "auc": 0.1125,
+              "positive_mean": 8.531073446327683,
+              "negative_mean": 29.9625
+            },
+            "hits_before": {
+              "n": 1501,
+              "auc": 0.5855267790207879,
+              "positive_mean": 0.34235976789168276,
+              "negative_mean": 0.17130620985010706
+            },
+            "attention_rate_prev10": {
+              "n": 1501,
+              "auc": 0.5626804285968713,
+              "positive_mean": 0.6210186976144424,
+              "negative_mean": 0.5074946466809421
+            },
+            "admission_rate_prev10": {
+              "n": 1501,
+              "auc": 0.5340831431541715,
+              "positive_mean": 0.03339780786589297,
+              "negative_mean": 0.023768736616702358
+            },
+            "recent_embedding_similarity": {
+              "n": 1442,
+              "auc": 0.46815907342488733,
+              "positive_mean": 0.7691894650295391,
+              "negative_mean": 0.7907704926691365
+            }
+          }
+        },
+        "birth": {
+          "windows": 1067,
+          "actual_matches": 1067,
+          "bed_matches": 680,
+          "conditional_bed_rate": 0.6373008434864105,
+          "without_current_matches": 682,
+          "contexts": {
+            "gap_without_tail": 227,
+            "recording": 540,
+            "gap_with_tail": 64,
+            "control": 236
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1067,
+              "auc": 0.312703298373613,
+              "positive_mean": 1.588169519123987,
+              "negative_mean": 2.109587476190896
+            },
+            "novelty": {
+              "n": 1067,
+              "auc": 0.4838064295485636,
+              "positive_mean": 0.5168622691841687,
+              "negative_mean": 0.5158346084353228
+            },
+            "region_duration_s": {
+              "n": 1067,
+              "auc": 0.5900554795561636,
+              "positive_mean": 0.2701176470588235,
+              "negative_mean": 0.24122480620155043
+            },
+            "band_entropy": {
+              "n": 1067,
+              "auc": 0.37360541115671075,
+              "positive_mean": 0.5184604007470606,
+              "negative_mean": 0.6026435803574387
+            },
+            "peak_band_fraction": {
+              "n": 1067,
+              "auc": 0.5739721082231343,
+              "positive_mean": 0.7439826720855445,
+              "negative_mean": 0.7158414874167716
+            },
+            "temporal_cosine": {
+              "n": 1067,
+              "auc": 0.47583219334245325,
+              "positive_mean": 0.6808740587619577,
+              "negative_mean": 0.7486841839187068
+            },
+            "distance_to_stored": {
+              "n": 1067,
+              "auc": 0.5212095303237574,
+              "positive_mean": 6.906423068246436e-09,
+              "negative_mean": 5.590787326345713e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1067,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1067,
+              "auc": 0.5454229366165071,
+              "positive_mean": 0.5908700980392158,
+              "negative_mean": 0.5049095607235142
+            },
+            "admission_rate_prev10": {
+              "n": 1067,
+              "auc": 0.5243806049551604,
+              "positive_mean": 0.03313725490196078,
+              "negative_mean": 0.0248062015503876
+            },
+            "recent_embedding_similarity": {
+              "n": 1008,
+              "auc": 0.40381100211628096,
+              "positive_mean": 0.6859514632983691,
+              "negative_mean": 0.758102395158158
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 288,
+          "actual_matches": 288,
+          "bed_matches": 210,
+          "conditional_bed_rate": 0.7291666666666666,
+          "without_current_matches": 210,
+          "contexts": {
+            "recording": 135,
+            "gap_without_tail": 72,
+            "gap_with_tail": 11,
+            "control": 70
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 288,
+              "auc": 0.2768009768009768,
+              "positive_mean": 1.5336661443594848,
+              "negative_mean": 2.296111169931608
+            },
+            "novelty": {
+              "n": 288,
+              "auc": 0.4971001221001221,
+              "positive_mean": 0.4782041248821077,
+              "negative_mean": 0.46228660604892635
+            },
+            "region_duration_s": {
+              "n": 288,
+              "auc": 0.6546092796092796,
+              "positive_mean": 0.2899047619047619,
+              "negative_mean": 0.24046153846153837
+            },
+            "band_entropy": {
+              "n": 288,
+              "auc": 0.4000610500610501,
+              "positive_mean": 0.5850715783853859,
+              "negative_mean": 0.6369985503409563
+            },
+            "peak_band_fraction": {
+              "n": 288,
+              "auc": 0.5824786324786325,
+              "positive_mean": 0.7102117148698852,
+              "negative_mean": 0.6866568826805917
+            },
+            "temporal_cosine": {
+              "n": 288,
+              "auc": 0.6853479853479854,
+              "positive_mean": 0.8349338502030126,
+              "negative_mean": 0.7741435251978848
+            },
+            "distance_to_stored": {
+              "n": 288,
+              "auc": 0.652014652014652,
+              "positive_mean": 0.09129862239995268,
+              "negative_mean": 0.06436898824750592
+            },
+            "candidate_gap_ticks": {
+              "n": 288,
+              "auc": 0.16007326007326006,
+              "positive_mean": 13.695238095238095,
+              "negative_mean": 30.705128205128204
+            },
+            "hits_before": {
+              "n": 288,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 288,
+              "auc": 0.6442002442002442,
+              "positive_mean": 0.7303174603174603,
+              "negative_mean": 0.5115384615384615
+            },
+            "admission_rate_prev10": {
+              "n": 288,
+              "auc": 0.5851037851037851,
+              "positive_mean": 0.0380952380952381,
+              "negative_mean": 0.017948717948717947
+            },
+            "recent_embedding_similarity": {
+              "n": 288,
+              "auc": 0.34517704517704517,
+              "positive_mean": 0.9190945560247541,
+              "negative_mean": 0.9430967252780497
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 146,
+          "actual_matches": 146,
+          "bed_matches": 144,
+          "conditional_bed_rate": 0.9863013698630136,
+          "without_current_matches": 144,
+          "contexts": {
+            "gap_without_tail": 75,
+            "recording": 23,
+            "gap_with_tail": 2,
+            "control": 46
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 146,
+              "auc": 0.4756944444444444,
+              "positive_mean": 1.4071421116617597,
+              "negative_mean": 1.6926333509718283
+            },
+            "novelty": {
+              "n": 146,
+              "auc": 0.5694444444444444,
+              "positive_mean": 0.7407188436223401,
+              "negative_mean": 0.6652078330516815
+            },
+            "region_duration_s": {
+              "n": 146,
+              "auc": 0.8975694444444444,
+              "positive_mean": 0.30248611111111107,
+              "negative_mean": 0.177
+            },
+            "band_entropy": {
+              "n": 146,
+              "auc": 0.4166666666666667,
+              "positive_mean": 0.6774074730089035,
+              "negative_mean": 0.7485057904787138
+            },
+            "peak_band_fraction": {
+              "n": 146,
+              "auc": 0.5798611111111112,
+              "positive_mean": 0.5990860333186272,
+              "negative_mean": 0.5415069920467277
+            },
+            "temporal_cosine": {
+              "n": 146,
+              "auc": 0.90625,
+              "positive_mean": 0.9297907198624231,
+              "negative_mean": 0.8545748932930167
+            },
+            "distance_to_stored": {
+              "n": 146,
+              "auc": 0.3125,
+              "positive_mean": 0.09223147875449916,
+              "negative_mean": 0.12530896460059193
+            },
+            "candidate_gap_ticks": {
+              "n": 146,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 146,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 146,
+              "auc": 0.1875,
+              "positive_mean": 0.6039930555555555,
+              "negative_mean": 0.85
+            },
+            "admission_rate_prev10": {
+              "n": 146,
+              "auc": 0.3836805555555556,
+              "positive_mean": 0.027777777777777776,
+              "negative_mean": 0.05
+            },
+            "recent_embedding_similarity": {
+              "n": 146,
+              "auc": 0.8194444444444444,
+              "positive_mean": 0.9199465066769178,
+              "negative_mean": 0.8773114116970246
+            }
+          }
+        },
+        "admission": {
+          "windows": 288,
+          "actual_matches": 288,
+          "bed_matches": 210,
+          "conditional_bed_rate": 0.7291666666666666,
+          "without_current_matches": 210,
+          "contexts": {
+            "recording": 135,
+            "gap_without_tail": 72,
+            "gap_with_tail": 11,
+            "control": 70
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 288,
+              "auc": 0.2768009768009768,
+              "positive_mean": 1.5336661443594848,
+              "negative_mean": 2.296111169931608
+            },
+            "novelty": {
+              "n": 288,
+              "auc": 0.4971001221001221,
+              "positive_mean": 0.4782041248821077,
+              "negative_mean": 0.46228660604892635
+            },
+            "region_duration_s": {
+              "n": 288,
+              "auc": 0.6546092796092796,
+              "positive_mean": 0.2899047619047619,
+              "negative_mean": 0.24046153846153837
+            },
+            "band_entropy": {
+              "n": 288,
+              "auc": 0.4000610500610501,
+              "positive_mean": 0.5850715783853859,
+              "negative_mean": 0.6369985503409563
+            },
+            "peak_band_fraction": {
+              "n": 288,
+              "auc": 0.5824786324786325,
+              "positive_mean": 0.7102117148698852,
+              "negative_mean": 0.6866568826805917
+            },
+            "temporal_cosine": {
+              "n": 288,
+              "auc": 0.6853479853479854,
+              "positive_mean": 0.8349338502030126,
+              "negative_mean": 0.7741435251978848
+            },
+            "distance_to_stored": {
+              "n": 288,
+              "auc": 0.652014652014652,
+              "positive_mean": 0.09129862239995268,
+              "negative_mean": 0.06436898824750592
+            },
+            "candidate_gap_ticks": {
+              "n": 288,
+              "auc": 0.16007326007326006,
+              "positive_mean": 13.695238095238095,
+              "negative_mean": 30.705128205128204
+            },
+            "hits_before": {
+              "n": 288,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 288,
+              "auc": 0.6442002442002442,
+              "positive_mean": 0.7303174603174603,
+              "negative_mean": 0.5115384615384615
+            },
+            "admission_rate_prev10": {
+              "n": 288,
+              "auc": 0.5851037851037851,
+              "positive_mean": 0.0380952380952381,
+              "negative_mean": 0.017948717948717947
+            },
+            "recent_embedding_similarity": {
+              "n": 288,
+              "auc": 0.34517704517704517,
+              "positive_mean": 0.9190945560247541,
+              "negative_mean": 0.9430967252780497
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "admission_windows": 15,
+          "admission_actual_matches": 15,
+          "admission_bed_matches": 10,
+          "other_windows": 6,
+          "other_actual_matches": 6,
+          "other_bed_matches": 5,
+          "birth_windows": 67,
+          "birth_actual_matches": 67,
+          "birth_bed_matches": 15
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 113,
+          "birth_actual_matches": 113,
+          "birth_bed_matches": 45,
+          "admission_windows": 29,
+          "admission_actual_matches": 29,
+          "admission_bed_matches": 18,
+          "other_windows": 5,
+          "other_actual_matches": 5,
+          "other_bed_matches": 5
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 131,
+          "birth_actual_matches": 131,
+          "birth_bed_matches": 20,
+          "admission_windows": 31,
+          "admission_actual_matches": 31,
+          "admission_bed_matches": 6,
+          "other_windows": 6,
+          "other_actual_matches": 6,
+          "other_bed_matches": 5
+        },
+        "4-164021-A-1.wav": {
+          "other_windows": 6,
+          "other_actual_matches": 6,
+          "other_bed_matches": 6,
+          "birth_windows": 103,
+          "birth_actual_matches": 103,
+          "birth_bed_matches": 29,
+          "admission_windows": 20,
+          "admission_actual_matches": 20,
+          "admission_bed_matches": 11
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 126,
+          "birth_actual_matches": 126,
+          "birth_bed_matches": 46,
+          "admission_windows": 40,
+          "admission_actual_matches": 40,
+          "admission_bed_matches": 12
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 466,
+        "actual_matches": 466,
+        "bed_matches": 81
+      }
+    },
+    "pcen160-f1-l2.5-b1.15": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 5114,
+          "actual_matches": 5114,
+          "bed_matches": 4099,
+          "conditional_bed_rate": 0.8015252248728979,
+          "without_current_matches": 4100,
+          "contexts": {
+            "gap_without_tail": 1359,
+            "recording": 2014,
+            "gap_with_tail": 319,
+            "control": 1422
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 5114,
+              "auc": 0.33971760503883563,
+              "positive_mean": 1.5659353245238723,
+              "negative_mean": 1.9949890301686248
+            },
+            "novelty": {
+              "n": 5114,
+              "auc": 0.44729640895232164,
+              "positive_mean": 0.44209076512525886,
+              "negative_mean": 0.4504247792835893
+            },
+            "region_duration_s": {
+              "n": 5114,
+              "auc": 0.6204488178661862,
+              "positive_mean": 0.37157306660161016,
+              "negative_mean": 0.3122167487684729
+            },
+            "band_entropy": {
+              "n": 5114,
+              "auc": 0.5527516623662866,
+              "positive_mean": 0.678395532807028,
+              "negative_mean": 0.6578048301843192
+            },
+            "peak_band_fraction": {
+              "n": 5114,
+              "auc": 0.4487157146342313,
+              "positive_mean": 0.5839333092387603,
+              "negative_mean": 0.6132204088987442
+            },
+            "temporal_cosine": {
+              "n": 5114,
+              "auc": 0.5117373335079924,
+              "positive_mean": 0.602589210965433,
+              "negative_mean": 0.5936319828644505
+            },
+            "distance_to_stored": {
+              "n": 5114,
+              "auc": 0.5301071870226668,
+              "positive_mean": 0.017674558426946565,
+              "negative_mean": 0.011169734659192432
+            },
+            "candidate_gap_ticks": {
+              "n": 933,
+              "auc": 0.38425286600469083,
+              "positive_mean": 18.969586374695865,
+              "negative_mean": 24.36036036036036
+            },
+            "hits_before": {
+              "n": 5114,
+              "auc": 0.5455885551804658,
+              "positive_mean": 0.20053671627226152,
+              "negative_mean": 0.10935960591133005
+            },
+            "attention_rate_prev10": {
+              "n": 5114,
+              "auc": 0.5401615436661832,
+              "positive_mean": 0.7243659893818469,
+              "negative_mean": 0.690344827586207
+            },
+            "admission_rate_prev10": {
+              "n": 5114,
+              "auc": 0.5188583782900311,
+              "positive_mean": 0.0733236329418325,
+              "negative_mean": 0.06482758620689656
+            },
+            "recent_embedding_similarity": {
+              "n": 5054,
+              "auc": 0.5970853469401326,
+              "positive_mean": 0.72295783358854,
+              "negative_mean": 0.6829181753209782
+            }
+          }
+        },
+        "birth": {
+          "windows": 4181,
+          "actual_matches": 4181,
+          "bed_matches": 3277,
+          "conditional_bed_rate": 0.7837837837837838,
+          "without_current_matches": 3278,
+          "contexts": {
+            "gap_without_tail": 1107,
+            "recording": 1717,
+            "gap_with_tail": 259,
+            "control": 1098
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 4181,
+              "auc": 0.33886385670035996,
+              "positive_mean": 1.5506314330985562,
+              "negative_mean": 1.9610766288892552
+            },
+            "novelty": {
+              "n": 4181,
+              "auc": 0.45153571013850896,
+              "positive_mean": 0.4529830485100349,
+              "negative_mean": 0.45974315228187934
+            },
+            "region_duration_s": {
+              "n": 4181,
+              "auc": 0.6182519423388001,
+              "positive_mean": 0.3623143118706134,
+              "negative_mean": 0.30608185840707963
+            },
+            "band_entropy": {
+              "n": 4181,
+              "auc": 0.5447342162186978,
+              "positive_mean": 0.6648451078343097,
+              "negative_mean": 0.6485548834793864
+            },
+            "peak_band_fraction": {
+              "n": 4181,
+              "auc": 0.4569708156337682,
+              "positive_mean": 0.6003409366219459,
+              "negative_mean": 0.6244855381257223
+            },
+            "temporal_cosine": {
+              "n": 4181,
+              "auc": 0.5112054112735316,
+              "positive_mean": 0.5909527753890507,
+              "negative_mean": 0.5828476508602732
+            },
+            "distance_to_stored": {
+              "n": 4181,
+              "auc": 0.4804108684556617,
+              "positive_mean": 4.4678700027972616e-09,
+              "negative_mean": 4.831158802901142e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 4181,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 4181,
+              "auc": 0.5306507408837675,
+              "positive_mean": 0.7123904703779589,
+              "negative_mean": 0.6872787610619469
+            },
+            "admission_rate_prev10": {
+              "n": 4181,
+              "auc": 0.5140333471959297,
+              "positive_mean": 0.07052799453623379,
+              "negative_mean": 0.06360619469026549
+            },
+            "recent_embedding_similarity": {
+              "n": 4121,
+              "auc": 0.5646979546535595,
+              "positive_mean": 0.6762952621312114,
+              "negative_mean": 0.6589455938349399
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 893,
+          "actual_matches": 893,
+          "bed_matches": 792,
+          "conditional_bed_rate": 0.8868980963045913,
+          "without_current_matches": 792,
+          "contexts": {
+            "gap_without_tail": 240,
+            "recording": 279,
+            "gap_with_tail": 60,
+            "control": 314
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 893,
+              "auc": 0.28586608660866086,
+              "positive_mean": 1.617223221935717,
+              "negative_mean": 2.294525478756496
+            },
+            "novelty": {
+              "n": 893,
+              "auc": 0.48794879487948795,
+              "positive_mean": 0.37930762511913224,
+              "negative_mean": 0.3521519875762486
+            },
+            "region_duration_s": {
+              "n": 893,
+              "auc": 0.5848709870987099,
+              "positive_mean": 0.4049292929292929,
+              "negative_mean": 0.3528910891089109
+            },
+            "band_entropy": {
+              "n": 893,
+              "auc": 0.5143014301430143,
+              "positive_mean": 0.7270592130904986,
+              "negative_mean": 0.7263909125568881
+            },
+            "peak_band_fraction": {
+              "n": 893,
+              "auc": 0.48576107610761077,
+              "positive_mean": 0.5253527646415058,
+              "negative_mean": 0.5297195625413341
+            },
+            "temporal_cosine": {
+              "n": 893,
+              "auc": 0.461046104610461,
+              "positive_mean": 0.6424121627544594,
+              "negative_mean": 0.6693723645914375
+            },
+            "distance_to_stored": {
+              "n": 893,
+              "auc": 0.43735623562356235,
+              "positive_mean": 0.08587796515814422,
+              "negative_mean": 0.09809701141645391
+            },
+            "candidate_gap_ticks": {
+              "n": 893,
+              "auc": 0.3374087408740874,
+              "positive_mean": 19.650252525252526,
+              "negative_mean": 26.673267326732674
+            },
+            "hits_before": {
+              "n": 893,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 893,
+              "auc": 0.5574807480748075,
+              "positive_mean": 0.7780588624338624,
+              "negative_mean": 0.7277227722772277
+            },
+            "admission_rate_prev10": {
+              "n": 893,
+              "auc": 0.5320344534453445,
+              "positive_mean": 0.08741582491582492,
+              "negative_mean": 0.07524752475247523
+            },
+            "recent_embedding_similarity": {
+              "n": 893,
+              "auc": 0.5958345834583458,
+              "positive_mean": 0.9075826042337334,
+              "negative_mean": 0.8793123719002034
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 40,
+          "actual_matches": 40,
+          "bed_matches": 30,
+          "conditional_bed_rate": 0.75,
+          "without_current_matches": 30,
+          "contexts": {
+            "recording": 18,
+            "gap_without_tail": 12,
+            "control": 10
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 40,
+              "auc": 0.5566666666666666,
+              "positive_mean": 1.8836299062099082,
+              "negative_mean": 2.035351975086123
+            },
+            "novelty": {
+              "n": 40,
+              "auc": 0.7683333333333333,
+              "positive_mean": 0.9097652395566305,
+              "negative_mean": 0.600599056482315
+            },
+            "region_duration_s": {
+              "n": 40,
+              "auc": 0.5016666666666667,
+              "positive_mean": 0.5023333333333333,
+              "negative_mean": 0.45599999999999996
+            },
+            "band_entropy": {
+              "n": 40,
+              "auc": 0.6533333333333333,
+              "positive_mean": 0.8738324611766778,
+              "negative_mean": 0.8012805803472954
+            },
+            "peak_band_fraction": {
+              "n": 40,
+              "auc": 0.30666666666666664,
+              "positive_mean": 0.33819985544964093,
+              "negative_mean": 0.43821127498977075
+            },
+            "temporal_cosine": {
+              "n": 40,
+              "auc": 0.54,
+              "positive_mean": 0.8223499298619751,
+              "negative_mean": 0.8035577405995212
+            },
+            "distance_to_stored": {
+              "n": 40,
+              "auc": 0.5933333333333334,
+              "positive_mean": 0.14775506485312453,
+              "negative_mean": 0.1429478158650914
+            },
+            "candidate_gap_ticks": {
+              "n": 40,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 40,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 40,
+              "auc": 0.52,
+              "positive_mean": 0.6149999999999999,
+              "negative_mean": 0.59
+            },
+            "admission_rate_prev10": {
+              "n": 40,
+              "auc": 0.32666666666666666,
+              "positive_mean": 0.006666666666666667,
+              "negative_mean": 0.06999999999999999
+            },
+            "recent_embedding_similarity": {
+              "n": 40,
+              "auc": 0.4633333333333333,
+              "positive_mean": 0.8573132249753812,
+              "negative_mean": 0.8592663817628395
+            }
+          }
+        },
+        "admission": {
+          "windows": 893,
+          "actual_matches": 893,
+          "bed_matches": 792,
+          "conditional_bed_rate": 0.8868980963045913,
+          "without_current_matches": 792,
+          "contexts": {
+            "gap_without_tail": 240,
+            "recording": 279,
+            "gap_with_tail": 60,
+            "control": 314
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 893,
+              "auc": 0.28586608660866086,
+              "positive_mean": 1.617223221935717,
+              "negative_mean": 2.294525478756496
+            },
+            "novelty": {
+              "n": 893,
+              "auc": 0.48794879487948795,
+              "positive_mean": 0.37930762511913224,
+              "negative_mean": 0.3521519875762486
+            },
+            "region_duration_s": {
+              "n": 893,
+              "auc": 0.5848709870987099,
+              "positive_mean": 0.4049292929292929,
+              "negative_mean": 0.3528910891089109
+            },
+            "band_entropy": {
+              "n": 893,
+              "auc": 0.5143014301430143,
+              "positive_mean": 0.7270592130904986,
+              "negative_mean": 0.7263909125568881
+            },
+            "peak_band_fraction": {
+              "n": 893,
+              "auc": 0.48576107610761077,
+              "positive_mean": 0.5253527646415058,
+              "negative_mean": 0.5297195625413341
+            },
+            "temporal_cosine": {
+              "n": 893,
+              "auc": 0.461046104610461,
+              "positive_mean": 0.6424121627544594,
+              "negative_mean": 0.6693723645914375
+            },
+            "distance_to_stored": {
+              "n": 893,
+              "auc": 0.43735623562356235,
+              "positive_mean": 0.08587796515814422,
+              "negative_mean": 0.09809701141645391
+            },
+            "candidate_gap_ticks": {
+              "n": 893,
+              "auc": 0.3374087408740874,
+              "positive_mean": 19.650252525252526,
+              "negative_mean": 26.673267326732674
+            },
+            "hits_before": {
+              "n": 893,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 893,
+              "auc": 0.5574807480748075,
+              "positive_mean": 0.7780588624338624,
+              "negative_mean": 0.7277227722772277
+            },
+            "admission_rate_prev10": {
+              "n": 893,
+              "auc": 0.5320344534453445,
+              "positive_mean": 0.08741582491582492,
+              "negative_mean": 0.07524752475247523
+            },
+            "recent_embedding_similarity": {
+              "n": 893,
+              "auc": 0.5958345834583458,
+              "positive_mean": 0.9075826042337334,
+              "negative_mean": 0.8793123719002034
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "birth_windows": 283,
+          "birth_actual_matches": 283,
+          "birth_bed_matches": 71,
+          "other_windows": 7,
+          "other_actual_matches": 7,
+          "other_bed_matches": 2,
+          "admission_windows": 47,
+          "admission_actual_matches": 47,
+          "admission_bed_matches": 23
+        },
+        "4-156843-A-21.wav": {
+          "admission_windows": 58,
+          "admission_actual_matches": 58,
+          "admission_bed_matches": 46,
+          "birth_windows": 297,
+          "birth_actual_matches": 297,
+          "birth_bed_matches": 208,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 320,
+          "birth_actual_matches": 320,
+          "birth_bed_matches": 232,
+          "admission_windows": 54,
+          "admission_actual_matches": 54,
+          "admission_bed_matches": 47
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 392,
+          "birth_actual_matches": 392,
+          "birth_bed_matches": 138,
+          "admission_windows": 60,
+          "admission_actual_matches": 60,
+          "admission_bed_matches": 30,
+          "other_windows": 7,
+          "other_actual_matches": 7,
+          "other_bed_matches": 2
+        },
+        "4-164021-A-1.wav": {
+          "admission_windows": 60,
+          "admission_actual_matches": 60,
+          "admission_bed_matches": 32,
+          "birth_windows": 425,
+          "birth_actual_matches": 425,
+          "birth_bed_matches": 165,
+          "other_windows": 3,
+          "other_actual_matches": 3,
+          "other_bed_matches": 3
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 1434,
+        "actual_matches": 1434,
+        "bed_matches": 531
+      }
+    },
+    "quiet128-f0-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 2263,
+          "actual_matches": 2263,
+          "bed_matches": 1401,
+          "conditional_bed_rate": 0.6190897039328325,
+          "without_current_matches": 1401,
+          "contexts": {
+            "gap_without_tail": 521,
+            "recording": 1196,
+            "gap_with_tail": 82,
+            "control": 464
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2263,
+              "auc": 0.2674026341807559,
+              "positive_mean": 10.005200515235794,
+              "negative_mean": 45.68861600371068
+            },
+            "novelty": {
+              "n": 2263,
+              "auc": 0.6555617383009484,
+              "positive_mean": 0.5519886558860817,
+              "negative_mean": 0.334124374624748
+            },
+            "region_duration_s": {
+              "n": 2263,
+              "auc": 0.4866920545649362,
+              "positive_mean": 0.3357715917201999,
+              "negative_mean": 0.35256612529002324
+            },
+            "band_entropy": {
+              "n": 2263,
+              "auc": 0.5151375136420621,
+              "positive_mean": 0.5926623980612236,
+              "negative_mean": 0.5797030316580566
+            },
+            "peak_band_fraction": {
+              "n": 2263,
+              "auc": 0.48201731941553183,
+              "positive_mean": 0.695597570286345,
+              "negative_mean": 0.7303375600974235
+            },
+            "temporal_cosine": {
+              "n": 2263,
+              "auc": 0.709682013676012,
+              "positive_mean": 0.8418675787344926,
+              "negative_mean": 0.7347709258825319
+            },
+            "distance_to_stored": {
+              "n": 2263,
+              "auc": 0.6218155411033882,
+              "positive_mean": 0.038107913586589055,
+              "negative_mean": 0.01741309292195679
+            },
+            "candidate_gap_ticks": {
+              "n": 802,
+              "auc": 0.31295219638242894,
+              "positive_mean": 8.742857142857142,
+              "negative_mean": 19.74418604651163
+            },
+            "hits_before": {
+              "n": 2263,
+              "auc": 0.6250714189897505,
+              "positive_mean": 0.44967880085653106,
+              "negative_mean": 0.19953596287703015
+            },
+            "attention_rate_prev10": {
+              "n": 2263,
+              "auc": 0.3961286353300841,
+              "positive_mean": 0.6977915434553551,
+              "negative_mean": 0.8068445475638052
+            },
+            "admission_rate_prev10": {
+              "n": 2263,
+              "auc": 0.46744743148331236,
+              "positive_mean": 0.04117297168689032,
+              "negative_mean": 0.04953596287703017
+            },
+            "recent_embedding_similarity": {
+              "n": 2203,
+              "auc": 0.5850397338274758,
+              "positive_mean": 0.828941800292776,
+              "negative_mean": 0.8140727640833673
+            }
+          }
+        },
+        "birth": {
+          "windows": 1461,
+          "actual_matches": 1461,
+          "bed_matches": 771,
+          "conditional_bed_rate": 0.5277207392197125,
+          "without_current_matches": 771,
+          "contexts": {
+            "gap_without_tail": 283,
+            "recording": 881,
+            "gap_with_tail": 46,
+            "control": 251
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1461,
+              "auc": 0.2732137822139514,
+              "positive_mean": 11.557447488891146,
+              "negative_mean": 46.140124983690114
+            },
+            "novelty": {
+              "n": 1461,
+              "auc": 0.5871463749318596,
+              "positive_mean": 0.4917794147508772,
+              "negative_mean": 0.33755031055298407
+            },
+            "region_duration_s": {
+              "n": 1461,
+              "auc": 0.4281922592529935,
+              "positive_mean": 0.29915434500648513,
+              "negative_mean": 0.34932173913043485
+            },
+            "band_entropy": {
+              "n": 1461,
+              "auc": 0.46321171450591175,
+              "positive_mean": 0.5599254161149598,
+              "negative_mean": 0.5771896922970818
+            },
+            "peak_band_fraction": {
+              "n": 1461,
+              "auc": 0.5349555442771481,
+              "positive_mean": 0.7323807200354213,
+              "negative_mean": 0.7331074027885419
+            },
+            "temporal_cosine": {
+              "n": 1461,
+              "auc": 0.6726423429011823,
+              "positive_mean": 0.80981593929325,
+              "negative_mean": 0.7159562645162391
+            },
+            "distance_to_stored": {
+              "n": 1461,
+              "auc": 0.4949153179571045,
+              "positive_mean": 5.748835405267129e-09,
+              "negative_mean": 5.620486579209353e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1461,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1461,
+              "auc": 0.4044004586552379,
+              "positive_mean": 0.6929019208202087,
+              "negative_mean": 0.8131884057971015
+            },
+            "admission_rate_prev10": {
+              "n": 1461,
+              "auc": 0.4789178368014436,
+              "positive_mean": 0.04524427150886295,
+              "negative_mean": 0.050579710144927535
+            },
+            "recent_embedding_similarity": {
+              "n": 1401,
+              "auc": 0.4771683075480544,
+              "positive_mean": 0.7409888168587726,
+              "negative_mean": 0.7876927275935556
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 494,
+          "actual_matches": 494,
+          "bed_matches": 365,
+          "conditional_bed_rate": 0.7388663967611336,
+          "without_current_matches": 365,
+          "contexts": {
+            "recording": 228,
+            "gap_with_tail": 32,
+            "gap_without_tail": 106,
+            "control": 128
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 494,
+              "auc": 0.219539131358182,
+              "positive_mean": 8.486288890569995,
+              "negative_mean": 54.14948933190859
+            },
+            "novelty": {
+              "n": 494,
+              "auc": 0.6516831262610173,
+              "positive_mean": 0.46872048802571753,
+              "negative_mean": 0.29946291631506394
+            },
+            "region_duration_s": {
+              "n": 494,
+              "auc": 0.42849102686630564,
+              "positive_mean": 0.3267506849315069,
+              "negative_mean": 0.38604651162790693
+            },
+            "band_entropy": {
+              "n": 494,
+              "auc": 0.4830625464585324,
+              "positive_mean": 0.5879279123757073,
+              "negative_mean": 0.597782841879752
+            },
+            "peak_band_fraction": {
+              "n": 494,
+              "auc": 0.5110969523202719,
+              "positive_mean": 0.7014944141959385,
+              "negative_mean": 0.7159487586285543
+            },
+            "temporal_cosine": {
+              "n": 494,
+              "auc": 0.7176170755017521,
+              "positive_mean": 0.8564729442111525,
+              "negative_mean": 0.7814316728828709
+            },
+            "distance_to_stored": {
+              "n": 494,
+              "auc": 0.5351598173515981,
+              "positive_mean": 0.08137516132839324,
+              "negative_mean": 0.07589233593713902
+            },
+            "candidate_gap_ticks": {
+              "n": 494,
+              "auc": 0.26588085377508763,
+              "positive_mean": 14.364383561643836,
+              "negative_mean": 25.992248062015506
+            },
+            "hits_before": {
+              "n": 494,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 494,
+              "auc": 0.48114049060210257,
+              "positive_mean": 0.7664285714285715,
+              "negative_mean": 0.7899224806201551
+            },
+            "admission_rate_prev10": {
+              "n": 494,
+              "auc": 0.5229478602527344,
+              "positive_mean": 0.048584474885844754,
+              "negative_mean": 0.04263565891472868
+            },
+            "recent_embedding_similarity": {
+              "n": 494,
+              "auc": 0.4825740681745779,
+              "positive_mean": 0.9315233385878484,
+              "negative_mean": 0.9292559787544462
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 308,
+          "actual_matches": 308,
+          "bed_matches": 265,
+          "conditional_bed_rate": 0.8603896103896104,
+          "without_current_matches": 265,
+          "contexts": {
+            "gap_without_tail": 132,
+            "recording": 87,
+            "gap_with_tail": 4,
+            "control": 85
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 308,
+              "auc": 0.40421237384817904,
+              "positive_mean": 7.581126274914054,
+              "negative_mean": 13.060851921772464
+            },
+            "novelty": {
+              "n": 308,
+              "auc": 0.8734971478718736,
+              "positive_mean": 0.841853584883348,
+              "negative_mean": 0.38313442884489546
+            },
+            "region_duration_s": {
+              "n": 308,
+              "auc": 0.738964458095656,
+              "positive_mean": 0.45473207547169814,
+              "negative_mean": 0.3041860465116279
+            },
+            "band_entropy": {
+              "n": 308,
+              "auc": 0.7034664326458974,
+              "positive_mean": 0.6944295692151211,
+              "negative_mean": 0.5657939302737295
+            },
+            "peak_band_fraction": {
+              "n": 308,
+              "auc": 0.28907415533128566,
+              "positive_mean": 0.5804573571409127,
+              "negative_mean": 0.7290576515535245
+            },
+            "temporal_cosine": {
+              "n": 308,
+              "auc": 0.62141290039491,
+              "positive_mean": 0.915002882923991,
+              "negative_mean": 0.8966983672708678
+            },
+            "distance_to_stored": {
+              "n": 308,
+              "auc": 0.29381307591048705,
+              "positive_mean": 0.0893858438399835,
+              "negative_mean": 0.1213946717372111
+            },
+            "candidate_gap_ticks": {
+              "n": 308,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 308,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 308,
+              "auc": 0.31728828433523476,
+              "positive_mean": 0.6174797843665769,
+              "negative_mean": 0.7558139534883721
+            },
+            "admission_rate_prev10": {
+              "n": 308,
+              "auc": 0.3623080298376481,
+              "positive_mean": 0.019119496855345912,
+              "negative_mean": 0.05348837209302326
+            },
+            "recent_embedding_similarity": {
+              "n": 308,
+              "auc": 0.6948661693725318,
+              "positive_mean": 0.9236297615904174,
+              "negative_mean": 0.891830682348501
+            }
+          }
+        },
+        "admission": {
+          "windows": 494,
+          "actual_matches": 494,
+          "bed_matches": 365,
+          "conditional_bed_rate": 0.7388663967611336,
+          "without_current_matches": 365,
+          "contexts": {
+            "recording": 228,
+            "gap_with_tail": 32,
+            "gap_without_tail": 106,
+            "control": 128
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 494,
+              "auc": 0.219539131358182,
+              "positive_mean": 8.486288890569995,
+              "negative_mean": 54.14948933190859
+            },
+            "novelty": {
+              "n": 494,
+              "auc": 0.6516831262610173,
+              "positive_mean": 0.46872048802571753,
+              "negative_mean": 0.29946291631506394
+            },
+            "region_duration_s": {
+              "n": 494,
+              "auc": 0.42849102686630564,
+              "positive_mean": 0.3267506849315069,
+              "negative_mean": 0.38604651162790693
+            },
+            "band_entropy": {
+              "n": 494,
+              "auc": 0.4830625464585324,
+              "positive_mean": 0.5879279123757073,
+              "negative_mean": 0.597782841879752
+            },
+            "peak_band_fraction": {
+              "n": 494,
+              "auc": 0.5110969523202719,
+              "positive_mean": 0.7014944141959385,
+              "negative_mean": 0.7159487586285543
+            },
+            "temporal_cosine": {
+              "n": 494,
+              "auc": 0.7176170755017521,
+              "positive_mean": 0.8564729442111525,
+              "negative_mean": 0.7814316728828709
+            },
+            "distance_to_stored": {
+              "n": 494,
+              "auc": 0.5351598173515981,
+              "positive_mean": 0.08137516132839324,
+              "negative_mean": 0.07589233593713902
+            },
+            "candidate_gap_ticks": {
+              "n": 494,
+              "auc": 0.26588085377508763,
+              "positive_mean": 14.364383561643836,
+              "negative_mean": 25.992248062015506
+            },
+            "hits_before": {
+              "n": 494,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 494,
+              "auc": 0.48114049060210257,
+              "positive_mean": 0.7664285714285715,
+              "negative_mean": 0.7899224806201551
+            },
+            "admission_rate_prev10": {
+              "n": 494,
+              "auc": 0.5229478602527344,
+              "positive_mean": 0.048584474885844754,
+              "negative_mean": 0.04263565891472868
+            },
+            "recent_embedding_similarity": {
+              "n": 494,
+              "auc": 0.4825740681745779,
+              "positive_mean": 0.9315233385878484,
+              "negative_mean": 0.9292559787544462
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "other_windows": 28,
+          "other_actual_matches": 28,
+          "other_bed_matches": 12,
+          "admission_windows": 46,
+          "admission_actual_matches": 46,
+          "admission_bed_matches": 26,
+          "birth_windows": 175,
+          "birth_actual_matches": 175,
+          "birth_bed_matches": 37
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 126,
+          "birth_actual_matches": 126,
+          "birth_bed_matches": 40,
+          "admission_windows": 32,
+          "admission_actual_matches": 32,
+          "admission_bed_matches": 17,
+          "other_windows": 1,
+          "other_actual_matches": 1,
+          "other_bed_matches": 1
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 119,
+          "birth_actual_matches": 119,
+          "birth_bed_matches": 37,
+          "other_windows": 12,
+          "other_actual_matches": 12,
+          "other_bed_matches": 8,
+          "admission_windows": 39,
+          "admission_actual_matches": 39,
+          "admission_bed_matches": 21
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 176,
+          "birth_actual_matches": 176,
+          "birth_bed_matches": 38,
+          "admission_windows": 57,
+          "admission_actual_matches": 57,
+          "admission_bed_matches": 23,
+          "other_windows": 16,
+          "other_actual_matches": 16,
+          "other_bed_matches": 13
+        },
+        "4-164021-A-1.wav": {
+          "other_windows": 30,
+          "other_actual_matches": 30,
+          "other_bed_matches": 10,
+          "admission_windows": 54,
+          "admission_actual_matches": 54,
+          "admission_bed_matches": 12,
+          "birth_windows": 285,
+          "birth_actual_matches": 285,
+          "birth_bed_matches": 39
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 835,
+        "actual_matches": 835,
+        "bed_matches": 145
+      }
+    },
+    "quiet128-f1-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 3967,
+          "actual_matches": 3967,
+          "bed_matches": 2825,
+          "conditional_bed_rate": 0.7121250315099571,
+          "without_current_matches": 2825,
+          "contexts": {
+            "gap_without_tail": 1010,
+            "recording": 1834,
+            "gap_with_tail": 173,
+            "control": 950
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 3967,
+              "auc": 0.21686995334996823,
+              "positive_mean": 7.071851239472693,
+              "negative_mean": 40.50583780963429
+            },
+            "novelty": {
+              "n": 3967,
+              "auc": 0.43258171504734744,
+              "positive_mean": 0.42687593346148467,
+              "negative_mean": 0.3990573081368949
+            },
+            "region_duration_s": {
+              "n": 3967,
+              "auc": 0.501611983323776,
+              "positive_mean": 0.3541748672566372,
+              "negative_mean": 0.36088266199649743
+            },
+            "band_entropy": {
+              "n": 3967,
+              "auc": 0.5787731506594548,
+              "positive_mean": 0.6373320455353222,
+              "negative_mean": 0.6013885079155566
+            },
+            "peak_band_fraction": {
+              "n": 3967,
+              "auc": 0.4050031771616323,
+              "positive_mean": 0.6318877657184527,
+              "negative_mean": 0.6960075767629611
+            },
+            "temporal_cosine": {
+              "n": 3967,
+              "auc": 0.6943973466825784,
+              "positive_mean": 0.8109224376727029,
+              "negative_mean": 0.6886625885868373
+            },
+            "distance_to_stored": {
+              "n": 3967,
+              "auc": 0.5827500271221115,
+              "positive_mean": 0.031166844700005848,
+              "negative_mean": 0.015119565047799016
+            },
+            "candidate_gap_ticks": {
+              "n": 1086,
+              "auc": 0.3490455170832378,
+              "positive_mean": 13.880898876404494,
+              "negative_mean": 22.739795918367346
+            },
+            "hits_before": {
+              "n": 3967,
+              "auc": 0.5717077631232274,
+              "positive_mean": 0.31504424778761064,
+              "negative_mean": 0.17162872154115585
+            },
+            "attention_rate_prev10": {
+              "n": 3967,
+              "auc": 0.4441681260945709,
+              "positive_mean": 0.7412043826380111,
+              "negative_mean": 0.8007005253940456
+            },
+            "admission_rate_prev10": {
+              "n": 3967,
+              "auc": 0.49217519334190907,
+              "positive_mean": 0.07492035398230089,
+              "negative_mean": 0.07583187390542907
+            },
+            "recent_embedding_similarity": {
+              "n": 3907,
+              "auc": 0.6544227791096487,
+              "positive_mean": 0.793334968361498,
+              "negative_mean": 0.7331259922154735
+            }
+          }
+        },
+        "birth": {
+          "windows": 2881,
+          "actual_matches": 2881,
+          "bed_matches": 1935,
+          "conditional_bed_rate": 0.6716417910447762,
+          "without_current_matches": 1935,
+          "contexts": {
+            "gap_without_tail": 692,
+            "recording": 1441,
+            "gap_with_tail": 108,
+            "control": 640
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2881,
+              "auc": 0.22041398298834752,
+              "positive_mean": 7.181223742942,
+              "negative_mean": 37.625530349037184
+            },
+            "novelty": {
+              "n": 2881,
+              "auc": 0.40817586355715074,
+              "positive_mean": 0.41842039721880775,
+              "negative_mean": 0.40859422585424865
+            },
+            "region_duration_s": {
+              "n": 2881,
+              "auc": 0.48620848834477826,
+              "positive_mean": 0.3375793281653747,
+              "negative_mean": 0.35581395348837214
+            },
+            "band_entropy": {
+              "n": 2881,
+              "auc": 0.5708797001928424,
+              "positive_mean": 0.6236435430279963,
+              "negative_mean": 0.5934601719795997
+            },
+            "peak_band_fraction": {
+              "n": 2881,
+              "auc": 0.41257846174017077,
+              "positive_mean": 0.6468251267849252,
+              "negative_mean": 0.7033670573638245
+            },
+            "temporal_cosine": {
+              "n": 2881,
+              "auc": 0.6900967489934499,
+              "positive_mean": 0.7968940188175346,
+              "negative_mean": 0.6711938685238392
+            },
+            "distance_to_stored": {
+              "n": 2881,
+              "auc": 0.514688256278305,
+              "positive_mean": 5.2658285365807785e-09,
+              "negative_mean": 5.133922839470111e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 2881,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 2881,
+              "auc": 0.44610764213252047,
+              "positive_mean": 0.7353777531684509,
+              "negative_mean": 0.7992600422832982
+            },
+            "admission_rate_prev10": {
+              "n": 2881,
+              "auc": 0.493446088794926,
+              "positive_mean": 0.0739405684754522,
+              "negative_mean": 0.07526427061310782
+            },
+            "recent_embedding_similarity": {
+              "n": 2821,
+              "auc": 0.6480794926004229,
+              "positive_mean": 0.7406936777924014,
+              "negative_mean": 0.6973430279879654
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 866,
+          "actual_matches": 866,
+          "bed_matches": 707,
+          "conditional_bed_rate": 0.8163972286374134,
+          "without_current_matches": 707,
+          "contexts": {
+            "recording": 336,
+            "gap_with_tail": 55,
+            "gap_without_tail": 225,
+            "control": 250
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 866,
+              "auc": 0.152197699554322,
+              "positive_mean": 6.424892890026456,
+              "negative_mean": 62.825442874704564
+            },
+            "novelty": {
+              "n": 866,
+              "auc": 0.445375534858068,
+              "positive_mean": 0.37475684778356483,
+              "negative_mean": 0.3356857682174107
+            },
+            "region_duration_s": {
+              "n": 866,
+              "auc": 0.4672991557915899,
+              "positive_mean": 0.3727298444130127,
+              "negative_mean": 0.3963270440251572
+            },
+            "band_entropy": {
+              "n": 866,
+              "auc": 0.548548655404624,
+              "positive_mean": 0.6492984042138541,
+              "negative_mean": 0.642040644078467
+            },
+            "peak_band_fraction": {
+              "n": 866,
+              "auc": 0.426151779598445,
+              "positive_mean": 0.6194043644786182,
+              "negative_mean": 0.6625321905647407
+            },
+            "temporal_cosine": {
+              "n": 866,
+              "auc": 0.664860825705212,
+              "positive_mean": 0.8255634910436495,
+              "negative_mean": 0.7529469324308489
+            },
+            "distance_to_stored": {
+              "n": 866,
+              "auc": 0.5763212439842367,
+              "positive_mean": 0.09311663269690548,
+              "negative_mean": 0.0776136839412241
+            },
+            "candidate_gap_ticks": {
+              "n": 866,
+              "auc": 0.2788200652949392,
+              "positive_mean": 17.214992927864216,
+              "negative_mean": 27.79874213836478
+            },
+            "hits_before": {
+              "n": 866,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 866,
+              "auc": 0.4599112202325354,
+              "positive_mean": 0.7742018589614064,
+              "negative_mean": 0.8056603773584907
+            },
+            "admission_rate_prev10": {
+              "n": 866,
+              "auc": 0.5111463976586338,
+              "positive_mean": 0.08497171145685997,
+              "negative_mean": 0.0792452830188679
+            },
+            "recent_embedding_similarity": {
+              "n": 866,
+              "auc": 0.4657112611530695,
+              "positive_mean": 0.9076189998139431,
+              "negative_mean": 0.9138985714463341
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 220,
+          "actual_matches": 220,
+          "bed_matches": 183,
+          "conditional_bed_rate": 0.8318181818181818,
+          "without_current_matches": 183,
+          "contexts": {
+            "gap_without_tail": 93,
+            "recording": 57,
+            "gap_with_tail": 10,
+            "control": 60
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 220,
+              "auc": 0.26480578939595334,
+              "positive_mean": 8.41482259928352,
+              "negative_mean": 18.23431490094996
+            },
+            "novelty": {
+              "n": 220,
+              "auc": 0.7546891153448531,
+              "positive_mean": 0.7176390821165074,
+              "negative_mean": 0.42754786723368876
+            },
+            "region_duration_s": {
+              "n": 220,
+              "auc": 0.6710234824988923,
+              "positive_mean": 0.4579672131147541,
+              "negative_mean": 0.33816216216216216
+            },
+            "band_entropy": {
+              "n": 220,
+              "auc": 0.6696204401122434,
+              "positive_mean": 0.7358404431634835,
+              "negative_mean": 0.6294024577942767
+            },
+            "peak_band_fraction": {
+              "n": 220,
+              "auc": 0.3209274848619111,
+              "positive_mean": 0.5221717603246757,
+              "negative_mean": 0.6516972458737793
+            },
+            "temporal_cosine": {
+              "n": 220,
+              "auc": 0.6954659577610397,
+              "positive_mean": 0.9026916494294859,
+              "negative_mean": 0.8590463320570598
+            },
+            "distance_to_stored": {
+              "n": 220,
+              "auc": 0.40688229212819377,
+              "positive_mean": 0.12138178563620836,
+              "negative_mean": 0.13313412652002263
+            },
+            "candidate_gap_ticks": {
+              "n": 220,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 220,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 220,
+              "auc": 0.34079161128341456,
+              "positive_mean": 0.6753317720530836,
+              "negative_mean": 0.8162162162162163
+            },
+            "admission_rate_prev10": {
+              "n": 220,
+              "auc": 0.367006350612908,
+              "positive_mean": 0.04644808743169399,
+              "negative_mean": 0.07567567567567568
+            },
+            "recent_embedding_similarity": {
+              "n": 220,
+              "auc": 0.6451041205139566,
+              "positive_mean": 0.8911689004936152,
+              "negative_mean": 0.8711758317158997
+            }
+          }
+        },
+        "admission": {
+          "windows": 866,
+          "actual_matches": 866,
+          "bed_matches": 707,
+          "conditional_bed_rate": 0.8163972286374134,
+          "without_current_matches": 707,
+          "contexts": {
+            "recording": 336,
+            "gap_with_tail": 55,
+            "gap_without_tail": 225,
+            "control": 250
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 866,
+              "auc": 0.152197699554322,
+              "positive_mean": 6.424892890026456,
+              "negative_mean": 62.825442874704564
+            },
+            "novelty": {
+              "n": 866,
+              "auc": 0.445375534858068,
+              "positive_mean": 0.37475684778356483,
+              "negative_mean": 0.3356857682174107
+            },
+            "region_duration_s": {
+              "n": 866,
+              "auc": 0.4672991557915899,
+              "positive_mean": 0.3727298444130127,
+              "negative_mean": 0.3963270440251572
+            },
+            "band_entropy": {
+              "n": 866,
+              "auc": 0.548548655404624,
+              "positive_mean": 0.6492984042138541,
+              "negative_mean": 0.642040644078467
+            },
+            "peak_band_fraction": {
+              "n": 866,
+              "auc": 0.426151779598445,
+              "positive_mean": 0.6194043644786182,
+              "negative_mean": 0.6625321905647407
+            },
+            "temporal_cosine": {
+              "n": 866,
+              "auc": 0.664860825705212,
+              "positive_mean": 0.8255634910436495,
+              "negative_mean": 0.7529469324308489
+            },
+            "distance_to_stored": {
+              "n": 866,
+              "auc": 0.5763212439842367,
+              "positive_mean": 0.09311663269690548,
+              "negative_mean": 0.0776136839412241
+            },
+            "candidate_gap_ticks": {
+              "n": 866,
+              "auc": 0.2788200652949392,
+              "positive_mean": 17.214992927864216,
+              "negative_mean": 27.79874213836478
+            },
+            "hits_before": {
+              "n": 866,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 866,
+              "auc": 0.4599112202325354,
+              "positive_mean": 0.7742018589614064,
+              "negative_mean": 0.8056603773584907
+            },
+            "admission_rate_prev10": {
+              "n": 866,
+              "auc": 0.5111463976586338,
+              "positive_mean": 0.08497171145685997,
+              "negative_mean": 0.0792452830188679
+            },
+            "recent_embedding_similarity": {
+              "n": 866,
+              "auc": 0.4657112611530695,
+              "positive_mean": 0.9076189998139431,
+              "negative_mean": 0.9138985714463341
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "birth_windows": 293,
+          "birth_actual_matches": 293,
+          "birth_bed_matches": 67,
+          "admission_windows": 51,
+          "admission_actual_matches": 51,
+          "admission_bed_matches": 20,
+          "other_windows": 27,
+          "other_actual_matches": 27,
+          "other_bed_matches": 5
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 224,
+          "birth_actual_matches": 224,
+          "birth_bed_matches": 132,
+          "admission_windows": 76,
+          "admission_actual_matches": 76,
+          "admission_bed_matches": 58,
+          "other_windows": 6,
+          "other_actual_matches": 6,
+          "other_bed_matches": 6
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 206,
+          "birth_actual_matches": 206,
+          "birth_bed_matches": 102,
+          "admission_windows": 74,
+          "admission_actual_matches": 74,
+          "admission_bed_matches": 44,
+          "other_windows": 5,
+          "other_actual_matches": 5,
+          "other_bed_matches": 1
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 304,
+          "birth_actual_matches": 304,
+          "birth_bed_matches": 92,
+          "admission_windows": 65,
+          "admission_actual_matches": 65,
+          "admission_bed_matches": 28,
+          "other_windows": 8,
+          "other_actual_matches": 8,
+          "other_bed_matches": 4
+        },
+        "4-164021-A-1.wav": {
+          "birth_windows": 414,
+          "birth_actual_matches": 414,
+          "birth_bed_matches": 102,
+          "admission_windows": 70,
+          "admission_actual_matches": 70,
+          "admission_bed_matches": 27,
+          "other_windows": 11,
+          "other_actual_matches": 11,
+          "other_bed_matches": 4
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 1296,
+        "actual_matches": 1296,
+        "bed_matches": 350
+      }
+    },
+    "quiet160-f0-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 2298,
+          "actual_matches": 2298,
+          "bed_matches": 1415,
+          "conditional_bed_rate": 0.6157528285465622,
+          "without_current_matches": 1415,
+          "contexts": {
+            "gap_without_tail": 542,
+            "recording": 1213,
+            "gap_with_tail": 74,
+            "control": 469
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2298,
+              "auc": 0.2616201593507517,
+              "positive_mean": 8.339780191462088,
+              "negative_mean": 39.39057929893258
+            },
+            "novelty": {
+              "n": 2298,
+              "auc": 0.6492910852418474,
+              "positive_mean": 0.5544336145842454,
+              "negative_mean": 0.33704067748103245
+            },
+            "region_duration_s": {
+              "n": 2298,
+              "auc": 0.4884456698774256,
+              "positive_mean": 0.33327915194346286,
+              "negative_mean": 0.34876104190260476
+            },
+            "band_entropy": {
+              "n": 2298,
+              "auc": 0.5088643357650797,
+              "positive_mean": 0.5880353045623247,
+              "negative_mean": 0.577607917572003
+            },
+            "peak_band_fraction": {
+              "n": 2298,
+              "auc": 0.4883768393166566,
+              "positive_mean": 0.7013807119866439,
+              "negative_mean": 0.7324530138561766
+            },
+            "temporal_cosine": {
+              "n": 2298,
+              "auc": 0.6816106351219942,
+              "positive_mean": 0.8295766175925703,
+              "negative_mean": 0.7402459822517844
+            },
+            "distance_to_stored": {
+              "n": 2298,
+              "auc": 0.6077974620731604,
+              "positive_mean": 0.03713972429413573,
+              "negative_mean": 0.018772004886816546
+            },
+            "candidate_gap_ticks": {
+              "n": 783,
+              "auc": 0.3387348923954581,
+              "positive_mean": 8.424292845257904,
+              "negative_mean": 18.945054945054945
+            },
+            "hits_before": {
+              "n": 2298,
+              "auc": 0.6093097335216836,
+              "positive_mean": 0.42473498233215545,
+              "negative_mean": 0.20611551528878821
+            },
+            "attention_rate_prev10": {
+              "n": 2298,
+              "auc": 0.39428306167938565,
+              "positive_mean": 0.6991468955073196,
+              "negative_mean": 0.8075877689694223
+            },
+            "admission_rate_prev10": {
+              "n": 2298,
+              "auc": 0.4751337593891688,
+              "positive_mean": 0.042108362779740866,
+              "negative_mean": 0.0479048697621744
+            },
+            "recent_embedding_similarity": {
+              "n": 2238,
+              "auc": 0.5869498898839498,
+              "positive_mean": 0.8267921598287062,
+              "negative_mean": 0.8113788996551328
+            }
+          }
+        },
+        "birth": {
+          "windows": 1515,
+          "actual_matches": 1515,
+          "bed_matches": 814,
+          "conditional_bed_rate": 0.5372937293729373,
+          "without_current_matches": 814,
+          "contexts": {
+            "gap_without_tail": 301,
+            "recording": 902,
+            "gap_with_tail": 45,
+            "control": 267
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 1515,
+              "auc": 0.2665286866428093,
+              "positive_mean": 9.327104942343329,
+              "negative_mean": 40.13535916863037
+            },
+            "novelty": {
+              "n": 1515,
+              "auc": 0.5914260778740094,
+              "positive_mean": 0.5013498122774119,
+              "negative_mean": 0.3372755482601541
+            },
+            "region_duration_s": {
+              "n": 1515,
+              "auc": 0.431084761327272,
+              "positive_mean": 0.2957346437346437,
+              "negative_mean": 0.34388302425106987
+            },
+            "band_entropy": {
+              "n": 1515,
+              "auc": 0.45711812188274387,
+              "positive_mean": 0.5581416506151008,
+              "negative_mean": 0.5766967281908105
+            },
+            "peak_band_fraction": {
+              "n": 1515,
+              "auc": 0.539436466683257,
+              "positive_mean": 0.7347931662999284,
+              "negative_mean": 0.7346117418252935
+            },
+            "temporal_cosine": {
+              "n": 1515,
+              "auc": 0.6354383173213416,
+              "positive_mean": 0.7912510553679671,
+              "negative_mean": 0.7220046471436514
+            },
+            "distance_to_stored": {
+              "n": 1515,
+              "auc": 0.5013450423578811,
+              "positive_mean": 5.6274070159399205e-09,
+              "negative_mean": 5.491747810189785e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 1515,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 1515,
+              "auc": 0.399291815482971,
+              "positive_mean": 0.6922194922194923,
+              "negative_mean": 0.8106990014265335
+            },
+            "admission_rate_prev10": {
+              "n": 1515,
+              "auc": 0.4821814746921737,
+              "positive_mean": 0.045229320229320226,
+              "negative_mean": 0.04907275320970043
+            },
+            "recent_embedding_similarity": {
+              "n": 1455,
+              "auc": 0.5011767955592049,
+              "positive_mean": 0.7483920251875426,
+              "negative_mean": 0.7832213412674703
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 478,
+          "actual_matches": 478,
+          "bed_matches": 348,
+          "conditional_bed_rate": 0.7280334728033473,
+          "without_current_matches": 348,
+          "contexts": {
+            "recording": 221,
+            "gap_with_tail": 24,
+            "gap_without_tail": 112,
+            "control": 121
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 478,
+              "auc": 0.20952696728558798,
+              "positive_mean": 7.3131123839906484,
+              "negative_mean": 46.38076821146492
+            },
+            "novelty": {
+              "n": 478,
+              "auc": 0.6459880636604775,
+              "positive_mean": 0.4837859548713969,
+              "negative_mean": 0.30651076481892514
+            },
+            "region_duration_s": {
+              "n": 478,
+              "auc": 0.4576480990274094,
+              "positive_mean": 0.3324022988505747,
+              "negative_mean": 0.36823076923076925
+            },
+            "band_entropy": {
+              "n": 478,
+              "auc": 0.5087975243147657,
+              "positive_mean": 0.5912515517606011,
+              "negative_mean": 0.5863781499152773
+            },
+            "peak_band_fraction": {
+              "n": 478,
+              "auc": 0.4885499557913351,
+              "positive_mean": 0.699884987515403,
+              "negative_mean": 0.7255682222706643
+            },
+            "temporal_cosine": {
+              "n": 478,
+              "auc": 0.6945844385499558,
+              "positive_mean": 0.856820609928365,
+              "negative_mean": 0.797243951546593
+            },
+            "distance_to_stored": {
+              "n": 478,
+              "auc": 0.5477232537577366,
+              "positive_mean": 0.08767778869875602,
+              "negative_mean": 0.07790580900348652
+            },
+            "candidate_gap_ticks": {
+              "n": 478,
+              "auc": 0.27359637488947836,
+              "positive_mean": 13.82183908045977,
+              "negative_mean": 26.123076923076923
+            },
+            "hits_before": {
+              "n": 478,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 478,
+              "auc": 0.4680923961096375,
+              "positive_mean": 0.7640941434044883,
+              "negative_mean": 0.7976923076923077
+            },
+            "admission_rate_prev10": {
+              "n": 478,
+              "auc": 0.5352232537577365,
+              "positive_mean": 0.05153256704980843,
+              "negative_mean": 0.04153846153846154
+            },
+            "recent_embedding_similarity": {
+              "n": 478,
+              "auc": 0.4451149425287356,
+              "positive_mean": 0.9254731242895062,
+              "negative_mean": 0.9318905850959355
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 305,
+          "actual_matches": 305,
+          "bed_matches": 253,
+          "conditional_bed_rate": 0.8295081967213115,
+          "without_current_matches": 253,
+          "contexts": {
+            "gap_without_tail": 129,
+            "recording": 90,
+            "gap_with_tail": 5,
+            "control": 81
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 305,
+              "auc": 0.3667528124049863,
+              "positive_mean": 6.575345605623083,
+              "negative_mean": 11.874901466483347
+            },
+            "novelty": {
+              "n": 305,
+              "auc": 0.8332319854058985,
+              "positive_mean": 0.8224004156033512,
+              "negative_mean": 0.4101992203639104
+            },
+            "region_duration_s": {
+              "n": 305,
+              "auc": 0.6491714806932198,
+              "positive_mean": 0.45528063241106714,
+              "negative_mean": 0.3658461538461539
+            },
+            "band_entropy": {
+              "n": 305,
+              "auc": 0.66600790513834,
+              "positive_mean": 0.6797909578747359,
+              "negative_mean": 0.5679658704872016
+            },
+            "peak_band_fraction": {
+              "n": 305,
+              "auc": 0.32768318637883853,
+              "positive_mean": 0.5959371321644235,
+              "negative_mean": 0.7205636792362831
+            },
+            "temporal_cosine": {
+              "n": 305,
+              "auc": 0.6625874125874126,
+              "positive_mean": 0.9154109982960109,
+              "negative_mean": 0.8436582880686356
+            },
+            "distance_to_stored": {
+              "n": 305,
+              "auc": 0.24908786865308605,
+              "positive_mean": 0.087117924222631,
+              "negative_mean": 0.12399848644020271
+            },
+            "candidate_gap_ticks": {
+              "n": 305,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 305,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 305,
+              "auc": 0.3064761325630891,
+              "positive_mean": 0.6321005081874648,
+              "negative_mean": 0.7903846153846155
+            },
+            "admission_rate_prev10": {
+              "n": 305,
+              "auc": 0.386667680145941,
+              "positive_mean": 0.019104084321475628,
+              "negative_mean": 0.04807692307692309
+            },
+            "recent_embedding_similarity": {
+              "n": 305,
+              "auc": 0.7132867132867133,
+              "positive_mean": 0.924708072425857,
+              "negative_mean": 0.8896852327791132
+            }
+          }
+        },
+        "admission": {
+          "windows": 478,
+          "actual_matches": 478,
+          "bed_matches": 348,
+          "conditional_bed_rate": 0.7280334728033473,
+          "without_current_matches": 348,
+          "contexts": {
+            "recording": 221,
+            "gap_with_tail": 24,
+            "gap_without_tail": 112,
+            "control": 121
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 478,
+              "auc": 0.20952696728558798,
+              "positive_mean": 7.3131123839906484,
+              "negative_mean": 46.38076821146492
+            },
+            "novelty": {
+              "n": 478,
+              "auc": 0.6459880636604775,
+              "positive_mean": 0.4837859548713969,
+              "negative_mean": 0.30651076481892514
+            },
+            "region_duration_s": {
+              "n": 478,
+              "auc": 0.4576480990274094,
+              "positive_mean": 0.3324022988505747,
+              "negative_mean": 0.36823076923076925
+            },
+            "band_entropy": {
+              "n": 478,
+              "auc": 0.5087975243147657,
+              "positive_mean": 0.5912515517606011,
+              "negative_mean": 0.5863781499152773
+            },
+            "peak_band_fraction": {
+              "n": 478,
+              "auc": 0.4885499557913351,
+              "positive_mean": 0.699884987515403,
+              "negative_mean": 0.7255682222706643
+            },
+            "temporal_cosine": {
+              "n": 478,
+              "auc": 0.6945844385499558,
+              "positive_mean": 0.856820609928365,
+              "negative_mean": 0.797243951546593
+            },
+            "distance_to_stored": {
+              "n": 478,
+              "auc": 0.5477232537577366,
+              "positive_mean": 0.08767778869875602,
+              "negative_mean": 0.07790580900348652
+            },
+            "candidate_gap_ticks": {
+              "n": 478,
+              "auc": 0.27359637488947836,
+              "positive_mean": 13.82183908045977,
+              "negative_mean": 26.123076923076923
+            },
+            "hits_before": {
+              "n": 478,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 478,
+              "auc": 0.4680923961096375,
+              "positive_mean": 0.7640941434044883,
+              "negative_mean": 0.7976923076923077
+            },
+            "admission_rate_prev10": {
+              "n": 478,
+              "auc": 0.5352232537577365,
+              "positive_mean": 0.05153256704980843,
+              "negative_mean": 0.04153846153846154
+            },
+            "recent_embedding_similarity": {
+              "n": 478,
+              "auc": 0.4451149425287356,
+              "positive_mean": 0.9254731242895062,
+              "negative_mean": 0.9318905850959355
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "other_windows": 27,
+          "other_actual_matches": 27,
+          "other_bed_matches": 7,
+          "admission_windows": 52,
+          "admission_actual_matches": 52,
+          "admission_bed_matches": 32,
+          "birth_windows": 173,
+          "birth_actual_matches": 173,
+          "birth_bed_matches": 34
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 138,
+          "birth_actual_matches": 138,
+          "birth_bed_matches": 50,
+          "admission_windows": 24,
+          "admission_actual_matches": 24,
+          "admission_bed_matches": 10,
+          "other_windows": 3,
+          "other_actual_matches": 3,
+          "other_bed_matches": 3
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 119,
+          "birth_actual_matches": 119,
+          "birth_bed_matches": 37,
+          "admission_windows": 41,
+          "admission_actual_matches": 41,
+          "admission_bed_matches": 23,
+          "other_windows": 10,
+          "other_actual_matches": 10,
+          "other_bed_matches": 6
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 199,
+          "birth_actual_matches": 199,
+          "birth_bed_matches": 40,
+          "admission_windows": 51,
+          "admission_actual_matches": 51,
+          "admission_bed_matches": 13,
+          "other_windows": 14,
+          "other_actual_matches": 14,
+          "other_bed_matches": 10
+        },
+        "4-164021-A-1.wav": {
+          "other_windows": 36,
+          "other_actual_matches": 36,
+          "other_bed_matches": 12,
+          "birth_windows": 273,
+          "birth_actual_matches": 273,
+          "birth_bed_matches": 40,
+          "admission_windows": 53,
+          "admission_actual_matches": 53,
+          "admission_bed_matches": 13
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 853,
+        "actual_matches": 853,
+        "bed_matches": 152
+      }
+    },
+    "quiet160-f1-l3.5-b1.5": {
+      "contexts": {},
+      "stages": {
+        "all": {
+          "windows": 4081,
+          "actual_matches": 4081,
+          "bed_matches": 2919,
+          "conditional_bed_rate": 0.7152658662092625,
+          "without_current_matches": 2919,
+          "contexts": {
+            "gap_without_tail": 1054,
+            "recording": 1874,
+            "gap_with_tail": 181,
+            "control": 972
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 4081,
+              "auc": 0.21747450822228864,
+              "positive_mean": 5.987085679007033,
+              "negative_mean": 35.066150098599515
+            },
+            "novelty": {
+              "n": 4081,
+              "auc": 0.4380325589540662,
+              "positive_mean": 0.4267845618148992,
+              "negative_mean": 0.39752792409282955
+            },
+            "region_duration_s": {
+              "n": 4081,
+              "auc": 0.5007783298809686,
+              "positive_mean": 0.353459403905447,
+              "negative_mean": 0.3609672977624785
+            },
+            "band_entropy": {
+              "n": 4081,
+              "auc": 0.5798534027462072,
+              "positive_mean": 0.6362013596354261,
+              "negative_mean": 0.597876704300675
+            },
+            "peak_band_fraction": {
+              "n": 4081,
+              "auc": 0.402950961089992,
+              "positive_mean": 0.6317639400101419,
+              "negative_mean": 0.698172271266791
+            },
+            "temporal_cosine": {
+              "n": 4081,
+              "auc": 0.6784111928554034,
+              "positive_mean": 0.8086709754524426,
+              "negative_mean": 0.6945547175991967
+            },
+            "distance_to_stored": {
+              "n": 4081,
+              "auc": 0.5670708085609211,
+              "positive_mean": 0.03182677833317163,
+              "negative_mean": 0.014969063044434096
+            },
+            "candidate_gap_ticks": {
+              "n": 1103,
+              "auc": 0.34057381678527054,
+              "positive_mean": 13.702643171806168,
+              "negative_mean": 22.98974358974359
+            },
+            "hits_before": {
+              "n": 4081,
+              "auc": 0.5716256598851728,
+              "positive_mean": 0.3110654333675916,
+              "negative_mean": 0.16781411359724613
+            },
+            "attention_rate_prev10": {
+              "n": 4081,
+              "auc": 0.44117079093057004,
+              "positive_mean": 0.7426087701267557,
+              "negative_mean": 0.8023235800344234
+            },
+            "admission_rate_prev10": {
+              "n": 4081,
+              "auc": 0.4810834882622547,
+              "positive_mean": 0.07446899623158616,
+              "negative_mean": 0.07943201376936318
+            },
+            "recent_embedding_similarity": {
+              "n": 4021,
+              "auc": 0.6515033300643738,
+              "positive_mean": 0.7900153907689793,
+              "negative_mean": 0.7304348787290524
+            }
+          }
+        },
+        "birth": {
+          "windows": 2978,
+          "actual_matches": 2978,
+          "bed_matches": 2011,
+          "conditional_bed_rate": 0.6752854264607119,
+          "without_current_matches": 2011,
+          "contexts": {
+            "gap_without_tail": 728,
+            "recording": 1485,
+            "gap_with_tail": 109,
+            "control": 656
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 2978,
+              "auc": 0.2173552184803642,
+              "positive_mean": 6.060483426864021,
+              "negative_mean": 32.900909704140304
+            },
+            "novelty": {
+              "n": 2978,
+              "auc": 0.4202923219089218,
+              "positive_mean": 0.4161376576113025,
+              "negative_mean": 0.4025094160865973
+            },
+            "region_duration_s": {
+              "n": 2978,
+              "auc": 0.4847879064318945,
+              "positive_mean": 0.33947389358528096,
+              "negative_mean": 0.3581220268872803
+            },
+            "band_entropy": {
+              "n": 2978,
+              "auc": 0.5692131744896348,
+              "positive_mean": 0.6230241375567698,
+              "negative_mean": 0.5921816934737569
+            },
+            "peak_band_fraction": {
+              "n": 2978,
+              "auc": 0.41208050654183787,
+              "positive_mean": 0.6465668822567046,
+              "negative_mean": 0.7041068821886294
+            },
+            "temporal_cosine": {
+              "n": 2978,
+              "auc": 0.6770759787045089,
+              "positive_mean": 0.7944736339224734,
+              "negative_mean": 0.6763963318684916
+            },
+            "distance_to_stored": {
+              "n": 2978,
+              "auc": 0.4864095458432602,
+              "positive_mean": 5.0036582773707025e-09,
+              "negative_mean": 5.517266086946955e-09
+            },
+            "candidate_gap_ticks": {
+              "n": 0,
+              "auc": null,
+              "positive_mean": null,
+              "negative_mean": null
+            },
+            "hits_before": {
+              "n": 2978,
+              "auc": 0.5,
+              "positive_mean": 0.0,
+              "negative_mean": 0.0
+            },
+            "attention_rate_prev10": {
+              "n": 2978,
+              "auc": 0.4401530979817827,
+              "positive_mean": 0.7371350429779073,
+              "negative_mean": 0.8024819027921406
+            },
+            "admission_rate_prev10": {
+              "n": 2978,
+              "auc": 0.48508384855374037,
+              "positive_mean": 0.07507458975634013,
+              "negative_mean": 0.07849017580144778
+            },
+            "recent_embedding_similarity": {
+              "n": 2918,
+              "auc": 0.6456424382903366,
+              "positive_mean": 0.7391878604233036,
+              "negative_mean": 0.6949352982076393
+            }
+          }
+        },
+        "confirmation": {
+          "windows": 875,
+          "actual_matches": 875,
+          "bed_matches": 716,
+          "conditional_bed_rate": 0.8182857142857143,
+          "without_current_matches": 716,
+          "contexts": {
+            "recording": 331,
+            "gap_with_tail": 61,
+            "gap_without_tail": 230,
+            "control": 253
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 875,
+              "auc": 0.1746337092863919,
+              "positive_mean": 5.505193338280396,
+              "negative_mean": 52.83938543469536
+            },
+            "novelty": {
+              "n": 875,
+              "auc": 0.42326341309159904,
+              "positive_mean": 0.38077880999895447,
+              "negative_mean": 0.34849656752820285
+            },
+            "region_duration_s": {
+              "n": 875,
+              "auc": 0.4726028600541091,
+              "positive_mean": 0.36637150837988824,
+              "negative_mean": 0.38401257861635224
+            },
+            "band_entropy": {
+              "n": 875,
+              "auc": 0.5686817047890095,
+              "positive_mean": 0.645008834879749,
+              "negative_mean": 0.6181026514964093
+            },
+            "peak_band_fraction": {
+              "n": 875,
+              "auc": 0.4119277256596746,
+              "positive_mean": 0.6235021470517881,
+              "negative_mean": 0.6820131640373659
+            },
+            "temporal_cosine": {
+              "n": 875,
+              "auc": 0.6284213485119988,
+              "positive_mean": 0.8246243215865421,
+              "negative_mean": 0.769202351017399
+            },
+            "distance_to_stored": {
+              "n": 875,
+              "auc": 0.5799251607462844,
+              "positive_mean": 0.09680422669795541,
+              "negative_mean": 0.08041780077564986
+            },
+            "candidate_gap_ticks": {
+              "n": 875,
+              "auc": 0.27291732546291414,
+              "positive_mean": 17.108938547486034,
+              "negative_mean": 27.968553459119498
+            },
+            "hits_before": {
+              "n": 875,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 875,
+              "auc": 0.48056551069885106,
+              "positive_mean": 0.7777683559457301,
+              "negative_mean": 0.7955974842767296
+            },
+            "admission_rate_prev10": {
+              "n": 875,
+              "auc": 0.4811759952215312,
+              "positive_mean": 0.08142458100558661,
+              "negative_mean": 0.08867924528301888
+            },
+            "recent_embedding_similarity": {
+              "n": 875,
+              "auc": 0.4438881276132251,
+              "positive_mean": 0.9015695741684283,
+              "negative_mean": 0.9132565356505034
+            }
+          }
+        },
+        "adjacent": {
+          "windows": 228,
+          "actual_matches": 228,
+          "bed_matches": 192,
+          "conditional_bed_rate": 0.8421052631578947,
+          "without_current_matches": 192,
+          "contexts": {
+            "gap_without_tail": 96,
+            "recording": 58,
+            "gap_with_tail": 11,
+            "control": 63
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 228,
+              "auc": 0.2562210648148148,
+              "positive_mean": 7.015377580152179,
+              "negative_mean": 14.728456848677663
+            },
+            "novelty": {
+              "n": 228,
+              "auc": 0.6995804398148148,
+              "positive_mean": 0.7098629089693228,
+              "negative_mean": 0.4802746723095576
+            },
+            "region_duration_s": {
+              "n": 228,
+              "auc": 0.6678240740740741,
+              "positive_mean": 0.45179166666666665,
+              "negative_mean": 0.33561111111111114
+            },
+            "band_entropy": {
+              "n": 228,
+              "auc": 0.6520543981481481,
+              "positive_mean": 0.7413744915377319,
+              "negative_mean": 0.6615197561203404
+            },
+            "peak_band_fraction": {
+              "n": 228,
+              "auc": 0.33796296296296297,
+              "positive_mean": 0.5075281426161014,
+              "negative_mean": 0.6101314181573695
+            },
+            "temporal_cosine": {
+              "n": 228,
+              "auc": 0.6313657407407407,
+              "positive_mean": 0.8978806524563621,
+              "negative_mean": 0.8526154200463577
+            },
+            "distance_to_stored": {
+              "n": 228,
+              "auc": 0.4657118055555556,
+              "positive_mean": 0.12286734154393304,
+              "negative_mean": 0.1279893221974385
+            },
+            "candidate_gap_ticks": {
+              "n": 228,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "hits_before": {
+              "n": 228,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 228,
+              "auc": 0.31669560185185186,
+              "positive_mean": 0.6688244047619047,
+              "negative_mean": 0.827777777777778
+            },
+            "admission_rate_prev10": {
+              "n": 228,
+              "auc": 0.3992332175925926,
+              "positive_mean": 0.042187499999999996,
+              "negative_mean": 0.0638888888888889
+            },
+            "recent_embedding_similarity": {
+              "n": 228,
+              "auc": 0.5891203703703703,
+              "positive_mean": 0.8904930803023517,
+              "negative_mean": 0.8765307374428211
+            }
+          }
+        },
+        "admission": {
+          "windows": 875,
+          "actual_matches": 875,
+          "bed_matches": 716,
+          "conditional_bed_rate": 0.8182857142857143,
+          "without_current_matches": 716,
+          "contexts": {
+            "recording": 331,
+            "gap_with_tail": 61,
+            "gap_without_tail": 230,
+            "control": 253
+          },
+          "feature_stats": {
+            "salience": {
+              "n": 875,
+              "auc": 0.1746337092863919,
+              "positive_mean": 5.505193338280396,
+              "negative_mean": 52.83938543469536
+            },
+            "novelty": {
+              "n": 875,
+              "auc": 0.42326341309159904,
+              "positive_mean": 0.38077880999895447,
+              "negative_mean": 0.34849656752820285
+            },
+            "region_duration_s": {
+              "n": 875,
+              "auc": 0.4726028600541091,
+              "positive_mean": 0.36637150837988824,
+              "negative_mean": 0.38401257861635224
+            },
+            "band_entropy": {
+              "n": 875,
+              "auc": 0.5686817047890095,
+              "positive_mean": 0.645008834879749,
+              "negative_mean": 0.6181026514964093
+            },
+            "peak_band_fraction": {
+              "n": 875,
+              "auc": 0.4119277256596746,
+              "positive_mean": 0.6235021470517881,
+              "negative_mean": 0.6820131640373659
+            },
+            "temporal_cosine": {
+              "n": 875,
+              "auc": 0.6284213485119988,
+              "positive_mean": 0.8246243215865421,
+              "negative_mean": 0.769202351017399
+            },
+            "distance_to_stored": {
+              "n": 875,
+              "auc": 0.5799251607462844,
+              "positive_mean": 0.09680422669795541,
+              "negative_mean": 0.08041780077564986
+            },
+            "candidate_gap_ticks": {
+              "n": 875,
+              "auc": 0.27291732546291414,
+              "positive_mean": 17.108938547486034,
+              "negative_mean": 27.968553459119498
+            },
+            "hits_before": {
+              "n": 875,
+              "auc": 0.5,
+              "positive_mean": 1.0,
+              "negative_mean": 1.0
+            },
+            "attention_rate_prev10": {
+              "n": 875,
+              "auc": 0.48056551069885106,
+              "positive_mean": 0.7777683559457301,
+              "negative_mean": 0.7955974842767296
+            },
+            "admission_rate_prev10": {
+              "n": 875,
+              "auc": 0.4811759952215312,
+              "positive_mean": 0.08142458100558661,
+              "negative_mean": 0.08867924528301888
+            },
+            "recent_embedding_similarity": {
+              "n": 875,
+              "auc": 0.4438881276132251,
+              "positive_mean": 0.9015695741684283,
+              "negative_mean": 0.9132565356505034
+            }
+          }
+        }
+      },
+      "by_recording": {
+        "4-175945-A-38.wav": {
+          "birth_windows": 295,
+          "birth_actual_matches": 295,
+          "birth_bed_matches": 63,
+          "admission_windows": 59,
+          "admission_actual_matches": 59,
+          "admission_bed_matches": 27,
+          "other_windows": 31,
+          "other_actual_matches": 31,
+          "other_bed_matches": 6
+        },
+        "4-156843-A-21.wav": {
+          "birth_windows": 241,
+          "birth_actual_matches": 241,
+          "birth_bed_matches": 144,
+          "admission_windows": 51,
+          "admission_actual_matches": 51,
+          "admission_bed_matches": 37,
+          "other_windows": 4,
+          "other_actual_matches": 4,
+          "other_bed_matches": 4
+        },
+        "4-182395-A-0.wav": {
+          "birth_windows": 224,
+          "birth_actual_matches": 224,
+          "birth_bed_matches": 111,
+          "admission_windows": 76,
+          "admission_actual_matches": 76,
+          "admission_bed_matches": 49,
+          "other_windows": 6,
+          "other_actual_matches": 6,
+          "other_bed_matches": 2
+        },
+        "4-167077-A-20.wav": {
+          "birth_windows": 316,
+          "birth_actual_matches": 316,
+          "birth_bed_matches": 90,
+          "admission_windows": 70,
+          "admission_actual_matches": 70,
+          "admission_bed_matches": 29,
+          "other_windows": 7,
+          "other_actual_matches": 7,
+          "other_bed_matches": 6
+        },
+        "4-164021-A-1.wav": {
+          "birth_windows": 409,
+          "birth_actual_matches": 409,
+          "birth_bed_matches": 110,
+          "other_windows": 10,
+          "other_actual_matches": 10,
+          "other_bed_matches": 4,
+          "admission_windows": 75,
+          "admission_actual_matches": 75,
+          "admission_bed_matches": 30
+        }
+      },
+      "recording_changed_audio_birth": {
+        "windows": 1328,
+        "actual_matches": 1328,
+        "bed_matches": 361
+      }
+    }
+  },
+  "input_hashes": {
+    "published-feature-dependence/probes.jsonl.gz": "20d4af7044c06c54662f730d2d5b2c04d948eb9b30638ce7e45d59522fc12f41",
+    "published-evaluation/observations.jsonl.gz": "3ff2bd364b04b8bb340e570e1350391f434cd9b8030a44e9b948ce854b4ab8cb"
+  }
+}

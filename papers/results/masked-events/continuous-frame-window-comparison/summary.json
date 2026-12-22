@@ -1,0 +1,534 @@
+[
+  {
+    "seed": 4500,
+    "kind": "positive",
+    "windows": 210,
+    "modes": {
+      "quiet_band": {
+        "clip_api": {
+          "memory_size": 15,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 44,
+            "background": 64,
+            "learned": 15,
+            "recognised": 84
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 15,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 44,
+              "background": 64,
+              "learned": 15,
+              "recognised": 84
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 15,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 44,
+              "background": 64,
+              "learned": 15,
+              "recognised": 84
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 44,
+          "background": 64,
+          "learned": 15,
+          "recognised": 84
+        }
+      },
+      "adaptive_gain": {
+        "clip_api": {
+          "memory_size": 14,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 57,
+            "background": 74,
+            "learned": 14,
+            "recognised": 62
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 14,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 57,
+              "background": 74,
+              "learned": 14,
+              "recognised": 62
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 14,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 57,
+              "background": 74,
+              "learned": 14,
+              "recognised": 62
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 57,
+          "background": 74,
+          "learned": 14,
+          "recognised": 62
+        }
+      }
+    }
+  },
+  {
+    "seed": 4501,
+    "kind": "positive",
+    "windows": 210,
+    "modes": {
+      "quiet_band": {
+        "clip_api": {
+          "memory_size": 11,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 52,
+            "background": 73,
+            "learned": 11,
+            "recognised": 71
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 11,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 52,
+              "background": 73,
+              "learned": 11,
+              "recognised": 71
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 11,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 52,
+              "background": 73,
+              "learned": 11,
+              "recognised": 71
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 52,
+          "background": 73,
+          "learned": 11,
+          "recognised": 71
+        }
+      },
+      "adaptive_gain": {
+        "clip_api": {
+          "memory_size": 12,
+          "counts": {
+            "calibrating": 3,
+            "background": 87,
+            "candidate": 40,
+            "learned": 12,
+            "recognised": 68
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 12,
+            "counts": {
+              "calibrating": 3,
+              "background": 87,
+              "candidate": 40,
+              "learned": 12,
+              "recognised": 68
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 12,
+            "counts": {
+              "calibrating": 3,
+              "background": 87,
+              "candidate": 40,
+              "learned": 12,
+              "recognised": 68
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "background": 87,
+          "candidate": 40,
+          "learned": 12,
+          "recognised": 68
+        }
+      }
+    }
+  },
+  {
+    "seed": 4500,
+    "kind": "control",
+    "windows": 210,
+    "modes": {
+      "quiet_band": {
+        "clip_api": {
+          "memory_size": 13,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 23,
+            "background": 86,
+            "learned": 13,
+            "recognised": 85
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 13,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 23,
+              "background": 86,
+              "learned": 13,
+              "recognised": 85
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 13,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 23,
+              "background": 86,
+              "learned": 13,
+              "recognised": 85
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 23,
+          "background": 86,
+          "learned": 13,
+          "recognised": 85
+        }
+      },
+      "adaptive_gain": {
+        "clip_api": {
+          "memory_size": 14,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 31,
+            "background": 95,
+            "learned": 14,
+            "recognised": 67
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 14,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 31,
+              "background": 95,
+              "learned": 14,
+              "recognised": 67
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 14,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 31,
+              "background": 95,
+              "learned": 14,
+              "recognised": 67
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 31,
+          "background": 95,
+          "learned": 14,
+          "recognised": 67
+        }
+      }
+    }
+  },
+  {
+    "seed": 4501,
+    "kind": "control",
+    "windows": 210,
+    "modes": {
+      "quiet_band": {
+        "clip_api": {
+          "memory_size": 12,
+          "counts": {
+            "calibrating": 3,
+            "candidate": 33,
+            "background": 81,
+            "learned": 12,
+            "recognised": 81
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 12,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 33,
+              "background": 81,
+              "learned": 12,
+              "recognised": 81
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 12,
+            "counts": {
+              "calibrating": 3,
+              "candidate": 33,
+              "background": 81,
+              "learned": 12,
+              "recognised": 81
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "candidate": 33,
+          "background": 81,
+          "learned": 12,
+          "recognised": 81
+        }
+      },
+      "adaptive_gain": {
+        "clip_api": {
+          "memory_size": 13,
+          "counts": {
+            "calibrating": 3,
+            "background": 105,
+            "candidate": 31,
+            "learned": 13,
+            "recognised": 58
+          }
+        },
+        "adapter": {
+          "16000": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 0,
+            "mean_latency_samples": 0.0,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 13,
+            "counts": {
+              "calibrating": 3,
+              "background": 105,
+              "candidate": 31,
+              "learned": 13,
+              "recognised": 58
+            }
+          },
+          "137": {
+            "windows": 210,
+            "equal_to_clip_api": true,
+            "max_latency_samples": 136,
+            "mean_latency_samples": 67.38571428571429,
+            "finish": {
+              "schema": "chuff.continuous-frame-windows.v1",
+              "input_samples": 3360000,
+              "windows_completed": 210,
+              "frames_consumed": 20997,
+              "uncovered_tail_samples": 0
+            },
+            "memory_size": 13,
+            "counts": {
+              "calibrating": 3,
+              "background": 105,
+              "candidate": 31,
+              "learned": 13,
+              "recognised": 58
+            }
+          }
+        },
+        "clip_api_counts": {
+          "calibrating": 3,
+          "background": 105,
+          "candidate": 31,
+          "learned": 13,
+          "recognised": 58
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,5365 @@
+{
+  "schema": "chuff.provisional-transition-analysis.v1",
+  "entries": [
+    {
+      "suite": "shallow/control",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4201,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4202,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4203,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4204,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4205,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4206,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4207,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4208,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4209,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        }
+      ]
+    },
+    {
+      "suite": "shallow/positive",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.3381818181818182,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.20287878787878788,
+                0.4636363636363637
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5971390927912668,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.519324926281448,
+                0.6684901813162681
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.503736031190462,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4295209480280103,
+                0.5701739639670673
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6073451910408432,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5241774891774893,
+                0.6877602108036891
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 8,
+            "long_alarm": 5,
+            "low_rustle": 7,
+            "rising_call": 11
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              2,
+              2,
+              3,
+              null,
+              3,
+              2,
+              8,
+              3,
+              null
+            ],
+            "low_rustle": [
+              4,
+              4,
+              3,
+              null,
+              2,
+              null,
+              null,
+              2,
+              6,
+              2
+            ]
+          },
+          "retained_before_change_ids": 35,
+          "before_change_ids": 35,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 5.0
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.32984848484848484,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.1990909090909091,
+                0.45
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5971390927912668,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.519324926281448,
+                0.6684901813162681
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.503736031190462,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4295209480280103,
+                0.5701739639670673
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6073451910408432,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5241774891774893,
+                0.6877602108036891
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 8,
+            "long_alarm": 5,
+            "low_rustle": 7,
+            "rising_call": 11
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              3,
+              2,
+              3,
+              null,
+              3,
+              2,
+              8,
+              3,
+              null
+            ],
+            "low_rustle": [
+              4,
+              4,
+              3,
+              null,
+              2,
+              null,
+              null,
+              2,
+              6,
+              2
+            ]
+          },
+          "retained_before_change_ids": 35,
+          "before_change_ids": 35,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 5.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.27984848484848485,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.14545454545454545,
+                0.41166666666666674
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.5971390927912668,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.519324926281448,
+                0.6684901813162681
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.503736031190462,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4295209480280103,
+                0.5701739639670673
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.6073451910408432,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5241774891774893,
+                0.6877602108036891
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 8,
+            "long_alarm": 5,
+            "low_rustle": 7,
+            "rising_call": 11
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              9,
+              2,
+              3,
+              null,
+              3,
+              2,
+              8,
+              3,
+              null
+            ],
+            "low_rustle": [
+              4,
+              4,
+              3,
+              null,
+              2,
+              null,
+              null,
+              2,
+              6,
+              2
+            ]
+          },
+          "retained_before_change_ids": 35,
+          "before_change_ids": 35,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 5.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4201,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 1.0
+        },
+        {
+          "seed": 4202,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4203,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4204,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4205,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4206,
+          "shared": [
+            "double_chime",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4207,
+          "shared": [
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4208,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4209,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "spectral_fast/control",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0016666666666666666,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.005
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0016666666666666666,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.005
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0016666666666666666,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.005
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4201,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4202,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4203,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4204,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4205,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4206,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4207,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4208,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4209,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        }
+      ]
+    },
+    {
+      "suite": "spectral_fast/positive",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.3066666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.21000000000000002,
+                0.40864015151515143
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.555704247443378,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47162996423865994,
+                0.640550614844093
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.002702702702702703,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.008108108108108109
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.43427219470342654,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.37584770776778387,
+                0.49028881739922936
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5579757199322416,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4877223084886128,
+                0.625455439488048
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "long_alarm": 10,
+            "low_rustle": 3,
+            "rising_call": 12
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 3,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              4,
+              null,
+              null,
+              5,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 30,
+          "before_change_ids": 30,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.4
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.3066666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.21000000000000002,
+                0.40864015151515143
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.555704247443378,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47162996423865994,
+                0.640550614844093
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.002702702702702703,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.008108108108108109
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.43427219470342654,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.37584770776778387,
+                0.49028881739922936
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5579757199322416,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4877223084886128,
+                0.625455439488048
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "long_alarm": 10,
+            "low_rustle": 3,
+            "rising_call": 12
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 3,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              4,
+              null,
+              null,
+              5,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 30,
+          "before_change_ids": 30,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.4
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.3066666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.21000000000000002,
+                0.40864015151515143
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.555704247443378,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47162996423865994,
+                0.640550614844093
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.002702702702702703,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.008108108108108109
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.43427219470342654,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.37584770776778387,
+                0.49028881739922936
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5579757199322416,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.4877223084886128,
+                0.625455439488048
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "long_alarm": 10,
+            "low_rustle": 3,
+            "rising_call": 12
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 0,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 3,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              4,
+              null,
+              null,
+              5,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 30,
+          "before_change_ids": 30,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.4
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4201,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4202,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4203,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4204,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4205,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4206,
+          "shared": [
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4207,
+          "shared": [
+            "double_chime",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4208,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4209,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "stationary/control",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4201,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4202,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4203,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4204,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4205,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4206,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4207,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4208,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4209,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        }
+      ]
+    },
+    {
+      "suite": "stationary/positive",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4515151515151515,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.34377272727272723,
+                0.5748484848484848
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.506889544343975,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.43559410243745045,
+                0.5799481457349563
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5699237718802936,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47683229813664596,
+                0.6662619988706945
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 4,
+            "low_rustle": 6,
+            "rising_call": 10
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 6,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              2,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              3,
+              null,
+              null,
+              2,
+              6,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.6
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4431818181818182,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3387840909090909,
+                0.5631818181818182
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.506889544343975,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.43559410243745045,
+                0.5799481457349563
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5699237718802936,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47683229813664596,
+                0.6662619988706945
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 4,
+            "low_rustle": 6,
+            "rising_call": 10
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 6,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              3,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              3,
+              null,
+              null,
+              2,
+              6,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.6
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4348484848484849,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3327272727272727,
+                0.5568181818181818
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.506889544343975,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.43559410243745045,
+                0.5799481457349563
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5699237718802936,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.47683229813664596,
+                0.6662619988706945
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 4,
+            "low_rustle": 6,
+            "rising_call": 10
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 6,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 10,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              4,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              3,
+              null,
+              null,
+              2,
+              6,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.6
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4201,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.2
+        },
+        {
+          "seed": 4202,
+          "shared": [
+            "falling_call",
+            "high_rustle",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4203,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4204,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4205,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4206,
+          "shared": [
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4207,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4208,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4209,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "stationary_fast/control",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.11666666666666667,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.11666666666666667,
+                0.11666666666666667
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4201,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4202,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4203,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4204,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4205,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4206,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4207,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4208,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4209,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        }
+      ]
+    },
+    {
+      "suite": "stationary_fast/positive",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4515151515151515,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.34377272727272723,
+                0.5748484848484848
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.3995627894554747,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3130468996271095,
+                0.4889513138167759
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5785544889892715,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5235474543572369,
+                0.6332476943346508
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11285504887478573,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.09809034996534996,
+                0.12779356387004412
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.5,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.2,
+                0.8
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.10039431582909844,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.08339772727272726,
+                0.11622153209109731
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 9,
+            "low_rustle": 4,
+            "rising_call": 8
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              2,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              null,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 5.2
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4431818181818182,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3387840909090909,
+                0.5631818181818182
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.3995627894554747,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3130468996271095,
+                0.4889513138167759
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5785544889892715,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5235474543572369,
+                0.6332476943346508
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11285504887478573,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.09809034996534996,
+                0.12779356387004412
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.1,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.3
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.10039431582909844,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.08339772727272726,
+                0.11622153209109731
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.3
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 9,
+            "low_rustle": 4,
+            "rising_call": 8
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              3,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              null,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.8
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4348484848484849,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3327272727272727,
+                0.5568181818181818
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.40456278945547464,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.31868040018452315,
+                0.4920211556671057
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.5785544889892715,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5235474543572369,
+                0.6332476943346508
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.11285504887478573,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.09809034996534996,
+                0.12779356387004412
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.10039431582909844,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.08339772727272726,
+                0.11622153209109731
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 9,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 9,
+            "low_rustle": 5,
+            "rising_call": 8
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              4,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              6,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.8
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.004999999999999999,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.014999999999999996
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.5,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              -0.8,
+              -0.2
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.004999999999999999,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.014999999999999996
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.1,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              -0.3,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4201,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.25
+        },
+        {
+          "seed": 4202,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4203,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4204,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm"
+          ],
+          "lost": [],
+          "gained": [
+            "low_rustle"
+          ],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4205,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4206,
+          "shared": [
+            "high_rustle",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4207,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4208,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4209,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "stationary_slow/control",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.05,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.03,
+                0.075
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.6,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3,
+                0.9
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.6
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.05,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.03,
+                0.075
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": null,
+            "before.localized_detection": null,
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": null,
+            "before.deletion_repeat_identity": null,
+            "after.localized_repeat": null,
+            "after.localized_detection": null,
+            "after.false_attention": {
+              "mean": 0.05,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.03,
+                0.075
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": null,
+            "after.deletion_repeat_identity": null
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {},
+          "class_coverage": {},
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "low_rustle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "retained_before_change_ids": 0,
+          "before_change_ids": 0,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 0.0
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.6,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              -0.9,
+              -0.3
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": null,
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4201,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4202,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4203,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4204,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4205,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4206,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4207,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4208,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        },
+        {
+          "seed": 4209,
+          "shared": [],
+          "lost": [],
+          "gained": [],
+          "matched_delay": null
+        }
+      ]
+    },
+    {
+      "suite": "stationary_slow/positive",
+      "n_seeds": 10,
+      "modes": {
+        "adaptive_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4515151515151515,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.34377272727272723,
+                0.5748484848484848
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.2752447690398452,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.20920734185722742,
+                0.32852732216427666
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.3684989648033126,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.30492753623188407,
+                0.42255693581780535
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.042990039634776475,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.022628190690690688,
+                0.07186759811430862
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.2,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.5
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.033914925654056086,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.011490683229813664,
+                0.05818181818181818
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0038461538461538464,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.011538461538461539
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 8,
+            "falling_call": 10,
+            "high_rustle": 7,
+            "long_alarm": 5,
+            "low_rustle": 6,
+            "rising_call": 9
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 6,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              2,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              3,
+              5,
+              null,
+              3,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.7
+        },
+        "guarded_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4431818181818182,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3387840909090909,
+                0.5631818181818182
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.27594406973914587,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.20480054141589493,
+                0.3336661050455633
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.3684989648033126,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.30492753623188407,
+                0.42255693581780535
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.042990039634776475,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.022628190690690688,
+                0.07186759811430862
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.033914925654056086,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.011490683229813664,
+                0.05818181818181818
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 8,
+            "falling_call": 9,
+            "high_rustle": 7,
+            "long_alarm": 5,
+            "low_rustle": 4,
+            "rising_call": 9
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              3,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              null,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.2
+        },
+        "provisional_gain": {
+          "phase_estimates": {
+            "before.localized_repeat": {
+              "mean": 0.4348484848484849,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.3327272727272727,
+                0.5568181818181818
+              ]
+            },
+            "before.localized_detection": {
+              "mean": 0.6212083568605308,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.5554711556559383,
+                0.6934758140410313
+              ]
+            },
+            "before.false_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_attention": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "before.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.localized_repeat": {
+              "mean": 0.27594406973914587,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.20480054141589493,
+                0.3336661050455633
+              ]
+            },
+            "after.localized_detection": {
+              "mean": 0.3684989648033126,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.30492753623188407,
+                0.42255693581780535
+              ]
+            },
+            "after.false_attention": {
+              "mean": 0.042990039634776475,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.022628190690690688,
+                0.07186759811430862
+              ]
+            },
+            "after.false_admissions": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "after.deletion_attention": {
+              "mean": 0.033914925654056086,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.011490683229813664,
+                0.05818181818181818
+              ]
+            },
+            "after.deletion_repeat_identity": {
+              "mean": 0.0,
+              "paired_seeds": 10,
+              "bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "first_changed_window_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "admissions_per_class": {
+            "double_chime": 8,
+            "falling_call": 9,
+            "high_rustle": 7,
+            "long_alarm": 5,
+            "low_rustle": 4,
+            "rising_call": 9
+          },
+          "class_coverage": {
+            "double_chime": {
+              "admitted_streams": 8,
+              "total_streams": 10
+            },
+            "falling_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            },
+            "high_rustle": {
+              "admitted_streams": 7,
+              "total_streams": 10
+            },
+            "long_alarm": {
+              "admitted_streams": 5,
+              "total_streams": 10
+            },
+            "low_rustle": {
+              "admitted_streams": 4,
+              "total_streams": 10
+            },
+            "rising_call": {
+              "admitted_streams": 9,
+              "total_streams": 10
+            }
+          },
+          "matched_first_admission_occurrences": {
+            "high_rustle": [
+              2,
+              4,
+              2,
+              2,
+              null,
+              3,
+              2,
+              null,
+              2,
+              null
+            ],
+            "low_rustle": [
+              2,
+              null,
+              5,
+              null,
+              null,
+              null,
+              null,
+              2,
+              null,
+              3
+            ]
+          },
+          "retained_before_change_ids": 37,
+          "before_change_ids": 37,
+          "memory_never_decreased": true,
+          "final_memory_size_mean": 4.2
+        }
+      },
+      "paired_differences": {
+        "provisional_minus_adaptive_gain": {
+          "localized_repeat": {
+            "mean": 0.0006993006993007006,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              -0.011538461538461539,
+              0.013636363636363641
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": -0.2,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              -0.5,
+              0.0
+            ]
+          }
+        },
+        "provisional_minus_guarded_gain": {
+          "localized_repeat": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_attention": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_admissions": {
+            "mean": 0.0,
+            "paired_seeds": 10,
+            "bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "cohorts_vs_guarded": [
+        {
+          "seed": 4200,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4201,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "long_alarm",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.2
+        },
+        {
+          "seed": 4202,
+          "shared": [
+            "falling_call",
+            "high_rustle",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4203,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4204,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4205,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4206,
+          "shared": [
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4207,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4208,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "high_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        },
+        {
+          "seed": 4209,
+          "shared": [
+            "double_chime",
+            "falling_call",
+            "long_alarm",
+            "low_rustle",
+            "rising_call"
+          ],
+          "lost": [],
+          "gained": [],
+          "matched_delay": 0.0
+        }
+      ]
+    }
+  ],
+  "uncertainty": "10000 seed-bootstrap draws RNG731; paired differences after-phase"
+}
