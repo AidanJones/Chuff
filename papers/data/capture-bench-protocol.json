@@ -1,0 +1,65 @@
+{
+  "schema": "chuff.capture-bench-protocol.v1",
+  "task": "ch-6w4.11.4",
+  "blocks": "ch-6w4.5",
+  "sample_rate": 16000,
+  "window_s": 1.0,
+  "cue_guard_s": 0.25,
+  "cue_duration_s": 0.12,
+  "echo_monitor_s": 3.0,
+  "min_capture_fraction": 0.5,
+  "max_windows_per_scenario": 60,
+  "rooms": [
+    "quiet_small",
+    "reverberant_large",
+    "near_fan"
+  ],
+  "scenarios": [
+    "background_calibration",
+    "silent_startup",
+    "foreground_events",
+    "foreground_with_cue",
+    "later_environment_change"
+  ],
+  "comparison_arms": [
+    "current_blocking_capture_with_250ms_guard",
+    "continuous_buffered_capture_with_async_processing",
+    "cue_echo_aware_suppression_or_canceller"
+  ],
+  "event_schema": {
+    "label": "known_foreground|novel_foreground|distractor",
+    "onset_s": "monotonic seconds from session t0",
+    "stop_s": "monotonic seconds from session t0"
+  },
+  "session_metadata": [
+    "room_id",
+    "room_notes",
+    "device_model",
+    "microphone",
+    "speaker",
+    "serial_port",
+    "sample_rate",
+    "frontend",
+    "room_condition",
+    "operator",
+    "date"
+  ],
+  "output_schema": {
+    "session": "session.json",
+    "observations": "observations.jsonl.gz",
+    "analysis": "analysis.json",
+    "manifest": "manifest.json"
+  },
+  "metrics": [
+    "capture duty cycle",
+    "discarded guard fraction",
+    "max capture/processing gap",
+    "cue playback duration",
+    "scheduled event capture coverage/misses",
+    "missed during guard/playback",
+    "post-cue false candidates/admissions",
+    "end-to-end display latency (MCU serial timestamps)"
+  ],
+  "checklist": "HUMAN_TODO.md section ch-6w4.11.4 / ch-6w4.5",
+  "scope": "Prepared instrumentation and analysis only; no real microphone, speaker or MCU validation is claimed until the supervised bench session produces archived logs."
+}

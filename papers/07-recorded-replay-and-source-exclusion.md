@@ -182,6 +182,53 @@ protocol is preserved and no live default changes. Evidence is in
 `results/masked-events/active-support-calibration/`; mask provenance and
 field-event limitations are explicit.
 
+## Extended full-duration benchmark (ch-6w4.11.1)
+
+The extended catalog added speech, footsteps and sustained alarms whose
+complete durations range from 0.31 to 75.63 s, outside the fixed five-second
+episode scope above. A dedicated benchmark therefore plays each complete clip
+three times per stream (no cropping) over continuous recorded ESC-10
+background grains, with source-group-disjoint development (seeds 8000–8001,
+fold-3 backgrounds) and evaluation (seeds 8100–8104, fold-5 backgrounds)
+splits, a seed-specific room/microphone channel and whole-clip post-channel
+-6 dB SNR. `recorded` uses stationary background grains; `changed` adds
+1.3 Hz modulation and a halfway level/340 Hz step; `recorded/-6/control`
+mutes every foreground episode at the same stream length. Eight modes compare
+quiet-band, continuous-STFT window adapter, PCEN, MCRA and aligned/multi
+matching strategies; all defaults and old archives are unchanged.
+
+Five-seed evaluation (21 streams, 68,256 waveform-only decisions, audit
+passed):
+
+| Suite | Mode | Episode detected | Localized episode detected | Episode repeat identity | Localized repeat identity | Wrong identity | Background attention | Background admissions |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| recorded/-6/positive | quiet_band | .773 | .587 | .220 | .200 | .340 | .678 | 0.2 |
+| recorded/-6/positive | pcen | .247 | .047 | .040 | .000 | .003 | .050 | 0.2 |
+| recorded/-6/positive | mcra | .813 | .607 | .220 | .200 | .245 | .567 | 1.2 |
+| recorded/-6/positive | aligned_multi | .773 | .587 | .240 | .200 | .396 | .678 | 0.2 |
+| changed/-6/positive | quiet_band | .973 | .780 | .160 | .120 | .483 | .833 | 0.6 |
+| changed/-6/positive | aligned_multi | .973 | .780 | .180 | .180 | .506 | .833 | 0.4 |
+| recorded/-6/control | quiet_band | — | — | — | — | — | .648 | 6.6 |
+| recorded/-6/control | pcen | — | — | — | — | — | .049 | 1.6 |
+| recorded/-6/control | mcra | — | — | — | — | — | .564 | 11.4 |
+
+`continuous_quiet` matched `quiet_band` exactly on every stream and metric.
+Full-duration recorded sources remain hard: PCEN suppresses background but
+misses most foreground episodes; MCRA detects more recorded episodes than
+quiet-band (.813 vs .773) but commits 1.2 vs 0.2 background prototypes;
+quiet-band and aligned variants attend to much of the background and commit
+multiple duplicate prototypes. Aligned_multi reduced duplicate admissions on
+`recorded` by −2.6 [−3.8, −1.2] and on `changed` by −2.2 [−2.8, −1.6], and
+control admissions by −2.0 [−2.8, −1.2], but increased wrong identity on
+`recorded` by +.056 [.047, .065] with no localized repeat gain (.200 vs
+.200). Source-deletion repeat identity remained .00–.24. These are
+full-duration recorded-source identities in a procedural channel/background
+mix, not semantic category recognition or field robustness; overlapping
+sources are the next robustness task (`ch-6w4.11.3`). Evidence:
+`results/masked-events/extended-recorded-benchmark/` (README, protocol,
+source/input/output hashes, raw rows, summaries, paired bootstrap report and
+audit).
+
 ## Next work, evidence and limits
 
 Ch-6w4.7 compared carefully configured published PCEN/adaptive-noise

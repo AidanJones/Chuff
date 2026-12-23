@@ -1,0 +1,314 @@
+{
+  "schema": "chuff.extended-recorded-benchmark-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/extended_recorded_benchmark.py": "48643634ff569be1a862ef20af33b1440c9ead752c579fe1f3c1abda2666d16a",
+    "python/src/chuff_mpu/sim/extended_catalog.py": "6228e7f6e8095dfe0cce9f0db28a8b20e2e3d16757fb1c70b9b8aa76c145b37f",
+    "python/src/chuff_mpu/sim/recorded_scene.py": "06883ce009a57a61e12ca90e0c2be02c9bbc27ba6bd28422a2bd6bdabdf35aff",
+    "python/src/chuff_mpu/sim/scene.py": "5f70ef86263506cd1ba73c8c6216ddf73702936dd2f11cc1d6fd3b4ae6d340dc",
+    "python/src/chuff_mpu/sim/localization.py": "a336543d42212174a8ba52f3f54b8faf09c1b31dea00227e1898feed24a6da2e",
+    "python/src/chuff_mpu/attention.py": "4f94aa2dc4f51056e543be1ff2694eec0afcc0b4110e91688768aec7a94daf38",
+    "python/src/chuff_mpu/band_attention.py": "cf999d4f5c6b595a81d72b330cd49792c2f74c563e4dd221024c7a94a00a6a0d",
+    "python/src/chuff_mpu/published_attention.py": "d2d6b5c9329e876373c5e7ac5d7d9d132032072c3eab47991d7983a4670b98a2",
+    "python/src/chuff_mpu/aligned_foreground.py": "c35714eb11f18726fadcb6e2453d233ff7887afa650015b9b9ccad49152e2374",
+    "python/src/chuff_mpu/continuous_frame_windows.py": "085cd328aa2b7f777a481d5a11d9a3e0515be29c10204f49dfb1e7ffa935a14b",
+    "python/src/chuff_mpu/streaming_stft.py": "7f9168195ee321d8c59df4bd7be4d88722823946b68822556c34bb0982d8d5ae",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "c7134878dda385d6af1b1f56b88b787d646d86a15f7da2e98d0e80eafb9e7051",
+    "input/extended-catalog.json": "453ad17f83b1ee3365b6b632d30d59f789abb5068d7801f7ed2b5fc4cd8ce70f",
+    "input/esc10-development.json": "0cc39969e52a118be3ea1e28d8f92a35ff0de12f63f0c4e24b65d9d986e55e8b",
+    "input/esc10-evaluation.json": "5317625e5f5d9b668f51dcf9077a9960f0683c158f5151551aaabb4dd3cfd48e"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "a7e09b3644735c570a4c7079ff3c88a5c84406c2cb1be5a91d962b76fff4d1e7",
+    "summary.json": "740b70de723421dd7943a3f1d162268b20b862ccde4d9d261e51105a334efd51",
+    "report.json": "de154f72b51fc79cc1091d970e20d2a0b59f58b66b19ba21b40b8bccd713ad6b",
+    "report.md": "7486a5ed1f1878740952dadf374d824906479906d6d144842b4b53c7b9199f76"
+  },
+  "development_seeds": [
+    8000,
+    8001
+  ],
+  "evaluation_seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104
+  ],
+  "suites": [
+    "recorded/-6/positive",
+    "changed/-6/positive",
+    "recorded/-6/control"
+  ],
+  "modes": [
+    "quiet_band",
+    "continuous_quiet",
+    "pcen",
+    "mcra",
+    "cosine",
+    "aligned",
+    "multi",
+    "aligned_multi"
+  ],
+  "clips": [
+    {
+      "filename": "freesound_480610.ogg",
+      "category": "footsteps",
+      "split": "development",
+      "source_group": "freesound:craigsmith",
+      "sha256": "5156038e49a851a71488eef6896e9d6daccf1f6f76795f37a7e7d8d0894ce367",
+      "bytes": 142647,
+      "duration_s": 14.664583,
+      "samples": 234634
+    },
+    {
+      "filename": "freesound_813622.ogg",
+      "category": "footsteps",
+      "split": "development",
+      "source_group": "freesound:SecureSubset",
+      "sha256": "d362a9f031471250a95c918605b46bc0735c4f06422de276fdadcf77414e0383",
+      "bytes": 43452,
+      "duration_s": 6.711125,
+      "samples": 107378
+    },
+    {
+      "filename": "0_george_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:george",
+      "sha256": "228ab63fccdf262d2e05817b6ec918b15e7d9e4bfb6bb20183c46ae088405240",
+      "bytes": 4812,
+      "duration_s": 0.298,
+      "samples": 4768
+    },
+    {
+      "filename": "0_jackson_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:jackson",
+      "sha256": "eea86018ce1730baaf7f5dd6ec88c1f727dd90203521a9115b489310a248ea05",
+      "bytes": 10340,
+      "duration_s": 0.6435,
+      "samples": 10296
+    },
+    {
+      "filename": "0_theo_0.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:theo",
+      "sha256": "d5833196a91e5da8703a8afe1f944cbf0d0bae55e5af6a4eb7e92e62070bf280",
+      "bytes": 6328,
+      "duration_s": 0.39275,
+      "samples": 6284
+    },
+    {
+      "filename": "7_george_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:george",
+      "sha256": "72db22c1e246c6f5dc85cca33956ccdd13203827df547439d8435731d6c65f2d",
+      "bytes": 9964,
+      "duration_s": 0.62,
+      "samples": 9920
+    },
+    {
+      "filename": "7_jackson_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:jackson",
+      "sha256": "1f67b679bcd596bb1c0aec3a00ea1f5466534fed27da8fd56b7a09b39a04ae40",
+      "bytes": 7176,
+      "duration_s": 0.44575,
+      "samples": 7132
+    },
+    {
+      "filename": "7_theo_5.wav",
+      "category": "speech",
+      "split": "development",
+      "source_group": "fsdd:theo",
+      "sha256": "ccba509c1dbfc27df45ed6435de96c5ea8511472f0fbabc2b7cef76c0e3c07af",
+      "bytes": 5888,
+      "duration_s": 0.36525,
+      "samples": 5844
+    },
+    {
+      "filename": "BABS_-_Allgemeiner_Alarm.ogg",
+      "category": "sustained_alarm",
+      "split": "development",
+      "source_group": "commons:Swiss Federal Office for Civil Protection (FOCP)",
+      "sha256": "94ec8d352d75659063ae70428b450de73c4d4e098df8624129972f8a63e460a0",
+      "bytes": 364222,
+      "duration_s": 61.950454,
+      "samples": 991208
+    },
+    {
+      "filename": "Whelen.ogg",
+      "category": "sustained_alarm",
+      "split": "development",
+      "source_group": "commons:Heggyhomolit",
+      "sha256": "3262ec3727d7847313238c12ea1a6db550f09219d1c0540bbb49af3e091fa433",
+      "bytes": 96542,
+      "duration_s": 14.405079,
+      "samples": 230482
+    },
+    {
+      "filename": "freesound_521590.ogg",
+      "category": "footsteps",
+      "split": "evaluation",
+      "source_group": "freesound:Fission9",
+      "sha256": "b0185b24490d7d59f7241bcc4e1cc581257c4f0781366d53585c71ab4d8751ec",
+      "bytes": 26312,
+      "duration_s": 3.549083,
+      "samples": 56786
+    },
+    {
+      "filename": "freesound_628810.ogg",
+      "category": "footsteps",
+      "split": "evaluation",
+      "source_group": "freesound:The_Underdog",
+      "sha256": "14a1f012a0c36acc55b96d6d67b2eaee05f29f3777ffec43ad28dd5a45549d19",
+      "bytes": 160943,
+      "duration_s": 6.547846,
+      "samples": 104766
+    },
+    {
+      "filename": "0_lucas_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:lucas",
+      "sha256": "1d942e79c200ae1f84618314f2669d9c154718276b38ccf341630635073f7c06",
+      "bytes": 10210,
+      "duration_s": 0.635375,
+      "samples": 10166
+    },
+    {
+      "filename": "0_nicolas_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:nicolas",
+      "sha256": "527b1d27c2b931204b24995f035580dd248b908978a27756b4698ce0aa7e1aa8",
+      "bytes": 7044,
+      "duration_s": 0.4375,
+      "samples": 7000
+    },
+    {
+      "filename": "0_yweweler_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:yweweler",
+      "sha256": "c2d53137898d6d32ae86e9703676bcaf595080a1f4e2e3efa5ede5a49f54b6a5",
+      "bytes": 6250,
+      "duration_s": 0.387875,
+      "samples": 6206
+    },
+    {
+      "filename": "7_lucas_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:lucas",
+      "sha256": "8b38116a18776e8d40471829c5a914c0e61b337a9947529e3d8e7c46000a2e1b",
+      "bytes": 8672,
+      "duration_s": 0.53925,
+      "samples": 8628
+    },
+    {
+      "filename": "7_nicolas_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:nicolas",
+      "sha256": "5aeb58629aa736d5f065df5a4b2ec1fe615e8f6ebb15002d8373318a4b45a6f5",
+      "bytes": 4932,
+      "duration_s": 0.3055,
+      "samples": 4888
+    },
+    {
+      "filename": "7_yweweler_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:yweweler",
+      "sha256": "983225e728ea5647a32b41bc702c934bf2db70850c1d6148c127e66ebc00d1e7",
+      "bytes": 7600,
+      "duration_s": 0.47225,
+      "samples": 7556
+    },
+    {
+      "filename": "Civil-defense-siren-constant.ogg",
+      "category": "sustained_alarm",
+      "split": "evaluation",
+      "source_group": "commons:Techtonic",
+      "sha256": "cbd455eddcea034bb0b7474842757c38691bb08eb0259f4b7aedfffd94085eaa",
+      "bytes": 713950,
+      "duration_s": 75.625465,
+      "samples": 1210008
+    },
+    {
+      "filename": "WWS_Siren.ogg",
+      "category": "sustained_alarm",
+      "split": "evaluation",
+      "source_group": "commons:Work With Sounds / Konrad Gutkowski",
+      "sha256": "808a98799d9e51bdafa15bff4c1913b8809d300dc01ed6f674229dcf5e98f579",
+      "bytes": 441025,
+      "duration_s": 30.23093,
+      "samples": 483695
+    }
+  ],
+  "background_clips": {
+    "development": [
+      {
+        "filename": "3-132852-A-10.wav",
+        "category": "rain",
+        "sha256": "5d4960883ceabe28c008721ea3b5f5206a6f0234cacd4c1af81dd7594b4d3503"
+      },
+      {
+        "filename": "3-144827-A-11.wav",
+        "category": "sea_waves",
+        "sha256": "553ceeb0be8984ea22e9ae1b4c892e76c19867e9240d5f9367c62b08ee7eba4e"
+      },
+      {
+        "filename": "3-104632-A-12.wav",
+        "category": "crackling_fire",
+        "sha256": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5"
+      },
+      {
+        "filename": "3-150979-A-40.wav",
+        "category": "helicopter",
+        "sha256": "41e05ff06cd2d710f748b0d10bf136fd6e11d489327cbeafed690918b417fc42"
+      },
+      {
+        "filename": "3-118656-A-41.wav",
+        "category": "chainsaw",
+        "sha256": "c8b03e975750a6c264f839e6adc68a5450a5d44d4db808b443522d918fe3185f"
+      }
+    ],
+    "evaluation": [
+      {
+        "filename": "4-160999-A-10.wav",
+        "category": "rain",
+        "sha256": "c85ef3d5cbd86ba80a7f089277d66f165e36b8dcf8070643ddc7ec73eb4f5dcb"
+      },
+      {
+        "filename": "4-167063-A-11.wav",
+        "category": "sea_waves",
+        "sha256": "3cfc8edd94c4efc892a80151ed83aff7febcab1219d5c1e41abe5e4bf6c7d8ad"
+      },
+      {
+        "filename": "4-164661-A-12.wav",
+        "category": "crackling_fire",
+        "sha256": "5dba3d3689ad470168a93c321674fb1d0e152a939bc034dcfe88c7a055e6d5f5"
+      },
+      {
+        "filename": "4-125929-A-40.wav",
+        "category": "helicopter",
+        "sha256": "adfb82d86a3b2a7ac8fcf85c98f6b222ef5b0e47991cf6c0047e3d99e2f11443"
+      },
+      {
+        "filename": "4-149294-A-41.wav",
+        "category": "chainsaw",
+        "sha256": "6f17cda330dc854816ff6fa810a4535882077f1db34f7da8f6a046661164b958"
+      }
+    ]
+  }
+}

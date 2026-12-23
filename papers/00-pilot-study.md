@@ -244,6 +244,10 @@ The study is exploratory, with development-driven changes and incomplete histori
 
 Feature averaging removes temporal order; call familiarity can be rewarded independently of referential usefulness; memory recognition can reflect relearning or feature collisions; and mood labels encode designer choices. None of the observed effects establishes subjective feeling, biological learning mechanisms, or superior sample efficiency from communication. These limitations define the next research stage.
 
+## Result archive index
+
+All result directories, their paper sections and reproduction/audit pointers are indexed in [`papers/results/README.md`](results/README.md). Legacy archives remain immutable; directories without a standalone README are documented through that central index and their paper section/manifests.
+
 ## 9. Future Work
 
 ### 9.1 Establish a reproducible baseline before enlarging the model
