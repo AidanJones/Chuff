@@ -1,0 +1,166 @@
+{
+  "schema": "chuff.recorded-robustness-archive.v1",
+  "source_sha256": {
+    "python/src/chuff_mpu/sim/recorded_robustness.py": "12984da9539e12f6cb60f20d24bcccb31b6f38d22bb252b70fcc60545ed80bf4",
+    "python/src/chuff_mpu/sim/extended_recorded_benchmark.py": "48643634ff569be1a862ef20af33b1440c9ead752c579fe1f3c1abda2666d16a",
+    "python/src/chuff_mpu/sim/extended_catalog.py": "6228e7f6e8095dfe0cce9f0db28a8b20e2e3d16757fb1c70b9b8aa76c145b37f",
+    "python/src/chuff_mpu/sim/recorded_scene.py": "06883ce009a57a61e12ca90e0c2be02c9bbc27ba6bd28422a2bd6bdabdf35aff",
+    "python/src/chuff_mpu/sim/scene.py": "5f70ef86263506cd1ba73c8c6216ddf73702936dd2f11cc1d6fd3b4ae6d340dc",
+    "python/src/chuff_mpu/sim/localization.py": "a336543d42212174a8ba52f3f54b8faf09c1b31dea00227e1898feed24a6da2e",
+    "python/src/chuff_mpu/attention.py": "4f94aa2dc4f51056e543be1ff2694eec0afcc0b4110e91688768aec7a94daf38",
+    "python/src/chuff_mpu/band_attention.py": "cf999d4f5c6b595a81d72b330cd49792c2f74c563e4dd221024c7a94a00a6a0d",
+    "python/src/chuff_mpu/published_attention.py": "d2d6b5c9329e876373c5e7ac5d7d9d132032072c3eab47991d7983a4670b98a2",
+    "python/src/chuff_mpu/aligned_foreground.py": "c35714eb11f18726fadcb6e2453d233ff7887afa650015b9b9ccad49152e2374",
+    "python/src/chuff_mpu/sustained_attention.py": "36d140de47247de1537516217ca80099178eabc1646155a6b4a0667969d554fe",
+    "python/pyproject.toml": "bc802161d478700225a0fe1202fc6798bd8944662f2ced8c06b70b8bca4cf0b9",
+    "python/uv.lock": "b57614d7855a68bc26ebfd8a8c2fa20c6050bbedeeb5789af7ebe6d59d4cc3af"
+  },
+  "input_sha256": {
+    "input/protocol.json": "70f376ef35aaadef4c3288b83a6bccdf0d1d61051f671ca78fb060b171256eb8",
+    "input/extended-catalog.json": "453ad17f83b1ee3365b6b632d30d59f789abb5068d7801f7ed2b5fc4cd8ce70f",
+    "input/esc10-development.json": "0cc39969e52a118be3ea1e28d8f92a35ff0de12f63f0c4e24b65d9d986e55e8b",
+    "input/esc10-evaluation.json": "5317625e5f5d9b668f51dcf9077a9960f0683c158f5151551aaabb4dd3cfd48e"
+  },
+  "output_sha256": {
+    "observations.jsonl.gz": "f190ca904b4ea76d778aaa0da78fa7cdc9896469b1d69271d00dfe04b50e80dd",
+    "summary.json": "0431aea0d6b0299d163aace94f6ebd691ecd1005559f0b272c825379246b8180",
+    "report.json": "ab1b9774365521ddd0dfedcb672af89890370adc30281935a8ded5dfaa8f6c62",
+    "report.md": "e6f0261f928971c481d4bdaba675512ce43cfbfaecd6579cdc6bbc0713bc3819"
+  },
+  "development_seeds": [
+    8200,
+    8201
+  ],
+  "evaluation_seeds": [
+    8300,
+    8301,
+    8302,
+    8303,
+    8304
+  ],
+  "suites": [
+    "changed/-6/positive",
+    "stationary_hum/-6/control",
+    "nuisance/-6/control",
+    "overlap/-6/positive"
+  ],
+  "modes": [
+    "quiet_band",
+    "sustained",
+    "pcen",
+    "mcra",
+    "aligned_multi"
+  ],
+  "selected_sources": {
+    "development": [
+      "0_theo_0.wav",
+      "7_theo_5.wav",
+      "freesound_813622.ogg",
+      "Whelen.ogg"
+    ],
+    "evaluation": [
+      "7_nicolas_5.wav",
+      "0_yweweler_0.wav",
+      "freesound_521590.ogg",
+      "WWS_Siren.ogg"
+    ]
+  },
+  "clips": [
+    {
+      "filename": "7_nicolas_5.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:nicolas",
+      "sha256": "5aeb58629aa736d5f065df5a4b2ec1fe615e8f6ebb15002d8373318a4b45a6f5",
+      "bytes": 4932,
+      "duration_s": 0.3055,
+      "samples": 4888
+    },
+    {
+      "filename": "0_yweweler_0.wav",
+      "category": "speech",
+      "split": "evaluation",
+      "source_group": "fsdd:yweweler",
+      "sha256": "c2d53137898d6d32ae86e9703676bcaf595080a1f4e2e3efa5ede5a49f54b6a5",
+      "bytes": 6250,
+      "duration_s": 0.387875,
+      "samples": 6206
+    },
+    {
+      "filename": "freesound_521590.ogg",
+      "category": "footsteps",
+      "split": "evaluation",
+      "source_group": "freesound:Fission9",
+      "sha256": "b0185b24490d7d59f7241bcc4e1cc581257c4f0781366d53585c71ab4d8751ec",
+      "bytes": 26312,
+      "duration_s": 3.549083,
+      "samples": 56786
+    },
+    {
+      "filename": "WWS_Siren.ogg",
+      "category": "sustained_alarm",
+      "split": "evaluation",
+      "source_group": "commons:Work With Sounds / Konrad Gutkowski",
+      "sha256": "808a98799d9e51bdafa15bff4c1913b8809d300dc01ed6f674229dcf5e98f579",
+      "bytes": 441025,
+      "duration_s": 30.23093,
+      "samples": 483695
+    }
+  ],
+  "background_clips": {
+    "development": [
+      {
+        "filename": "3-132852-A-10.wav",
+        "category": "rain",
+        "sha256": "5d4960883ceabe28c008721ea3b5f5206a6f0234cacd4c1af81dd7594b4d3503"
+      },
+      {
+        "filename": "3-144827-A-11.wav",
+        "category": "sea_waves",
+        "sha256": "553ceeb0be8984ea22e9ae1b4c892e76c19867e9240d5f9367c62b08ee7eba4e"
+      },
+      {
+        "filename": "3-104632-A-12.wav",
+        "category": "crackling_fire",
+        "sha256": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5"
+      },
+      {
+        "filename": "3-150979-A-40.wav",
+        "category": "helicopter",
+        "sha256": "41e05ff06cd2d710f748b0d10bf136fd6e11d489327cbeafed690918b417fc42"
+      },
+      {
+        "filename": "3-118656-A-41.wav",
+        "category": "chainsaw",
+        "sha256": "c8b03e975750a6c264f839e6adc68a5450a5d44d4db808b443522d918fe3185f"
+      }
+    ],
+    "evaluation": [
+      {
+        "filename": "4-160999-A-10.wav",
+        "category": "rain",
+        "sha256": "c85ef3d5cbd86ba80a7f089277d66f165e36b8dcf8070643ddc7ec73eb4f5dcb"
+      },
+      {
+        "filename": "4-167063-A-11.wav",
+        "category": "sea_waves",
+        "sha256": "3cfc8edd94c4efc892a80151ed83aff7febcab1219d5c1e41abe5e4bf6c7d8ad"
+      },
+      {
+        "filename": "4-164661-A-12.wav",
+        "category": "crackling_fire",
+        "sha256": "5dba3d3689ad470168a93c321674fb1d0e152a939bc034dcfe88c7a055e6d5f5"
+      },
+      {
+        "filename": "4-125929-A-40.wav",
+        "category": "helicopter",
+        "sha256": "adfb82d86a3b2a7ac8fcf85c98f6b222ef5b0e47991cf6c0047e3d99e2f11443"
+      },
+      {
+        "filename": "4-149294-A-41.wav",
+        "category": "chainsaw",
+        "sha256": "6f17cda330dc854816ff6fa810a4535882077f1db34f7da8f6a046661164b958"
+      }
+    ]
+  }
+}

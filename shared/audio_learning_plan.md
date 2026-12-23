@@ -151,7 +151,7 @@ Status snapshot:
 | `ch-6w4.3` | Compare recurrence with learning-progress and one-off importance policies | closed (`ch-6w4.3.1` context/action/unresolved/info-seeking/expansion programme closed across papers 11–15) |
 | `ch-6w4.7` | Compare masked-event frontend with PCEN and adaptive noise estimation baselines | closed (PCEN/MCRA adapters, matched-budget comparison, continuous-STFT framing evaluation, MCRA drift diagnosis) |
 | `ch-6w4.10` | Stabilize foreground identity across source variation and reject modulated ambience | closed (all software children `.10.1`–`.10.10` complete; procedural and recorded-speech archives audited; defaults unchanged) |
-| `ch-6w4.11` | Advance audio learning from procedural simulations to recorded generalization and hardware validation | open next-stage epic: `ch-6w4.11.1` full-duration recorded benchmark, `.11.4` bench harness and `.11.7` archive index are closed; `.11.3` robustness, `.11.2` integration, `.11.6` feedback, and `.11.5` post-bench write-up remain |
+| `ch-6w4.11` | Advance audio learning from procedural simulations to recorded generalization and hardware validation | open next-stage epic: `ch-6w4.11.1` full-duration recorded benchmark, `.11.3` robustness evaluation, `.11.4` bench harness and `.11.7` archive index are closed; `.11.2` integration, `.11.6` feedback, and `.11.5` post-bench write-up remain |
 | phase 2 comms | learnable call duration/bandwidth (`ch-51`), repertoire tie-break (`ch-64`), DSL mining (`ch-61`), transport-vs-discovery caution (`ch-62`) | open; babbling (`ch-53`) and the DSL itself (`ch-60`) are closed |
 
 Closed work that must not be redone: token pilot and context replication
@@ -173,7 +173,7 @@ babbling (`ch-53`) and the call DSL itself (`ch-60`).
 ### 2.4 Validation status
 
 Python suite passes after the final batch: `cd python && uv run --no-sync
-python -m unittest discover -s tests -q` → 279 tests OK (plus the unittest
+python -m unittest discover -s tests -q` → 282 tests OK (plus the unittest
 subsuite/audit checks). The physical capture/self-echo bench task `ch-6w4.5`
 remains open and is documented in `HUMAN_TODO.md`; its reproducible harness
 (`ch-6w4.11.4`, `python/src/chuff_mpu/sim/capture_bench.py` and

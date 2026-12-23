@@ -229,6 +229,38 @@ sources are the next robustness task (`ch-6w4.11.3`). Evidence:
 source/input/output hashes, raw rows, summaries, paired bootstrap report and
 audit).
 
+## Recorded-audio robustness follow-up (ch-6w4.11.3)
+
+The extended benchmark's single-source schedule left background-change,
+nuisance, stationary fan/hum and overlapping-source effects separate. A
+fresh-seed robustness study used selected full-duration speech, footstep and
+sustained-alarm evaluation sources (development seeds 8200–8201, evaluation
+8300–8304; disjoint source groups/backgrounds) across four suites: changed
+recorded background, stationary fan/hum control, one-off nuisance-only
+control, and simultaneously overlapping foreground pairs. Default
+quiet-band, sustained, PCEN, MCRA and integrated aligned_multi modes were
+compared; mixture-only admission-evidence features were archived as
+diagnostics without selecting a threshold.
+
+Five-seed evaluation showed persistent difficulties: default quiet-band
+attended .767 of changed-background gap windows (admissions .6/stream),
+.823 of stationary fan/hum controls (admissions 4.8), .608 of nuisance
+background windows (admissions 5.2) and .95 of nuisance-event windows
+(nuisance admissions 1.2); PCEN suppressed background attention but reduced
+changed suite localized repeat identity to .25 and overlap episode detection
+to .183; MCRA had .444 changed background attention but .8 admissions and
+7.8 stationary-control admissions; sustained tracking reduced changed
+background admissions to .2 and nuisance admissions to .2 but left
+stationary background admissions 5.0. In overlap, quiet-band localized
+repeat identity was .25; aligned_multi reached .35 (+.10 [0.0,.20]) and
+reduced duplicate admissions by 1.8 [−3.2,−0.6] and background admissions
+by .2, but sourced wrong identity +.115 [.012,.296] on changed sources.
+Source-dependent repeat rates stayed near zero. These are procedural-stress
+controls on fixed recorded sources, not fresh natural rooms, semantic
+nuisance labels or a new admission policy. Evidence:
+`results/masked-events/recorded-robustness-evaluation/` (protocol, README,
+raw rows, summaries, paired bootstrap report, audit).
+
 ## Next work, evidence and limits
 
 Ch-6w4.7 compared carefully configured published PCEN/adaptive-noise
