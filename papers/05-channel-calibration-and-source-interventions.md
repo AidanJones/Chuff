@@ -343,4 +343,3 @@ no threshold was fitted on evaluation. Evidence:
 source/input hashes, raw rows/probes, paired bootstrap report and audit).
 This is a fresh online-seed evaluation on source groups previously observed
 in baseline archives, not an unseen natural-room claim.
-
