@@ -1,0 +1,100 @@
+{
+  "schema": "chuff.integrated-recorded-protocol.v1",
+  "task": "ch-6w4.11.2",
+  "development_seeds": [
+    8400,
+    8401
+  ],
+  "evaluation_seeds": [
+    8500,
+    8501,
+    8502,
+    8503,
+    8504
+  ],
+  "frozen_before_evaluation": true,
+  "suites": [
+    "benchmark/recorded/-6/positive",
+    "robustness/changed/-6/positive",
+    "robustness/stationary_hum/-6/control",
+    "robustness/nuisance/-6/control",
+    "robustness/overlap/-6/positive"
+  ],
+  "modes": [
+    "quiet_band",
+    "sustained",
+    "pcen",
+    "mcra",
+    "aligned_multi",
+    "integrated"
+  ],
+  "baselines": [
+    "quiet_band",
+    "sustained",
+    "pcen",
+    "mcra",
+    "aligned_multi"
+  ],
+  "baseline_implementations": {
+    "quiet_band": "archived BandForegroundLearner(BandAttentionConfig())",
+    "sustained": "archived SustainedBandForegroundLearner(SustainedConfig())",
+    "pcen": "archived PCENForegroundLearner(PCENConfig())",
+    "mcra": "archived MCRAForegroundLearner(MCRAConfig())",
+    "aligned_multi": "archived AlignedBandForegroundLearner(AlignedAttentionConfig('aligned_multi'))"
+  },
+  "integrated_settings": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "hop": 160,
+    "bands": 32,
+    "warmup_clips": 3,
+    "background_rate": 0.15,
+    "subtraction": 2.0,
+    "min_excess_ratio": 0.8,
+    "min_duration_s": 0.08,
+    "max_duration_s": 0.95,
+    "max_flatness": 0.35,
+    "match_distance": 0.18,
+    "confirmations": 2,
+    "candidate_ttl": 40,
+    "capacity": 32,
+    "local_threshold": 3.5,
+    "broad_threshold": 1.5,
+    "smoothing_frames": 5,
+    "feature_mode": 0,
+    "noise_mode": 1,
+    "sustained_ratio": 3.0,
+    "sustained_min_fraction": 0.55,
+    "sustained_min_mode_fraction": 0.55,
+    "sustained_closing_frames": 11,
+    "sustained_min_duration_s": 0.45,
+    "background_fit_ratio": 1.5,
+    "background_adapt_windows": 3,
+    "max_cross_window_duration_s": 2.2,
+    "strategy": "aligned_multi",
+    "alignment_min_scale": 0.9,
+    "alignment_max_scale": 1.1,
+    "alignment_scale_count": 21,
+    "exemplar_bank_max": 4,
+    "evidence_sightings": 2,
+    "min_band_entropy": 0.15,
+    "max_peak_band_fraction": 0.985,
+    "max_temporal_cosine": 0.9995
+  },
+  "integrated_definition": "Sustained foreground tracking + bounded aligned/multi-exemplar matching + mixture-only admission evidence gate (finite nonnegative unit embedding, band entropy >=.15, peak-band fraction <=.985, temporal cosine <=.9995); equal explicit memory budgets and no oracle parameters",
+  "budget": "capacity32 prototypes,32 candidates,candidate_ttl40 ticks,max4 exemplar vectors/prototype; sustain floor/carry budgets as IntegratedConfig; no labels/stems/probes in learner state",
+  "background_catalogs": {
+    "development": "papers/data/esc10-active-support-evaluation/catalog.json",
+    "evaluation": "papers/data/esc10-published-evaluation/catalog.json"
+  },
+  "benchmark": "full extended-catalog evaluation/development foreground recordings (all 10 per split) in recorded background",
+  "robustness": "selected shortest speech/footstep/alarm subset in changed, stationary_hum, nuisance and overlap suites from recorded_robustness",
+  "uncertainty": "Paired seed bootstrap over evaluation seeds, 10,000 draws; baselines rerun on identical fresh streams; integrated minus each baseline",
+  "scope": "Fresh seeds 8400-8401/8500-8504; source groups disjoint across development/evaluation; sources were previously observed as baseline benchmark/robustness inputs, so this is a fresh online-seed evaluation of a new opt-in learner, not an unseen natural-room test",
+  "limitations": [
+    "Source recordings were observed in prior benchmark/robustness studies",
+    "Integrated gate is a conservative evidence check, not a learned classifier or semantic relevance rule",
+    "Procedural room/microphone/background rendering",
+    "Baseline implementations are archived methods rerun on fresh seeds for paired comparison"
+  ]
+}

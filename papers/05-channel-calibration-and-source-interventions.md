@@ -306,3 +306,41 @@ one-second scene event margin without cropping. Archives:
 `aligned-learner-recorded-evaluation` (raw rows, summaries, protocol/source
 hashes, paired bootstrap reports, audits). No audio field or semantic claim
 follows.
+
+## Integrated opt-in learner on recorded benchmark and robustness suites (ch-6w4.11.2)
+
+The next opt-in schema `chuff.foreground.integrated-band.v1` combines
+sustained tracking/floor safeguards, bounded aligned/multi matching and a
+mixture-only admission-evidence gate over candidate embedding structure
+(finite nonnegative unit vector, band entropy ≥.15, peak-band fraction ≤.985,
+temporal cosine ≤.9995). Default learners and all prior archives stay
+unchanged; labels, stems and probes never enter matching/gating. Fresh seeds
+8400–8401/8500–8504 evaluated 35 streams and 36,468 decisions across the
+full-duration recorded benchmark (all 10 extended sources per split) and the
+four robustness suites, with archived baseline implementations rerun paired
+on the same streams.
+
+On benchmark/recorded, integrated episode detection was .920, localized
+repeat identity .180, wrong identity .406, background attention .728,
+background admissions .4 and duplicate admissions 3.8 (quiet-band .887/.200/
+.336/.561/.2/5.4; sustained .920/.220/.355/.728/.4/6.8; PCEN .260/.000/
+.001/.017/.2/0; MCRA .820/.240/.282/.528/.6/6.8; aligned_multi .887/.180/
+.440/.561/.2/2.4). Relative to quiet-band, integrated wrong identity rose
++.069 [.044,.093] and background attention +.167 [.117,.217], duplicates
+fell -1.6 [-3.4,.0] and localized repeat identity fell -.02 [-.12,.06].
+On changed robustness, localized repeat identity was .300 vs .250 quiet
+(+.05 [0,.15]) and background admissions 0 vs .8, but wrong identity rose
++.082 [0,.188]; on overlap, background admissions contrast was -.8
+[-1.4,-.2] and wrong identity -.039 [-.072,-.006] with localized repeat
+identity unchanged; on stationary_hum controls the background-admission
+contrast was -2.0 [-2.8,-1.2] (4.0 remaining) and nuisance controls still
+admitted .4/stream with .90 nuisance attention. Mean evidence promotions checked 5.4/stream with .52
+rejections; integrated held 4.56 prototypes vs 6.28 sustained. Thus the
+integration reduces duplicate/background commitments but does not solve
+recorded identity merges or stationary-background/missed-event tradeoffs;
+no threshold was fitted on evaluation. Evidence:
+`results/masked-events/integrated-recorded-evaluation/` (protocol, README,
+source/input hashes, raw rows/probes, paired bootstrap report and audit).
+This is a fresh online-seed evaluation on source groups previously observed
+in baseline archives, not an unseen natural-room claim.
+
